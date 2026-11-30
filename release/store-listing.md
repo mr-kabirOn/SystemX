@@ -140,7 +140,7 @@ All in `systemx/screenshots/`:
 |---|---|---|
 | App icon | `store/icon_512.png` | 512 × 512 |
 | Feature graphic | `store/feature_1024x500.png` | 1024 × 500 |
-| Phone screenshots (en) | `out/store/1_home.png` … `8_privacy.png` | 1080 × 2160 |
+| Phone screenshots (en) | `out/store/1_home.png` … `8_report.png` (Home, Device, Tools, Screen time, Data usage, Thermal, Tests, Report) | 1080 × 2160 |
 | Phone screenshots (bn) | `out/store/bn_1_home.png`, `bn_2_device.png` | 1080 × 2160 |
 
 Re-render after UI changes: `flutter test screenshots --update-goldens`.

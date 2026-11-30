@@ -252,18 +252,18 @@ void main() {
   // Play Store phone screenshots must be at most 2:1, so these are 1080×2160.
   testWidgets('store screenshots', (tester) async {
     const store = Size(1080, 2160);
-    final shots = <(String, String)>[
-      ('store/1_home', Routes.home),
-      ('store/2_device', Routes.device),
-      ('store/3_cpu', Routes.live(LiveMetric.cpu)),
-      ('store/4_battery', Routes.live(LiveMetric.battery)),
-      ('store/5_tests', Routes.tests),
-      ('store/6_report', Routes.report(0)),
-      ('store/7_monitor', Routes.monitor),
-      ('store/8_privacy', Routes.privacy),
+    final shots = <(String, String, bool)>[
+      ('store/1_home', Routes.home, false),
+      ('store/2_device', Routes.device, false),
+      ('store/3_tools', Routes.tools, false),
+      ('store/4_screen_time', Routes.screenTime, true),
+      ('store/5_data_usage', Routes.dataUsage, true),
+      ('store/6_thermal', Routes.live(LiveMetric.thermal), false),
+      ('store/7_tests', Routes.tests, false),
+      ('store/8_report', Routes.report(0), false),
     ];
-    for (final (name, route) in shots) {
-      await _shoot(tester, name, route, size: store);
+    for (final (name, route, usage) in shots) {
+      await _shoot(tester, name, route, size: store, usage: usage);
     }
     await _shoot(tester, 'store/bn_1_home', Routes.home, size: store, locale: 'bn');
     await _shoot(tester, 'store/bn_2_device', Routes.device, size: store, locale: 'bn');

@@ -10,7 +10,7 @@ or your money. Texts and answers to paste are in
 ```bash
 cd systemx
 flutter pub get
-flutter test                                   # 114 tests
+flutter test                                   # 151 tests
 cd android && ./gradlew :app:testDebugUnitTest && cd ..   # Kotlin tests
 flutter run                                    # on your phone, debug
 ```
