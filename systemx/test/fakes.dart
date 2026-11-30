@@ -395,6 +395,7 @@ class FakeDeviceApi extends DeviceInfoApi {
           thermalStatus: 0,
           thermalHeadroom: 0.36,
           cpuTempC: 41.5,
+          skinTempC: vary ? 31.8 + (t % 5) * 0.1 : 31.8,
         );
       });
 

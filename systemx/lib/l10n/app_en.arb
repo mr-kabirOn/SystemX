@@ -1266,5 +1266,11 @@
   "ihMonth": "Last 30 days",
   "ihDaily": "Day by day",
   "liSpeedMeter": "Internet speed meter",
-  "liSpeedMeterSub": "Live download and upload speeds, shown side by side"
+  "liSpeedMeterSub": "Live download and upload speeds, shown side by side",
+  "phoneTemp": "Phone temperature",
+  "phoneTempBody": "Measured on the phone's body",
+  "phoneTempBattery": "Measured by the battery sensor",
+  "chartPhoneTemp": "Body temperature",
+  "tempRange": "Now {now} · Low {low} · High {high}",
+  "@tempRange": {"placeholders": {"now": {"type": "String"}, "low": {"type": "String"}, "high": {"type": "String"}}}
 }

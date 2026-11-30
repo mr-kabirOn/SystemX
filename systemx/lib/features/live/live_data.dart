@@ -51,6 +51,7 @@ class LiveState {
     this.batteryMa = const [],
     this.batteryTemp = const [],
     this.cpuTemp = const [],
+    this.skinTemp = const [],
     this.down = const [],
     this.up = const [],
     this.headroom,
@@ -81,6 +82,9 @@ class LiveState {
   final List<double> batteryMa;
   final List<double> batteryTemp;
   final List<double> cpuTemp;
+
+  /// Body (skin) sensor; empty when the phone hides it.
+  final List<double> skinTemp;
 
   /// Bytes per second.
   final List<double> down;
@@ -148,6 +152,7 @@ class LiveMonitor extends Notifier<LiveState> {
         batteryMa: state.batteryMa,
         batteryTemp: state.batteryTemp,
         cpuTemp: state.cpuTemp,
+        skinTemp: state.skinTemp,
         down: state.down,
         up: state.up,
       );
@@ -164,6 +169,7 @@ class LiveMonitor extends Notifier<LiveState> {
         batteryMa: s.batteryMa,
         batteryTemp: s.batteryTemp,
         cpuTemp: s.cpuTemp,
+        skinTemp: s.skinTemp,
         down: s.down,
         up: s.up,
       );
@@ -197,6 +203,7 @@ class LiveMonitor extends Notifier<LiveState> {
         batteryMa: _push(st.batteryMa, s.currentNowMa?.toDouble()),
         batteryTemp: _push(st.batteryTemp, s.batteryTempC),
         cpuTemp: _push(st.cpuTemp, s.cpuTempC),
+        skinTemp: _push(st.skinTemp, s.skinTempC),
         down: prev == null ? st.down : _push(st.down, down),
         up: prev == null ? st.up : _push(st.up, up),
       );
@@ -214,3 +221,8 @@ final liveProvider =
 /// Highest value in [values], or [fallback] for an empty list.
 double maxOf(List<double> values, [double fallback = 0]) =>
     values.isEmpty ? fallback : values.reduce(math.max);
+
+/// The temperature people mean by "how hot is my phone": the body sensor
+/// when the phone shares it, else the battery sensor (which sits inside the
+/// body and tracks it closely).
+double phoneTempC(LiveStats s) => s.skinTempC ?? s.batteryTempC;

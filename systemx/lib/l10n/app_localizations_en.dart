@@ -4377,4 +4377,21 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get liSpeedMeterSub =>
       'Live download and upload speeds, shown side by side';
+
+  @override
+  String get phoneTemp => 'Phone temperature';
+
+  @override
+  String get phoneTempBody => 'Measured on the phone\'s body';
+
+  @override
+  String get phoneTempBattery => 'Measured by the battery sensor';
+
+  @override
+  String get chartPhoneTemp => 'Body temperature';
+
+  @override
+  String tempRange(String now, String low, String high) {
+    return 'Now $now · Low $low · High $high';
+  }
 }

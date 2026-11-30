@@ -2171,7 +2171,12 @@ data class LiveStats (
   /** Thermal headroom (Android 11+): 1.0 means severe throttling is reached. */
   val thermalHeadroom: Double? = null,
   /** Hottest CPU thermal zone, when the phone lets apps read it. */
-  val cpuTempC: Double? = null
+  val cpuTempC: Double? = null,
+  /**
+   * Body (skin) temperature from the phone's surface sensor, when the
+   * phone lets apps read it.
+   */
+  val skinTempC: Double? = null
 )
  {
   companion object {
@@ -2192,7 +2197,8 @@ data class LiveStats (
       val thermalStatus = pigeonVar_list[13] as Long
       val thermalHeadroom = pigeonVar_list[14] as Double?
       val cpuTempC = pigeonVar_list[15] as Double?
-      return LiveStats(timeMs, cpuKhz, cpuMaxKhz, memTotal, memAvailable, batteryLevel, batteryStatus, plugged, batteryTempC, voltageMv, currentNowMa, rxBytes, txBytes, thermalStatus, thermalHeadroom, cpuTempC)
+      val skinTempC = pigeonVar_list[16] as Double?
+      return LiveStats(timeMs, cpuKhz, cpuMaxKhz, memTotal, memAvailable, batteryLevel, batteryStatus, plugged, batteryTempC, voltageMv, currentNowMa, rxBytes, txBytes, thermalStatus, thermalHeadroom, cpuTempC, skinTempC)
     }
   }
   fun toList(): List<Any?> {
@@ -2213,6 +2219,7 @@ data class LiveStats (
       thermalStatus,
       thermalHeadroom,
       cpuTempC,
+      skinTempC,
     )
   }
   override fun equals(other: Any?): Boolean {
@@ -2223,7 +2230,7 @@ data class LiveStats (
       return true
     }
     val other = other as LiveStats
-    return DeviceApiPigeonUtils.deepEquals(this.timeMs, other.timeMs) && DeviceApiPigeonUtils.deepEquals(this.cpuKhz, other.cpuKhz) && DeviceApiPigeonUtils.deepEquals(this.cpuMaxKhz, other.cpuMaxKhz) && DeviceApiPigeonUtils.deepEquals(this.memTotal, other.memTotal) && DeviceApiPigeonUtils.deepEquals(this.memAvailable, other.memAvailable) && DeviceApiPigeonUtils.deepEquals(this.batteryLevel, other.batteryLevel) && DeviceApiPigeonUtils.deepEquals(this.batteryStatus, other.batteryStatus) && DeviceApiPigeonUtils.deepEquals(this.plugged, other.plugged) && DeviceApiPigeonUtils.deepEquals(this.batteryTempC, other.batteryTempC) && DeviceApiPigeonUtils.deepEquals(this.voltageMv, other.voltageMv) && DeviceApiPigeonUtils.deepEquals(this.currentNowMa, other.currentNowMa) && DeviceApiPigeonUtils.deepEquals(this.rxBytes, other.rxBytes) && DeviceApiPigeonUtils.deepEquals(this.txBytes, other.txBytes) && DeviceApiPigeonUtils.deepEquals(this.thermalStatus, other.thermalStatus) && DeviceApiPigeonUtils.deepEquals(this.thermalHeadroom, other.thermalHeadroom) && DeviceApiPigeonUtils.deepEquals(this.cpuTempC, other.cpuTempC)
+    return DeviceApiPigeonUtils.deepEquals(this.timeMs, other.timeMs) && DeviceApiPigeonUtils.deepEquals(this.cpuKhz, other.cpuKhz) && DeviceApiPigeonUtils.deepEquals(this.cpuMaxKhz, other.cpuMaxKhz) && DeviceApiPigeonUtils.deepEquals(this.memTotal, other.memTotal) && DeviceApiPigeonUtils.deepEquals(this.memAvailable, other.memAvailable) && DeviceApiPigeonUtils.deepEquals(this.batteryLevel, other.batteryLevel) && DeviceApiPigeonUtils.deepEquals(this.batteryStatus, other.batteryStatus) && DeviceApiPigeonUtils.deepEquals(this.plugged, other.plugged) && DeviceApiPigeonUtils.deepEquals(this.batteryTempC, other.batteryTempC) && DeviceApiPigeonUtils.deepEquals(this.voltageMv, other.voltageMv) && DeviceApiPigeonUtils.deepEquals(this.currentNowMa, other.currentNowMa) && DeviceApiPigeonUtils.deepEquals(this.rxBytes, other.rxBytes) && DeviceApiPigeonUtils.deepEquals(this.txBytes, other.txBytes) && DeviceApiPigeonUtils.deepEquals(this.thermalStatus, other.thermalStatus) && DeviceApiPigeonUtils.deepEquals(this.thermalHeadroom, other.thermalHeadroom) && DeviceApiPigeonUtils.deepEquals(this.cpuTempC, other.cpuTempC) && DeviceApiPigeonUtils.deepEquals(this.skinTempC, other.skinTempC)
   }
 
   override fun hashCode(): Int {
@@ -2244,10 +2251,11 @@ data class LiveStats (
     result = 31 * result + DeviceApiPigeonUtils.deepHash(this.thermalStatus)
     result = 31 * result + DeviceApiPigeonUtils.deepHash(this.thermalHeadroom)
     result = 31 * result + DeviceApiPigeonUtils.deepHash(this.cpuTempC)
+    result = 31 * result + DeviceApiPigeonUtils.deepHash(this.skinTempC)
     return result
   }
   override fun toString(): String {
-    return "LiveStats(timeMs=$timeMs, cpuKhz=$cpuKhz, cpuMaxKhz=$cpuMaxKhz, memTotal=$memTotal, memAvailable=$memAvailable, batteryLevel=$batteryLevel, batteryStatus=$batteryStatus, plugged=$plugged, batteryTempC=$batteryTempC, voltageMv=$voltageMv, currentNowMa=$currentNowMa, rxBytes=$rxBytes, txBytes=$txBytes, thermalStatus=$thermalStatus, thermalHeadroom=$thermalHeadroom, cpuTempC=$cpuTempC)"
+    return "LiveStats(timeMs=$timeMs, cpuKhz=$cpuKhz, cpuMaxKhz=$cpuMaxKhz, memTotal=$memTotal, memAvailable=$memAvailable, batteryLevel=$batteryLevel, batteryStatus=$batteryStatus, plugged=$plugged, batteryTempC=$batteryTempC, voltageMv=$voltageMv, currentNowMa=$currentNowMa, rxBytes=$rxBytes, txBytes=$txBytes, thermalStatus=$thermalStatus, thermalHeadroom=$thermalHeadroom, cpuTempC=$cpuTempC, skinTempC=$skinTempC)"
   }
 }
 

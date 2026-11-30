@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -31,6 +33,13 @@ String thermalStatusName(AppLocalizations l, int status) => switch (status) {
       5 => l.thermalEmergency,
       6 => l.thermalShutdown,
       _ => l.unknown,
+    };
+
+/// Green while cool, amber when Android starts to hold back, red when hot.
+Color thermalColor(SxColors sx, int status) => switch (status) {
+      < 2 => sx.good,
+      2 => sx.warn,
+      _ => sx.bad,
     };
 
 /// Headroom left before throttling, 0–100 (the API reports 1.0 at severe).
@@ -227,9 +236,46 @@ class LiveDetailScreen extends ConsumerWidget {
     final unit = ref.watch(settingsProvider.select((s) => s.tempUnit));
     final s = live.latest!;
     final headroom = live.headroom;
+    String t(double c) => formatTemp(c, unit);
+    final body = s.skinTempC != null;
+
+    /// "Now · Low · High" above a temperature chart, so values are readable
+    /// without dragging across it.
+    Widget range(List<double> v) => v.isEmpty
+        ? const SizedBox.shrink()
+        : Padding(
+            padding: const EdgeInsets.only(top: 2, bottom: 6),
+            child: Text(
+              l.tempRange(t(v.last), t(v.reduce(math.min)), t(v.reduce(math.max))),
+              style: context.text.bodySmall,
+            ),
+          );
+
+    /// A temperature chart with at least a 4° span, so a 0.1° wobble stays a
+    /// gentle line instead of filling the chart (or sitting flat on its floor).
+    Widget chart(List<double> v, Color color, String label) {
+      final lo = v.isEmpty ? 0.0 : v.reduce(math.min);
+      final hi = v.isEmpty ? 0.0 : v.reduce(math.max);
+      final mid = (lo + hi) / 2;
+      final half = math.max(2.0, (hi - lo) / 2 + 0.5);
+      return LiveChart(
+        height: 110,
+        series: [ChartSeries(v, color)],
+        format: t,
+        minY: (mid - half).floorToDouble(),
+        maxY: (mid + half).ceilToDouble(),
+        semanticLabel: label,
+      );
+    }
+
     return [
       Box(SxCard(
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text(l.phoneTemp, style: context.text.labelLarge?.copyWith(color: sx.muted)),
+          const SizedBox(height: 2),
+          Text(t(phoneTempC(s)), style: SxText.readout(40, sx.ink)),
+          Text(body ? l.phoneTempBody : l.phoneTempBattery, style: context.text.bodySmall),
+          const SizedBox(height: 16),
           Wrap(spacing: 28, runSpacing: 12, children: [
             _Readout(thermalStatusName(l, s.thermalStatus), '', l.thermalStatus),
             if (headroom != null)
@@ -239,29 +285,37 @@ class LiveDetailScreen extends ConsumerWidget {
             const SizedBox(height: 12),
             // Android's headroom grows toward 1 as throttling nears; the bar
             // shows what is left, matching the percentage above.
-            MeterBar(value: (1 - headroom).clamp(0.0, 1.0), color: sx.thermal),
+            MeterBar(value: (1 - headroom).clamp(0.0, 1.0), color: thermalColor(sx, s.thermalStatus)),
           ],
-          const SizedBox(height: 18),
+          const SizedBox(height: 16),
+          Wrap(spacing: 28, runSpacing: 12, children: [
+            if (body) _Readout(t(s.batteryTempC), '', l.chartBatteryTemp),
+            if (s.cpuTempC != null) _Readout(t(s.cpuTempC!), '', l.chartCpuTemp),
+          ]),
+        ]),
+      )),
+      Box(SxCard(
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          if (body) ...[
+            Eyebrow(l.chartPhoneTemp),
+            range(live.skinTemp),
+            chart(live.skinTemp, sx.thermal, l.chartPhoneTemp),
+            const SizedBox(height: 16),
+          ],
           Eyebrow(l.chartBatteryTemp),
-          const SizedBox(height: 8),
-          LiveChart(
-            height: 110,
-            series: [ChartSeries(live.batteryTemp, sx.thermal)],
-            format: (v) => formatTemp(v, unit),
-            semanticLabel: l.chartBatteryTemp,
-          ),
+          range(live.batteryTemp),
+          chart(live.batteryTemp, body ? sx.battery : sx.thermal, l.chartBatteryTemp),
           const SizedBox(height: 16),
           Eyebrow(l.chartCpuTemp),
-          const SizedBox(height: 8),
           if (live.cpuTemp.isEmpty)
-            Text(l.cpuTempUnavailable, style: context.text.bodySmall)
-          else
-            LiveChart(
-              height: 110,
-              series: [ChartSeries(live.cpuTemp, sx.cpu)],
-              format: (v) => formatTemp(v, unit),
-              semanticLabel: l.chartCpuTemp,
-            ),
+            Padding(
+              padding: const EdgeInsets.only(top: 8),
+              child: Text(l.cpuTempUnavailable, style: context.text.bodySmall),
+            )
+          else ...[
+            range(live.cpuTemp),
+            chart(live.cpuTemp, sx.cpu, l.chartCpuTemp),
+          ],
           const SizedBox(height: 10),
           Text(l.thermalHint, style: context.text.bodySmall),
         ]),

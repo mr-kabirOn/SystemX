@@ -641,6 +641,10 @@ class LiveStats {
 
   /// Hottest CPU thermal zone, when the phone lets apps read it.
   double? cpuTempC;
+
+  /// Body (skin) temperature from the phone's surface sensor, when the
+  /// phone lets apps read it.
+  double? skinTempC;
 }
 
 @HostApi()

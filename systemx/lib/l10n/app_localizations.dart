@@ -7015,6 +7015,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Live download and upload speeds, shown side by side'**
   String get liSpeedMeterSub;
+
+  /// No description provided for @phoneTemp.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone temperature'**
+  String get phoneTemp;
+
+  /// No description provided for @phoneTempBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Measured on the phone\'s body'**
+  String get phoneTempBody;
+
+  /// No description provided for @phoneTempBattery.
+  ///
+  /// In en, this message translates to:
+  /// **'Measured by the battery sensor'**
+  String get phoneTempBattery;
+
+  /// No description provided for @chartPhoneTemp.
+  ///
+  /// In en, this message translates to:
+  /// **'Body temperature'**
+  String get chartPhoneTemp;
+
+  /// No description provided for @tempRange.
+  ///
+  /// In en, this message translates to:
+  /// **'Now {now} · Low {low} · High {high}'**
+  String tempRange(String now, String low, String high);
 }
 
 class _AppLocalizationsDelegate

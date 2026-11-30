@@ -114,6 +114,21 @@ class SysParsersTest {
     }
 
     @Test
+    fun skinThermalZonesFindBodySensorsOnly() {
+        val zones = SysParsers.skinThermalZones(
+            mapOf(
+                0 to "cpu-0-0-usr",
+                1 to "skin-therm",
+                2 to "VIRTUAL-SKIN",
+                3 to "battery",
+                4 to "shell_frontal",
+                5 to "skin-msm-cpu",
+            ),
+        )
+        assertEquals(listOf(1, 2, 4), zones)
+    }
+
+    @Test
     fun cpuThermalZonesSkipGpuBatteryAndSkin() {
         val zones = SysParsers.cpuThermalZones(
             mapOf(

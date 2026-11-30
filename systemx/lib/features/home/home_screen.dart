@@ -222,12 +222,19 @@ class HomeScreen extends ConsumerWidget {
               ),
               right: StatTile(
                 label: l.metricThermal,
-                value: s == null ? '–' : thermalStatusName(l, s.thermalStatus),
+                // The phone's own temperature, with Android's status below.
+                value: s == null ? '–' : formatTemp(phoneTempC(s), unit).split(' ').first,
+                unit: s == null ? null : formatTemp(phoneTempC(s), unit).split(' ').last,
                 color: sx.thermal,
-                sub: headroom == null
-                    ? (s == null ? null : formatTemp(s.batteryTempC, unit))
-                    : l.headroom(headroomPercent(headroom)),
-                visual: MeterBar(value: headroom == null ? 0 : (1 - headroom).clamp(0.0, 1.0), color: sx.thermal),
+                sub: s == null
+                    ? null
+                    : [
+                        thermalStatusName(l, s.thermalStatus),
+                        if (headroom != null) l.headroom(headroomPercent(headroom)),
+                      ].join(' · '),
+                visual: MeterBar(
+                    value: headroom == null ? 0 : (1 - headroom).clamp(0.0, 1.0),
+                    color: s == null ? sx.thermal : thermalColor(sx, s.thermalStatus)),
                 onTap: () => context.push(Routes.live(LiveMetric.thermal)),
               ),
             ),

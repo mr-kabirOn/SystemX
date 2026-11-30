@@ -136,6 +136,17 @@ internal object SysParsers {
         cpuLike && !excluded
     }.keys.sorted()
 
+    /**
+     * Thermal zones that measure the phone's body (skin/case), the
+     * temperature you feel in the hand. Names differ by maker.
+     */
+    fun skinThermalZones(types: Map<Int, String>): List<Int> = types.filter { (_, raw) ->
+        val t = raw.lowercase()
+        (t.contains("skin") || t.contains("shell") || t.contains("case_therm") ||
+            t.contains("back_temp")) &&
+            !t.contains("gpu") && !t.contains("cpu")
+    }.keys.sorted()
+
     /** A thermal zone reading in °C (files hold millidegrees or degrees), or null if implausible. */
     fun thermalC(raw: Long): Double? {
         val c = if (kotlin.math.abs(raw) >= 1000) raw / 1000.0 else raw.toDouble()

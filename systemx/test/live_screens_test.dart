@@ -33,8 +33,9 @@ void main() {
     expect(find.text('78 %'), findsOneWidget); // battery tile
     expect(find.text('↓ 2.5 MB/s'), findsOneWidget);
     expect(find.text('↑ 200 KB/s'), findsOneWidget);
-    expect(find.text('Normal'), findsOneWidget);
-    expect(find.text('Headroom 64%'), findsOneWidget);
+    // Thermal tile: the phone's body temperature, then status and headroom.
+    expect(find.textContaining(RegExp(r'^3[12]\.\d °C$')), findsOneWidget);
+    expect(find.text('Normal · Headroom 64%'), findsOneWidget);
     expect(find.text('Excellent health'), findsOneWidget);
     expect(find.textContaining('Unplug at 80%'), findsOneWidget);
 
@@ -109,6 +110,20 @@ void main() {
     await go(tester, Routes.live(LiveMetric.thermal));
     expect(find.textContaining("doesn't let apps read the CPU temperature"),
         findsOneWidget);
+    // Without a body sensor, the battery sensor stands in for the phone.
+    expect(find.text('Measured by the battery sensor'), findsOneWidget);
+    expect(find.text('33.1 °C'), findsOneWidget);
+  });
+
+  testWidgets('thermal page shows the phone temperature with readable charts',
+      (tester) async {
+    final c = await pumpApp(tester);
+    await ticks(tester, c);
+    await go(tester, Routes.live(LiveMetric.thermal));
+    expect(find.text('Phone temperature'), findsOneWidget);
+    expect(find.text("Measured on the phone's body"), findsOneWidget);
+    expect(find.textContaining('Now '), findsWidgets);
+    expect(find.text('41.5 °C'), findsOneWidget); // CPU readout
   });
 }
 
@@ -117,6 +132,7 @@ class _NoSensorsApi extends FakeDeviceApi {
   Future<LiveStats> live() async {
     final s = await super.live();
     s.cpuTempC = null;
+    s.skinTempC = null;
     s.currentNowMa = null;
     return s;
   }

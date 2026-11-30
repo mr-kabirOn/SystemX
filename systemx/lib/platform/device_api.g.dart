@@ -2482,6 +2482,7 @@ class LiveStats {
     required this.thermalStatus,
     this.thermalHeadroom,
     this.cpuTempC,
+    this.skinTempC,
   });
 
   /// SystemClock.elapsedRealtime when read.
@@ -2523,6 +2524,10 @@ class LiveStats {
   /// Hottest CPU thermal zone, when the phone lets apps read it.
   double? cpuTempC;
 
+  /// Body (skin) temperature from the phone's surface sensor, when the
+  /// phone lets apps read it.
+  double? skinTempC;
+
   List<Object?> _toList() {
     return <Object?>[
       timeMs,
@@ -2541,6 +2546,7 @@ class LiveStats {
       thermalStatus,
       thermalHeadroom,
       cpuTempC,
+      skinTempC,
     ];
   }
 
@@ -2566,6 +2572,7 @@ class LiveStats {
       thermalStatus: result[13]! as int,
       thermalHeadroom: result[14] as double?,
       cpuTempC: result[15] as double?,
+      skinTempC: result[16] as double?,
     );
   }
 
@@ -2578,7 +2585,7 @@ class LiveStats {
     if (identical(this, other)) {
       return true;
     }
-    return _deepEquals(timeMs, other.timeMs) && _deepEquals(cpuKhz, other.cpuKhz) && _deepEquals(cpuMaxKhz, other.cpuMaxKhz) && _deepEquals(memTotal, other.memTotal) && _deepEquals(memAvailable, other.memAvailable) && _deepEquals(batteryLevel, other.batteryLevel) && _deepEquals(batteryStatus, other.batteryStatus) && _deepEquals(plugged, other.plugged) && _deepEquals(batteryTempC, other.batteryTempC) && _deepEquals(voltageMv, other.voltageMv) && _deepEquals(currentNowMa, other.currentNowMa) && _deepEquals(rxBytes, other.rxBytes) && _deepEquals(txBytes, other.txBytes) && _deepEquals(thermalStatus, other.thermalStatus) && _deepEquals(thermalHeadroom, other.thermalHeadroom) && _deepEquals(cpuTempC, other.cpuTempC);
+    return _deepEquals(timeMs, other.timeMs) && _deepEquals(cpuKhz, other.cpuKhz) && _deepEquals(cpuMaxKhz, other.cpuMaxKhz) && _deepEquals(memTotal, other.memTotal) && _deepEquals(memAvailable, other.memAvailable) && _deepEquals(batteryLevel, other.batteryLevel) && _deepEquals(batteryStatus, other.batteryStatus) && _deepEquals(plugged, other.plugged) && _deepEquals(batteryTempC, other.batteryTempC) && _deepEquals(voltageMv, other.voltageMv) && _deepEquals(currentNowMa, other.currentNowMa) && _deepEquals(rxBytes, other.rxBytes) && _deepEquals(txBytes, other.txBytes) && _deepEquals(thermalStatus, other.thermalStatus) && _deepEquals(thermalHeadroom, other.thermalHeadroom) && _deepEquals(cpuTempC, other.cpuTempC) && _deepEquals(skinTempC, other.skinTempC);
   }
 
   @override
@@ -2587,7 +2594,7 @@ class LiveStats {
 
   @override
   String toString() {
-    return 'LiveStats(timeMs: $timeMs, cpuKhz: $cpuKhz, cpuMaxKhz: $cpuMaxKhz, memTotal: $memTotal, memAvailable: $memAvailable, batteryLevel: $batteryLevel, batteryStatus: $batteryStatus, plugged: $plugged, batteryTempC: $batteryTempC, voltageMv: $voltageMv, currentNowMa: $currentNowMa, rxBytes: $rxBytes, txBytes: $txBytes, thermalStatus: $thermalStatus, thermalHeadroom: $thermalHeadroom, cpuTempC: $cpuTempC)';
+    return 'LiveStats(timeMs: $timeMs, cpuKhz: $cpuKhz, cpuMaxKhz: $cpuMaxKhz, memTotal: $memTotal, memAvailable: $memAvailable, batteryLevel: $batteryLevel, batteryStatus: $batteryStatus, plugged: $plugged, batteryTempC: $batteryTempC, voltageMv: $voltageMv, currentNowMa: $currentNowMa, rxBytes: $rxBytes, txBytes: $txBytes, thermalStatus: $thermalStatus, thermalHeadroom: $thermalHeadroom, cpuTempC: $cpuTempC, skinTempC: $skinTempC)';
   }
 }
 

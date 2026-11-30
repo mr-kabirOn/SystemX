@@ -4351,4 +4351,21 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get liSpeedMeterSub =>
       'তাৎক্ষণিক ডাউনলোড ও আপলোডের গতি, পাশাপাশি দেখানো হয়';
+
+  @override
+  String get phoneTemp => 'ফোনের তাপমাত্রা';
+
+  @override
+  String get phoneTempBody => 'ফোনের বাইরের অংশে পরিমাপ করা';
+
+  @override
+  String get phoneTempBattery => 'ব্যাটারির সেন্সর দিয়ে পরিমাপ করা';
+
+  @override
+  String get chartPhoneTemp => 'ফোনের বাইরের অংশের তাপমাত্রা';
+
+  @override
+  String tempRange(String now, String low, String high) {
+    return 'এখন $now · সর্বনিম্ন $low · সর্বোচ্চ $high';
+  }
 }

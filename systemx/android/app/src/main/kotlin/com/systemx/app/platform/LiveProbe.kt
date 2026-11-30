@@ -30,12 +30,21 @@ internal class LiveProbe(private val ctx: Context) {
         (0 until coreCount).map { Sys.readLong("/sys/devices/system/cpu/cpu$it/cpufreq/cpuinfo_max_freq") ?: 0L }
     }
 
-    /** Temperature files of CPU thermal zones; empty when the phone hides them. */
-    private val cpuZoneFiles: List<String> by lazy {
-        val types = (0 until 64).mapNotNull { i ->
-            Sys.read("/sys/class/thermal/thermal_zone$i/type")?.let { i to it }
+    /** Thermal zone types by index; empty when the phone hides them. */
+    private val zoneTypes: Map<Int, String> by lazy {
+        (0 until 96).mapNotNull { i ->
+            Sys.read("/sys/class/thermal/thermal_zone$i/type")?.trim()?.let { i to it }
         }.toMap()
-        SysParsers.cpuThermalZones(types).take(12).map { "/sys/class/thermal/thermal_zone$it/temp" }
+    }
+
+    /** Temperature files of CPU thermal zones. */
+    private val cpuZoneFiles: List<String> by lazy {
+        SysParsers.cpuThermalZones(zoneTypes).take(12).map { "/sys/class/thermal/thermal_zone$it/temp" }
+    }
+
+    /** Temperature files of the body (skin) sensors. */
+    private val skinZoneFiles: List<String> by lazy {
+        SysParsers.skinThermalZones(zoneTypes).take(4).map { "/sys/class/thermal/thermal_zone$it/temp" }
     }
 
     fun live(): LiveStats {
@@ -53,6 +62,9 @@ internal class LiveProbe(private val ctx: Context) {
             Sys.readLong("/sys/devices/system/cpu/cpu$i/cpufreq/scaling_cur_freq") ?: 0L
         }
         val cpuTemp = cpuZoneFiles.mapNotNull { f -> Sys.readLong(f)?.let { SysParsers.thermalC(it) } }.maxOrNull()
+        // Body sensors sit below ~70 °C; anything hotter is a mislabelled chip zone.
+        val skinTemp = skinZoneFiles.mapNotNull { f -> Sys.readLong(f)?.let { SysParsers.thermalC(it) } }
+            .filter { it in 5.0..70.0 }.maxOrNull()
 
         val thermalStatus = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
             Sys.safe { pm.currentThermalStatus }?.toLong() ?: -1L
@@ -78,6 +90,7 @@ internal class LiveProbe(private val ctx: Context) {
             thermalStatus = thermalStatus,
             thermalHeadroom = headroom,
             cpuTempC = cpuTemp,
+            skinTempC = skinTemp,
         )
     }
 }
