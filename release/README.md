@@ -94,8 +94,6 @@ shrink code, and this is where a missing keep rule would show up.
 
 ## 6. Optional
 
-- Set `AppLinks.feedbackEmail` in `systemx/lib/core/links.dart` to your
-  public email to show "Send feedback" in Settings.
 - The carrier codes in `systemx/lib/features/device/carriers.dart` were
   checked against public lists in October 2026. Dial a few on your own SIMs;
   if an operator changes one, it's a one-line edit there.
