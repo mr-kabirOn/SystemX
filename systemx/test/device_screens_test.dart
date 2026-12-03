@@ -29,9 +29,10 @@ void main() {
     await openDeviceTab(tester);
 
     expect(find.text('Pixel 8'), findsOneWidget);
-    expect(find.text('GOOGLE · SHIBA'), findsOneWidget);
-    expect(find.text('Google Tensor G3 · 9 cores · 4 nm'), findsOneWidget);
-    expect(find.text('Android 16 · API 36'), findsOneWidget);
+    expect(find.text('GOOGLE'), findsOneWidget);
+    expect(find.text('SHIBA'), findsOneWidget);
+    expect(find.text('Google Tensor G3, 9 cores, 4 nm'), findsOneWidget);
+    expect(find.text('Android 16, API 36'), findsOneWidget);
   });
 
   testWidgets('a category opens with its specs', (tester) async {

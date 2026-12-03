@@ -52,7 +52,7 @@ void main() {
     final list = find.byType(Scrollable).last;
     await tester.scrollUntilVisible(find.text('WhatsApp'), 300,
         scrollable: list);
-    expect(find.text('2.3 GB · cache 90 MB'), findsOneWidget);
+    expect(find.text('2.3 GB, cache 90 MB'), findsOneWidget);
     await tester.tap(find.text('WhatsApp'));
     expect(api.openedApps, ['com.whatsapp']);
 

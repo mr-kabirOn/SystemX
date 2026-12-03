@@ -564,7 +564,9 @@ List<(String, String)> identityRows(AppLocalizations l, DeviceSnapshot snap) {
     if (id?.salesCountry != null || id?.salesCode != null)
       (
         l.upRegion,
-        [id!.salesCountry, id.salesCode].whereType<String>().join(' · '),
+        id!.salesCountry != null && id.salesCode != null
+            ? '${id.salesCountry} (${id.salesCode})'
+            : (id.salesCountry ?? id.salesCode)!,
       ),
   ];
 }

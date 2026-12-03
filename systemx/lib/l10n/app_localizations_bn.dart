@@ -233,7 +233,7 @@ class AppLocalizationsBn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String minutesString = minutesNumberFormat.format(minutes);
 
-    return '$countStringটি পরীক্ষা · প্রায় $minutesString মিনিট';
+    return '$countStringটি পরীক্ষা, প্রায় $minutesString মিনিট';
   }
 
   @override
@@ -1376,7 +1376,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String specSheetHeader(String device, String date) {
-    return '$device স্পেসিফিকেশন · $date';
+    return '$device স্পেসিফিকেশন ($date)';
   }
 
   @override
@@ -1490,7 +1490,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get loadEstimate => 'লোড (আনুমানিক)';
 
   @override
-  String get chartClockLast60 => 'গড় ক্লক · সর্বশেষ ৬০টি মান';
+  String get chartClockLast60 => 'সর্বশেষ ৬০টি মানের গড় ক্লক';
 
   @override
   String get loadEstimateHint =>
@@ -2225,7 +2225,7 @@ class AppLocalizationsBn extends AppLocalizations {
     );
     final String usedString = usedNumberFormat.format(used);
 
-    return '$seenStringটি স্যাটেলাইট শনাক্ত · $usedStringটি ব্যবহৃত';
+    return '$seenStringটি স্যাটেলাইট শনাক্ত, $usedStringটি ব্যবহৃত';
   }
 
   @override
@@ -2261,7 +2261,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String nChargingDetected(String source) {
-    return 'পাওয়া গেছে · $source';
+    return 'পাওয়া গেছে ($source)';
   }
 
   @override
@@ -2271,7 +2271,7 @@ class AppLocalizationsBn extends AppLocalizations {
     );
     final String peakString = peakNumberFormat.format(peak);
 
-    return 'পাওয়া গেছে · $source · সর্বোচ্চ $peakString mA';
+    return 'পাওয়া গেছে ($source), সর্বোচ্চ $peakString mA';
   }
 
   @override
@@ -2284,7 +2284,7 @@ class AppLocalizationsBn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String accuracyString = accuracyNumberFormat.format(accuracy);
 
-    return 'অবস্থান পাওয়া গেছে · $usedStringটি স্যাটেলাইট · ±$accuracyString মি';
+    return 'অবস্থান পাওয়া গেছে, $usedStringটি স্যাটেলাইট, ±$accuracyString মি';
   }
 
   @override
@@ -2346,7 +2346,7 @@ class AppLocalizationsBn extends AppLocalizations {
     );
     final String readString = readNumberFormat.format(read);
 
-    return 'লেখার গতি $writeString MB/s · পড়ার গতি $readString MB/s';
+    return 'লেখার গতি $writeString MB/s, পড়ার গতি $readString MB/s';
   }
 
   @override
@@ -2395,7 +2395,7 @@ class AppLocalizationsBn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String skippedString = skippedNumberFormat.format(skipped);
 
-    return '$passedStringটি উত্তীর্ণ · $failedStringটি ব্যর্থ · $skippedStringটি বাদ';
+    return '$passedStringটি উত্তীর্ণ, $failedStringটি ব্যর্থ, $skippedStringটি বাদ';
   }
 
   @override
@@ -2470,7 +2470,7 @@ class AppLocalizationsBn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
-    return 'সর্বশেষ পরীক্ষা $ago · $totalStringটির মধ্যে $passedStringটি উত্তীর্ণ';
+    return 'সর্বশেষ পরীক্ষা $ago\n$totalStringটির মধ্যে $passedStringটি উত্তীর্ণ';
   }
 
   @override
@@ -2855,7 +2855,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String appsSizeLine(String size, String cache) {
-    return '$size · ক্যাশ $cache';
+    return '$size, ক্যাশ $cache';
   }
 
   @override
@@ -2982,7 +2982,7 @@ class AppLocalizationsBn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String secondsString = secondsNumberFormat.format(seconds);
 
-    return 'চলছে · আর $secondsString সেকেন্ড বাকি';
+    return 'চলছে, আর $secondsString সেকেন্ড বাকি';
   }
 
   @override
@@ -3323,7 +3323,7 @@ class AppLocalizationsBn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
-    return '$time-এ সম্পন্ন · $totalStringটির মধ্যে $passedStringটি উত্তীর্ণ';
+    return '$time-এ সম্পন্ন, $totalStringটির মধ্যে $passedStringটি উত্তীর্ণ';
   }
 
   @override
@@ -3744,7 +3744,7 @@ class AppLocalizationsBn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
-    return 'সর্বশেষ $countStringটি চার্জ · ব্যাটারিতে যুক্ত শতাংশ';
+    return 'সর্বশেষ $countStringটি চার্জে ব্যাটারিতে যুক্ত শতাংশ';
   }
 
   @override
@@ -4025,7 +4025,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String duDownUp(String down, String up) {
-    return '↓ $down · ↑ $up';
+    return '↓ $down    ↑ $up';
   }
 
   @override
@@ -4345,11 +4345,6 @@ class AppLocalizationsBn extends AppLocalizations {
   String get chartPhoneTemp => 'ফোনের বাইরের অংশের তাপমাত্রা';
 
   @override
-  String tempRange(String now, String low, String high) {
-    return 'এখন $now · সর্বনিম্ন $low · সর্বোচ্চ $high';
-  }
-
-  @override
   String get codeImei => 'IMEI দেখুন';
 
   @override
@@ -4401,12 +4396,12 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String upSetupDetail(String date, String ago) {
-    return '$date · $ago আগে। নতুন ফোন সেটআপ করার পর আজকের তারিখ দেখায়।';
+    return '$date ($ago আগে)। নতুন ফোন সেটআপ করার পর আজকের তারিখ দেখায়।';
   }
 
   @override
   String upMadeDetail(String date, String ago) {
-    return '$date · $ago আগে। এটি ফোন তৈরির তারিখ, বিক্রির নয়।';
+    return '$date ($ago আগে)। এটি ফোন তৈরির তারিখ, বিক্রির নয়।';
   }
 
   @override
@@ -4427,4 +4422,18 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get specUpCapacity => 'আপলোড সক্ষমতা';
+
+  @override
+  String ofDesign(String pct) {
+    return 'ডিজাইনের $pct';
+  }
+
+  @override
+  String get rangeNow => 'এখন';
+
+  @override
+  String get rangeLow => 'সর্বনিম্ন';
+
+  @override
+  String get rangeHigh => 'সর্বোচ্চ';
 }

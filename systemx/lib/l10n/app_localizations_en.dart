@@ -232,7 +232,7 @@ class AppLocalizationsEn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String minutesString = minutesNumberFormat.format(minutes);
 
-    return '$countString tests · about $minutesString minutes';
+    return '$countString tests, about $minutesString minutes';
   }
 
   @override
@@ -1381,7 +1381,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String specSheetHeader(String device, String date) {
-    return '$device spec sheet · $date';
+    return '$device spec sheet ($date)';
   }
 
   @override
@@ -1495,7 +1495,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get loadEstimate => 'Load (estimate)';
 
   @override
-  String get chartClockLast60 => 'Average clock · last 60 readings';
+  String get chartClockLast60 => 'Average clock over the last 60 readings';
 
   @override
   String get loadEstimateHint =>
@@ -2229,7 +2229,7 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     final String usedString = usedNumberFormat.format(used);
 
-    return '$seenString satellites seen · $usedString in use';
+    return '$seenString satellites seen, $usedString in use';
   }
 
   @override
@@ -2265,7 +2265,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String nChargingDetected(String source) {
-    return 'Detected · $source';
+    return 'Detected ($source)';
   }
 
   @override
@@ -2275,7 +2275,7 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     final String peakString = peakNumberFormat.format(peak);
 
-    return 'Detected · $source · $peakString mA peak';
+    return 'Detected ($source), peak $peakString mA';
   }
 
   @override
@@ -2288,7 +2288,7 @@ class AppLocalizationsEn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String accuracyString = accuracyNumberFormat.format(accuracy);
 
-    return 'Location found · $usedString satellites · ±$accuracyString m';
+    return 'Location found, $usedString satellites, ±$accuracyString m';
   }
 
   @override
@@ -2350,7 +2350,7 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     final String readString = readNumberFormat.format(read);
 
-    return 'Write $writeString MB/s · read $readString MB/s';
+    return 'Write $writeString MB/s, read $readString MB/s';
   }
 
   @override
@@ -2399,7 +2399,7 @@ class AppLocalizationsEn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String skippedString = skippedNumberFormat.format(skipped);
 
-    return '$passedString passed · $failedString failed · $skippedString skipped';
+    return '$passedString passed, $failedString failed, $skippedString skipped';
   }
 
   @override
@@ -2474,7 +2474,7 @@ class AppLocalizationsEn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
-    return 'Last checkup $ago · $passedString of $totalString passed';
+    return 'Last checkup $ago\n$passedString of $totalString passed';
   }
 
   @override
@@ -2861,7 +2861,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String appsSizeLine(String size, String cache) {
-    return '$size · cache $cache';
+    return '$size, cache $cache';
   }
 
   @override
@@ -2990,7 +2990,7 @@ class AppLocalizationsEn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String secondsString = secondsNumberFormat.format(seconds);
 
-    return 'Running · $secondsString s left';
+    return 'Running, $secondsString s left';
   }
 
   @override
@@ -3334,7 +3334,7 @@ class AppLocalizationsEn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
-    return 'Completed at $time · $passedString of $totalString passed';
+    return 'Completed at $time, $passedString of $totalString passed';
   }
 
   @override
@@ -3764,7 +3764,7 @@ class AppLocalizationsEn extends AppLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
-    return 'Last $countString charges · percent of battery gained';
+    return 'Percent of battery gained in the last $countString charges';
   }
 
   @override
@@ -4050,7 +4050,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String duDownUp(String down, String up) {
-    return '↓ $down · ↑ $up';
+    return '↓ $down    ↑ $up';
   }
 
   @override
@@ -4371,11 +4371,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get chartPhoneTemp => 'Body temperature';
 
   @override
-  String tempRange(String now, String low, String high) {
-    return 'Now $now · Low $low · High $high';
-  }
-
-  @override
   String get codeImei => 'Show IMEI';
 
   @override
@@ -4427,12 +4422,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String upSetupDetail(String date, String ago) {
-    return '$date · $ago ago. A new phone shows today\'s date once it\'s set up.';
+    return '$date ($ago ago). A new phone shows today\'s date once it\'s set up.';
   }
 
   @override
   String upMadeDetail(String date, String ago) {
-    return '$date · $ago ago. The date the phone was built, not sold.';
+    return '$date ($ago ago). The date the phone was built, not sold.';
   }
 
   @override
@@ -4453,4 +4448,18 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get specUpCapacity => 'Upload capacity';
+
+  @override
+  String ofDesign(String pct) {
+    return '$pct of design';
+  }
+
+  @override
+  String get rangeNow => 'Now';
+
+  @override
+  String get rangeLow => 'Low';
+
+  @override
+  String get rangeHigh => 'High';
 }

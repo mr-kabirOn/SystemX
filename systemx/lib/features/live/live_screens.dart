@@ -160,11 +160,10 @@ class LiveDetailScreen extends ConsumerWidget {
                 Text(b.batteryStatus(s.batteryStatus), style: context.text.titleLarge),
                 const SizedBox(height: 4),
                 if (ma != null)
-                  Text('${ma > 0 ? '+' : ''}$ma mA · ${formatDouble(watts!)} W',
+                  MetaLine(['${ma > 0 ? '+' : ''}$ma mA', '${formatDouble(watts!)} W'],
                       style: SxText.readout(16, sx.ink)),
-                const SizedBox(height: 4),
-                Text('${b.powerSource(s.plugged)} · ${formatTemp(s.batteryTempC, unit)}',
-                    style: context.text.bodySmall),
+                const SizedBox(height: 6),
+                MetaLine([b.powerSource(s.plugged), formatTemp(s.batteryTempC, unit)]),
               ]),
             ),
           ]),
@@ -239,16 +238,17 @@ class LiveDetailScreen extends ConsumerWidget {
     String t(double c) => formatTemp(c, unit);
     final body = s.skinTempC != null;
 
-    /// "Now · Low · High" above a temperature chart, so values are readable
+    /// Now / Low / High above a temperature chart, so values are readable
     /// without dragging across it.
     Widget range(List<double> v) => v.isEmpty
         ? const SizedBox.shrink()
         : Padding(
-            padding: const EdgeInsets.only(top: 2, bottom: 6),
-            child: Text(
-              l.tempRange(t(v.last), t(v.reduce(math.min)), t(v.reduce(math.max))),
-              style: context.text.bodySmall,
-            ),
+            padding: const EdgeInsets.only(top: 6, bottom: 8),
+            child: StatStrip([
+              (l.rangeNow, t(v.last)),
+              (l.rangeLow, t(v.reduce(math.min))),
+              (l.rangeHigh, t(v.reduce(math.max))),
+            ]),
           );
 
     /// A temperature chart with at least a 4° span, so a 0.1° wobble stays a

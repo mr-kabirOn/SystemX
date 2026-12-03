@@ -509,7 +509,7 @@ abstract class AppLocalizations {
   /// No description provided for @checkupMeta.
   ///
   /// In en, this message translates to:
-  /// **'{count} tests · about {minutes} minutes'**
+  /// **'{count} tests, about {minutes} minutes'**
   String checkupMeta(int count, int minutes);
 
   /// No description provided for @checkupBody.
@@ -2519,7 +2519,7 @@ abstract class AppLocalizations {
   /// No description provided for @specSheetHeader.
   ///
   /// In en, this message translates to:
-  /// **'{device} spec sheet · {date}'**
+  /// **'{device} spec sheet ({date})'**
   String specSheetHeader(String device, String date);
 
   /// No description provided for @specSheetSubject.
@@ -2729,7 +2729,7 @@ abstract class AppLocalizations {
   /// No description provided for @chartClockLast60.
   ///
   /// In en, this message translates to:
-  /// **'Average clock · last 60 readings'**
+  /// **'Average clock over the last 60 readings'**
   String get chartClockLast60;
 
   /// No description provided for @loadEstimateHint.
@@ -4049,7 +4049,7 @@ abstract class AppLocalizations {
   /// No description provided for @gpsSatellites.
   ///
   /// In en, this message translates to:
-  /// **'{seen} satellites seen · {used} in use'**
+  /// **'{seen} satellites seen, {used} in use'**
   String gpsSatellites(int seen, int used);
 
   /// No description provided for @maxTouches.
@@ -4073,19 +4073,19 @@ abstract class AppLocalizations {
   /// No description provided for @nChargingDetected.
   ///
   /// In en, this message translates to:
-  /// **'Detected · {source}'**
+  /// **'Detected ({source})'**
   String nChargingDetected(String source);
 
   /// No description provided for @nChargingPeak.
   ///
   /// In en, this message translates to:
-  /// **'Detected · {source} · {peak} mA peak'**
+  /// **'Detected ({source}), peak {peak} mA'**
   String nChargingPeak(String source, int peak);
 
   /// No description provided for @nGpsFix.
   ///
   /// In en, this message translates to:
-  /// **'Location found · {used} satellites · ±{accuracy} m'**
+  /// **'Location found, {used} satellites, ±{accuracy} m'**
   String nGpsFix(int used, int accuracy);
 
   /// No description provided for @nGpsNoFix.
@@ -4121,7 +4121,7 @@ abstract class AppLocalizations {
   /// No description provided for @nStorageSpeed.
   ///
   /// In en, this message translates to:
-  /// **'Write {write} MB/s · read {read} MB/s'**
+  /// **'Write {write} MB/s, read {read} MB/s'**
   String nStorageSpeed(int write, int read);
 
   /// No description provided for @nTouches.
@@ -4145,7 +4145,7 @@ abstract class AppLocalizations {
   /// No description provided for @reportCounts.
   ///
   /// In en, this message translates to:
-  /// **'{passed} passed · {failed} failed · {skipped} skipped'**
+  /// **'{passed} passed, {failed} failed, {skipped} skipped'**
   String reportCounts(int passed, int failed, int skipped);
 
   /// No description provided for @secondsElapsed.
@@ -4211,7 +4211,7 @@ abstract class AppLocalizations {
   /// No description provided for @lastCheckupLine.
   ///
   /// In en, this message translates to:
-  /// **'Last checkup {ago} · {passed} of {total} passed'**
+  /// **'Last checkup {ago}\n{passed} of {total} passed'**
   String lastCheckupLine(String ago, int passed, int total);
 
   /// No description provided for @alertsTitle.
@@ -4853,7 +4853,7 @@ abstract class AppLocalizations {
   /// No description provided for @appsSizeLine.
   ///
   /// In en, this message translates to:
-  /// **'{size} · cache {cache}'**
+  /// **'{size}, cache {cache}'**
   String appsSizeLine(String size, String cache);
 
   /// No description provided for @appsSearch.
@@ -5027,7 +5027,7 @@ abstract class AppLocalizations {
   /// No description provided for @stRunning.
   ///
   /// In en, this message translates to:
-  /// **'Running · {seconds} s left'**
+  /// **'Running, {seconds} s left'**
   String stRunning(int seconds);
 
   /// No description provided for @stPerformance.
@@ -5561,7 +5561,7 @@ abstract class AppLocalizations {
   /// No description provided for @upHardwareDoneAt.
   ///
   /// In en, this message translates to:
-  /// **'Completed at {time} · {passed} of {total} passed'**
+  /// **'Completed at {time}, {passed} of {total} passed'**
   String upHardwareDoneAt(String time, int passed, int total);
 
   /// No description provided for @upIdentityTitle.
@@ -6173,7 +6173,7 @@ abstract class AppLocalizations {
   /// No description provided for @csChartSub.
   ///
   /// In en, this message translates to:
-  /// **'Last {count} charges · percent of battery gained'**
+  /// **'Percent of battery gained in the last {count} charges'**
   String csChartSub(int count);
 
   /// No description provided for @csShort.
@@ -6467,7 +6467,7 @@ abstract class AppLocalizations {
   /// No description provided for @duDownUp.
   ///
   /// In en, this message translates to:
-  /// **'↓ {down} · ↑ {up}'**
+  /// **'↓ {down}    ↑ {up}'**
   String duDownUp(String down, String up);
 
   /// No description provided for @duSystem.
@@ -7016,12 +7016,6 @@ abstract class AppLocalizations {
   /// **'Body temperature'**
   String get chartPhoneTemp;
 
-  /// No description provided for @tempRange.
-  ///
-  /// In en, this message translates to:
-  /// **'Now {now} · Low {low} · High {high}'**
-  String tempRange(String now, String low, String high);
-
   /// No description provided for @codeImei.
   ///
   /// In en, this message translates to:
@@ -7121,13 +7115,13 @@ abstract class AppLocalizations {
   /// No description provided for @upSetupDetail.
   ///
   /// In en, this message translates to:
-  /// **'{date} · {ago} ago. A new phone shows today\'s date once it\'s set up.'**
+  /// **'{date} ({ago} ago). A new phone shows today\'s date once it\'s set up.'**
   String upSetupDetail(String date, String ago);
 
   /// No description provided for @upMadeDetail.
   ///
   /// In en, this message translates to:
-  /// **'{date} · {ago} ago. The date the phone was built, not sold.'**
+  /// **'{date} ({ago} ago). The date the phone was built, not sold.'**
   String upMadeDetail(String date, String ago);
 
   /// No description provided for @upCyclesDetail.
@@ -7153,6 +7147,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Upload capacity'**
   String get specUpCapacity;
+
+  /// No description provided for @ofDesign.
+  ///
+  /// In en, this message translates to:
+  /// **'{pct} of design'**
+  String ofDesign(String pct);
+
+  /// No description provided for @rangeNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Now'**
+  String get rangeNow;
+
+  /// No description provided for @rangeLow.
+  ///
+  /// In en, this message translates to:
+  /// **'Low'**
+  String get rangeLow;
+
+  /// No description provided for @rangeHigh.
+  ///
+  /// In en, this message translates to:
+  /// **'High'**
+  String get rangeHigh;
 }
 
 class _AppLocalizationsDelegate

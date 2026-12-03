@@ -26,7 +26,7 @@ Future<AutoResult> runWifi(DeviceInfoApi api, AppLocalizations l) async {
     if (!n.wifiEnabled) return (TestStatus.skipped, l.nWifiOff);
     if (n.transport == 'wifi') {
       return (TestStatus.passed,
-          [l.nConnected, if (n.rssi != null) '${n.rssi} dBm'].join(' · '));
+          [l.nConnected, if (n.rssi != null) '${n.rssi} dBm'].join(', '));
     }
     return (TestStatus.passed, l.nOnNotConnected);
   } catch (_) {
@@ -66,7 +66,7 @@ Future<AutoResult> runMobileSignal(DeviceInfoApi api, AppLocalizations l) async 
     final n = await api.network();
     final level = n.signalLevel;
     if (level == null) return (TestStatus.skipped, l.nNoSignalInfo);
-    final note = [?n.operatorName, l.signalBars(level)].join(' · ');
+    final note = [?n.operatorName, l.signalBars(level)].join(', ');
     return (level > 0 ? TestStatus.passed : TestStatus.failed, level > 0 ? note : l.nNoSignal);
   } catch (_) {
     return (TestStatus.failed, l.nCouldNotRead);
@@ -268,7 +268,7 @@ class _GpsTestState extends ConsumerState<GpsTest> {
         detail: [
           if (s?.accuracy != null) '±${s!.accuracy!.round()} m',
           l.secondsElapsed(_clock.elapsed.inSeconds),
-        ].join(' · '),
+        ].join(', '),
       ),
     );
   }
@@ -420,7 +420,7 @@ class _ChargingTestState extends ConsumerState<ChargingTest> {
         color: plugged ? context.sx.battery : null,
         text: plugged ? l.measuring : l.waitingForCharger,
         detail: plugged && s.currentNowMa != null
-            ? '${s.currentNowMa} mA · ${formatDouble(s.currentNowMa!.abs() * s.voltageMv / 1e6)} W'
+            ? '${s.currentNowMa} mA, ${formatDouble(s.currentNowMa!.abs() * s.voltageMv / 1e6)} W'
             : null,
       ),
     );

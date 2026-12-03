@@ -72,11 +72,11 @@ Future<Uint8List> buildReportPdf(
   final b = SpecBuilder(l);
   final facts = <(String, String)>[
     if (identity != null) (l.specModelName, '${identity.manufacturer} ${identity.marketName} (${identity.model})'),
-    if (system != null) (l.specAndroidVersion, '${androidName(system.sdk)} · ${l.specSecurityPatch} ${system.securityPatch ?? '–'}'),
+    if (system != null) (l.specAndroidVersion, '${androidName(system.sdk)}, ${l.specSecurityPatch} ${system.securityPatch ?? '–'}'),
     if (snap?.cpu != null) (l.specChip, SpecBuilder.chipName(snap!.cpu!) ?? '–'),
     if (snap?.memory != null) (l.specInstalled, formatAdvertisedRam(snap!.memory!.total)),
     if (snap?.storage != null) (l.specTotal, formatStorage(snap!.storage!.total)),
-    if (snap?.battery != null) (l.factorBattery, '${b.batteryHealth(snap!.battery!.health)}${snap.battery!.cycleCount == null ? '' : ' · ${l.cyclesCount(snap.battery!.cycleCount!)}'}'),
+    if (snap?.battery != null) (l.factorBattery, '${b.batteryHealth(snap!.battery!.health)}${snap.battery!.cycleCount == null ? '' : ', ${l.cyclesCount(snap.battery!.cycleCount!)}'}'),
   ];
 
   final doc = pw.Document(title: l.reportTitle, author: 'SystemX');

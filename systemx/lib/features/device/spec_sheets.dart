@@ -49,6 +49,7 @@ class SpecBuilder {
     String? hint,
     SpecTone tone = SpecTone.neutral,
     SpecAction? action,
+    String? detail,
   }) {
     if (value == null || value.isEmpty && action == null) {
       _specs.add(
@@ -61,7 +62,8 @@ class SpecBuilder {
         ),
       );
     } else {
-      _specs.add(Spec(label, value, hint: hint, tone: tone, action: action));
+      _specs.add(Spec(label, value,
+          hint: hint, tone: tone, action: action, detail: detail));
     }
   }
 
@@ -250,7 +252,7 @@ class SpecBuilder {
         l.localeName,
       ),
     );
-    _add(l.specBuildType, '${s.buildType} · ${s.tags}');
+    _add(l.specBuildType, s.buildType, detail: s.tags);
     _add(l.specIncremental, s.incremental);
     _add(l.specFingerprint, s.fingerprint);
 
@@ -351,7 +353,7 @@ class SpecBuilder {
       final hint = [
         if (core.partName != null) core.partName!,
         if (max != null) l.maxFreq(formatFreqKhz(max)),
-      ].join(' · ');
+      ].join(', ');
       _add(
         l.coreN(core.index),
         !core.online
@@ -392,7 +394,8 @@ class SpecBuilder {
     _add(l.specUsable, formatBytes(m.total), hint: l.usableHint);
     _add(
       l.specInUse,
-      '${formatBytes(used)} · $pct%',
+      formatBytes(used),
+      detail: '$pct%',
       tone: pct >= 90 ? SpecTone.warn : SpecTone.neutral,
     );
     _add(l.specAvailable, formatBytes(m.available));
@@ -420,7 +423,8 @@ class SpecBuilder {
     _add(l.specTotal, formatStorage(st.total));
     _add(
       l.specUsed,
-      '${formatStorage(used)} · $pct%',
+      formatStorage(used),
+      detail: '$pct%',
       tone: pct >= 90 ? SpecTone.warn : SpecTone.neutral,
       action: const OpenSettings(SettingsActions.storage),
     );
@@ -517,7 +521,8 @@ class SpecBuilder {
       final watts = now.abs() * b.voltageMv / 1e6;
       _add(
         l.specCurrentNow,
-        '${now > 0 ? '+' : ''}$now mA · ${formatDouble(watts)} W',
+        '${now > 0 ? '+' : ''}$now mA',
+        detail: '${formatDouble(watts)} W',
       );
     } else {
       _add(l.specCurrentNow, null);
@@ -558,11 +563,12 @@ class SpecBuilder {
     final design = b.designCapacityMah;
     if (est != null) {
       final pct = design != null && design > 0
-          ? ' · ${(est * 100 / design).round()}%'
-          : '';
+          ? l.ofDesign('${(est * 100 / design).round()}%')
+          : null;
       _add(
         l.specEstCapacity,
-        '${est.round()} mAh$pct',
+        '${est.round()} mAh',
+        detail: pct,
         hint: l.estCapacityHint,
       );
     } else {
@@ -587,12 +593,10 @@ class SpecBuilder {
       hint: l.sizeHint,
     );
     _add(l.specAspect, aspectRatio(d.width, d.height));
-    _add(l.specDensity, '${d.densityDpi} dpi · ${densityBucket(d.densityDpi)}');
+    _add(l.specDensity, '${d.densityDpi} dpi', detail: densityBucket(d.densityDpi));
     _add(l.specRefreshRate, '${d.refreshRate.round()} Hz');
-    _add(
-      l.specRefreshRates,
-      d.refreshRates.map((r) => '${formatDouble(r)} Hz').join(', '),
-    );
+    _list(l.specRefreshRates,
+        [for (final r in d.refreshRates) '${formatDouble(r)} Hz']);
     _add(
       l.specHdr,
       d.hdrTypes.isEmpty ? l.notSupported : d.hdrTypes.join(', '),
@@ -671,7 +675,7 @@ class SpecBuilder {
       }
       _opt('BSSID', n.bssid);
       if (n.rssi case final rssi?) {
-        _add(l.specSignal, '$rssi dBm · ${wifiQuality(rssi)}');
+        _add(l.specSignal, '$rssi dBm', detail: wifiQuality(rssi));
       }
       _add(l.specWifiStandard, wifiStandardName(n.wifiStandard));
       if (n.freqMhz case final f?) {
@@ -700,8 +704,8 @@ class SpecBuilder {
     _opt(l.specCountry, n.networkCountry);
     _add(l.specRoaming, _yesNo(n.roaming));
     if (n.signalLevel case final level?) {
-      final dbm = n.signalDbm == null ? '' : ' · ${n.signalDbm} dBm';
-      _add(l.specSignal, '${l.signalBars(level)}$dbm');
+      _add(l.specSignal, l.signalBars(level),
+          detail: n.signalDbm == null ? null : '${n.signalDbm} dBm');
     }
     if (n.phonePermission) {
       _add(l.specNetworkType, n.dataNetworkType);
@@ -800,7 +804,8 @@ class SpecBuilder {
       if (c.sensorWmm != null && c.sensorHmm != null) {
         _add(
           l.specSensorSize,
-          '${opticalFormat(c.sensorWmm!, c.sensorHmm!)} · ${formatDouble(c.sensorWmm!)} × ${formatDouble(c.sensorHmm!)} mm',
+          opticalFormat(c.sensorWmm!, c.sensorHmm!),
+          detail: '${formatDouble(c.sensorWmm!)} × ${formatDouble(c.sensorHmm!)} mm',
         );
       }
       _add(
@@ -842,7 +847,7 @@ class SpecBuilder {
     for (final group in SensorGroup.values) {
       final members = sorted.where((s) => sensorGroup(s.type) == group).toList();
       if (members.isEmpty) continue;
-      _section('${_groupName(group)} · ${members.length}');
+      _section('${_groupName(group)} (${members.length})');
       for (final s in members) {
         _specs.add(
           Spec(
@@ -934,17 +939,15 @@ class SpecBuilder {
       if (types.isEmpty) continue;
       _section(kind == 'video/' ? l.secVideoCodecs : l.secAudioCodecs);
       for (final t in types) {
-        _specs.add(
-          Spec(
-            _codecNames[t] ?? t,
-            [
-              if (dec.containsKey(t))
-                part(dec[t], l.codecDecodeHw, l.codecDecodeSw, l.codecDecode),
-              if (enc.containsKey(t))
-                part(enc[t], l.codecEncodeHw, l.codecEncodeSw, l.codecEncode),
-            ].join(' · '),
-          ),
-        );
+        // Decoding on the first line, encoding under it.
+        final parts = [
+          if (dec.containsKey(t))
+            part(dec[t], l.codecDecodeHw, l.codecDecodeSw, l.codecDecode),
+          if (enc.containsKey(t))
+            part(enc[t], l.codecEncodeHw, l.codecEncodeSw, l.codecEncode),
+        ];
+        _specs.add(Spec(_codecNames[t] ?? t, parts.first,
+            detail: parts.length > 1 ? parts[1] : null));
       }
     }
   }
@@ -1100,7 +1103,7 @@ class SpecBuilder {
 
   String? summary(DeviceCategory c, DeviceSnapshot s) {
     String join(List<String?> parts) =>
-        parts.whereType<String>().where((p) => p.isNotEmpty).join(' · ');
+        parts.whereType<String>().where((p) => p.isNotEmpty).join(', ');
     switch (c) {
       case DeviceCategory.device:
         final d = s.identity;

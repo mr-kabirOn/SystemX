@@ -50,7 +50,7 @@ void main() {
     expect(find.text('Last 30 days'), findsWidgets);
     expect(find.text('Yesterday'), findsOneWidget);
     expect(find.text('Facebook'), findsOneWidget);
-    expect(find.text('↓ 1.3 GB · ↑ 12 MB'), findsOneWidget);
+    expect(find.text('↓ 1.3 GB    ↑ 12 MB'), findsOneWidget);
     expect(find.text('Hotspot and tethering'), findsOneWidget);
 
     await tester.tap(find.text('Wi-Fi').first);

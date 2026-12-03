@@ -65,10 +65,10 @@ class TestsScreen extends ConsumerWidget {
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(l.lastCheckup, style: context.text.titleSmall),
-                  Text(
-                    '${formatDate(last.at, l.localeName)} · ${l.passedOf(last.count(TestStatus.passed), last.results.length)}',
-                    style: context.text.bodySmall,
-                  ),
+                  MetaLine([
+                    formatDate(last.at, l.localeName),
+                    l.passedOf(last.count(TestStatus.passed), last.results.length),
+                  ]),
                 ]),
               ),
               Icon(Icons.chevron_right_rounded, color: sx.muted),

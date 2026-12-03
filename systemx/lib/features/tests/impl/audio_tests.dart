@@ -125,7 +125,7 @@ class _MicrophoneTestState extends ConsumerState<MicrophoneTest> {
             question: l.qHeardVoice,
             done: widget.done,
             passNote: note,
-            failNote: quiet ? '${l.nVeryQuiet} · $note' : note,
+            failNote: quiet ? '${l.nVeryQuiet}, $note' : note,
             extra: TextButton(onPressed: _record, child: Text(l.recordAgain)),
           ),
         _ => const SizedBox(height: 48),

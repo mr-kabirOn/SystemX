@@ -29,15 +29,15 @@ class DeviceScreen extends ConsumerWidget {
     final patch = parsePatch(system?.securityPatch);
     final heroTitle = identity?.marketName ?? l.deviceHeroTitle;
     final heroEyebrow = identity == null
-        ? 'Android'
-        : '${identity.manufacturer} · ${identity.codename}';
+        ? ['Android']
+        : [identity.manufacturer, identity.codename];
     final heroSub = system == null
         ? null
         : [
             androidName(system.sdk),
             if (patch != null)
               l.securityPatchOn(formatDate(patch, l.localeName)),
-          ].join(' · ');
+          ];
 
     return PageScaffold(
       title: l.deviceTitle,
@@ -85,14 +85,14 @@ class DeviceScreen extends ConsumerWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Eyebrow(heroEyebrow, color: sx.onHero),
+                  Eyebrow.parts(heroEyebrow, color: sx.onHero),
                   const SizedBox(height: 6),
                   Text(heroTitle,
                       style: context.text.headlineSmall
                           ?.copyWith(color: Colors.white)),
                   if (heroSub != null) ...[
                     const SizedBox(height: 4),
-                    Text(heroSub,
+                    MetaLine(heroSub,
                         style:
                             context.text.bodySmall?.copyWith(color: sx.onHero)),
                   ],

@@ -424,13 +424,10 @@ class _Rate extends StatelessWidget {
           style: rate == null ? context.text.bodyMedium : context.text.titleMedium,
         ),
         const SizedBox(height: 2),
-        Text(
-          [
-            l.bhHours(formatDouble(hours)),
-            if (rate != null && hours < 3) l.bhLowConfidence,
-          ].join(' · '),
-          style: context.text.bodySmall,
-        ),
+        MetaLine([
+          l.bhHours(formatDouble(hours)),
+          if (rate != null && hours < 3) l.bhLowConfidence,
+        ]),
       ]),
     );
   }

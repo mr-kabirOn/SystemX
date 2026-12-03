@@ -59,6 +59,7 @@ class SpecRow extends StatelessWidget {
     return InfoRow(
       label: spec.label,
       value: spec.value,
+      detail: spec.detail,
       hint: spec.hint,
       items: spec.items,
       valueColor: color,

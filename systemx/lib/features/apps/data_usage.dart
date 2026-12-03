@@ -314,7 +314,7 @@ class _DayCard extends StatelessWidget {
       gradient: heroGradient(sx),
       padding: const EdgeInsets.all(20),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Eyebrow('$name · $when', color: sx.onHero.withValues(alpha: 0.8)),
+        Eyebrow.parts([name, when], color: sx.onHero.withValues(alpha: 0.8)),
         const SizedBox(height: 8),
         Text(formatStorage(rx + tx), style: SxText.readout(34, sx.onHero, weight: FontWeight.w600)),
         const SizedBox(height: 16),

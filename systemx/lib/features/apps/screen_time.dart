@@ -244,8 +244,8 @@ class _DayCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Eyebrow(
-            '${l.stmTitle} · $title',
+          Eyebrow.parts(
+            [l.stmTitle, title],
             color: sx.onHero.withValues(alpha: 0.8),
           ),
           const SizedBox(height: 8),
@@ -385,7 +385,7 @@ class _AppRow extends StatelessWidget {
     final details = [
       l.stmOpens(app.opens),
       if (app.batteryPct case final b?) b < 1 ? l.stmAppBatteryLow : l.stmAppBattery(batteryPoints(b)),
-    ].join(' · ');
+    ].join(', ');
     return InkWell(
       onTap: onTap,
       child: Padding(

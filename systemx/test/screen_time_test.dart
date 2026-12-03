@@ -55,7 +55,7 @@ void main() {
     expect(find.text('42%'), findsOneWidget); // battery with screen on
     expect(find.text('Daily average 3 h 50 min'), findsOneWidget);
     expect(find.text('Facebook'), findsOneWidget);
-    expect(find.text('Opened 21 times · ≈13% battery'), findsOneWidget);
+    expect(find.text('Opened 21 times, ≈13% battery'), findsOneWidget);
 
     final now = DateTime.now();
     final first = DateFormat.E('en').format(DateTime(now.year, now.month, now.day - 6));

@@ -362,7 +362,7 @@ class SessionCard extends ConsumerWidget {
           [
             if (showDate) DateFormat.MMMEd(l.localeName).format(start),
             '${time.format(start)} – ${end == null ? l.csNow : time.format(end)}',
-          ].join(' · '),
+          ].join(', '),
           style: context.text.titleSmall,
         ),
       ),

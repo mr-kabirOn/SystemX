@@ -116,16 +116,21 @@ void main() {
       expect(find(DeviceCategory.memory, 'Usable by Android').value, '7.6 GB');
     });
 
+    test('display lists refresh rates and memory splits out the percent', () {
+      final rates = find(DeviceCategory.display, 'Supported refresh rates');
+      expect(rates.items, isNotEmpty);
+      expect(rates.items!.every((r) => r.endsWith(' Hz')), isTrue);
+      final inUse = find(DeviceCategory.memory, 'In use');
+      expect(inUse.value.contains('·'), isFalse);
+      expect(inUse.detail, endsWith('%'));
+    });
+
     test('battery power, capacity estimate and temperature unit', () {
-      expect(
-        find(DeviceCategory.battery, 'Current now').value,
-        '+2140 mA · 9 W',
-      );
+      final current = find(DeviceCategory.battery, 'Current now');
+      expect((current.value, current.detail), ('+2140 mA', '9 W'));
       // 3284 mAh left at 78% -> about 4210 mAh, 92% of 4575.
-      expect(
-        find(DeviceCategory.battery, 'Estimated full capacity').value,
-        '4210 mAh · 92%',
-      );
+      final est = find(DeviceCategory.battery, 'Estimated full capacity');
+      expect((est.value, est.detail), ('4210 mAh', '92% of design'));
       final f = SpecBuilder(l, tempUnit: TempUnit.fahrenheit, now: now)
           .build(DeviceCategory.battery, snap)
           .expand((x) => x.specs)
@@ -263,27 +268,27 @@ void main() {
 
     test('codecs collapse to one row per format', () {
       final avc = find(DeviceCategory.media, 'H.264 (AVC)');
-      expect(avc.value, 'Decode (hardware) · Encode (software)');
+      expect((avc.value, avc.detail), ('Decode (hardware)', 'Encode (software)'));
     });
 
     test('summaries match the design mockup', () {
       final b = builder();
-      expect(b.summary(DeviceCategory.system, snap), 'Android 16 · API 36');
+      expect(b.summary(DeviceCategory.system, snap), 'Android 16, API 36');
       expect(
         b.summary(DeviceCategory.processor, snap),
-        'Google Tensor G3 · 9 cores · 4 nm',
+        'Google Tensor G3, 9 cores, 4 nm',
       );
-      expect(b.summary(DeviceCategory.memory, snap), '8 GB · 2.9 GB free');
-      expect(b.summary(DeviceCategory.storage, snap), '128 GB · 41 GB free');
+      expect(b.summary(DeviceCategory.memory, snap), '8 GB, 2.9 GB free');
+      expect(b.summary(DeviceCategory.storage, snap), '128 GB, 41 GB free');
       expect(
         b.summary(DeviceCategory.display, snap),
-        '6.2" · 1080×2400 · 120 Hz',
+        '6.2", 1080×2400, 120 Hz',
       );
       expect(
         b.summary(DeviceCategory.network, snap),
-        'Wi-Fi 6 · 5 GHz · -52 dBm',
+        'Wi-Fi 6, 5 GHz, -52 dBm',
       );
-      expect(b.summary(DeviceCategory.cameras, snap), '2 cameras · 50 MP main');
+      expect(b.summary(DeviceCategory.cameras, snap), '2 cameras, 50 MP main');
       expect(b.summary(DeviceCategory.device, const DeviceSnapshot()), isNull);
     });
 

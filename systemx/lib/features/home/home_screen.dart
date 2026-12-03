@@ -187,13 +187,13 @@ class HomeScreen extends ConsumerWidget {
                 value: s == null ? '–' : '${s.batteryLevel}',
                 unit: '%',
                 color: sx.battery,
-                sub: s == null
+                subParts: s == null
                     ? null
                     : [
                         formatTemp(s.batteryTempC, unit),
                         if (ma != null && ma > 0)
                           '${formatDouble(ma * s.voltageMv / 1e6)} W',
-                      ].join(' · '),
+                      ],
                 visual: MeterBar(value: (s?.batteryLevel ?? 0) / 100, color: sx.battery),
                 onTap: () => context.push(Routes.live(LiveMetric.battery)),
               ),
@@ -226,12 +226,12 @@ class HomeScreen extends ConsumerWidget {
                 value: s == null ? '–' : formatTemp(phoneTempC(s), unit).split(' ').first,
                 unit: s == null ? null : formatTemp(phoneTempC(s), unit).split(' ').last,
                 color: sx.thermal,
-                sub: s == null
+                subParts: s == null
                     ? null
                     : [
                         thermalStatusName(l, s.thermalStatus),
                         if (headroom != null) l.headroom(headroomPercent(headroom)),
-                      ].join(' · '),
+                      ],
                 visual: MeterBar(
                     value: headroom == null ? 0 : (1 - headroom).clamp(0.0, 1.0),
                     color: s == null ? sx.thermal : thermalColor(sx, s.thermalStatus)),

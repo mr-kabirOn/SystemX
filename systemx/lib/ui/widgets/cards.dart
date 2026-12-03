@@ -59,16 +59,24 @@ LinearGradient heroGradient(SxColors sx) => LinearGradient(
 
 /// Uppercase label used above values and sections.
 class Eyebrow extends StatelessWidget {
-  const Eyebrow(this.text, {super.key, this.color});
+  const Eyebrow(this.text, {super.key, this.color}) : parts = null;
+
+  /// Several short labels split by thin rules ("SAMSUNG | E3Q").
+  const Eyebrow.parts(List<String> this.parts, {super.key, this.color}) : text = '';
 
   final String text;
+  final List<String>? parts;
   final Color? color;
 
   @override
-  Widget build(BuildContext context) => Text(
-        text.toUpperCase(),
-        style: SxText.eyebrow(color ?? context.sx.muted),
-      );
+  Widget build(BuildContext context) {
+    final style = SxText.eyebrow(color ?? context.sx.muted);
+    final list = parts;
+    if (list != null) {
+      return MetaLine([for (final p in list) p.toUpperCase()], style: style, singleLine: true);
+    }
+    return Text(text.toUpperCase(), style: style);
+  }
 }
 
 /// Section heading with consistent spacing in scrolling lists.
@@ -113,6 +121,7 @@ class StatTile extends StatelessWidget {
     required this.color,
     this.unit,
     this.sub,
+    this.subParts,
     this.visual,
     this.onTap,
   });
@@ -121,6 +130,9 @@ class StatTile extends StatelessWidget {
   final String value;
   final String? unit;
   final String? sub;
+
+  /// Instead of [sub]: short facts split by thin rules.
+  final List<String>? subParts;
   final Color color;
   final Widget? visual;
   final VoidCallback? onTap;
@@ -129,7 +141,7 @@ class StatTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final sx = context.sx;
     return Semantics(
-      label: '$label $value${unit ?? ''}. ${sub ?? ''}',
+      label: '$label $value${unit ?? ''}. ${sub ?? subParts?.join(', ') ?? ''}',
       button: onTap != null,
       excludeSemantics: true,
       child: SxCard(
@@ -161,6 +173,9 @@ class StatTile extends StatelessWidget {
                   style: context.text.bodySmall,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis),
+            ] else if (subParts case final parts? when parts.isNotEmpty) ...[
+              const SizedBox(height: 8),
+              MetaLine(parts, singleLine: true),
             ],
           ],
         ),
@@ -185,10 +200,14 @@ class InfoRow extends StatelessWidget {
     this.statusIcon,
     this.onTap,
     this.items,
+    this.detail,
   });
 
   final String label;
   final String value;
+
+  /// A second, smaller value under [value], in the muted color.
+  final String? detail;
   final String? hint;
   final Color? valueColor;
   final IconData? statusIcon;
@@ -211,6 +230,12 @@ class InfoRow extends StatelessWidget {
     final color = valueColor ?? sx.value;
     final valueStyle =
         SxText.readout(13.5, color, weight: FontWeight.w500, tabular: false);
+    final detailText = detail == null
+        ? null
+        : Text(detail!,
+            textAlign: _stacked ? TextAlign.start : TextAlign.end,
+            style: SxText.readout(12, sx.muted,
+                weight: FontWeight.w400, tabular: false));
     final chevron = onTap == null
         ? null
         : Icon(Icons.chevron_right_rounded, size: 20, color: sx.muted);
@@ -262,8 +287,14 @@ class InfoRow extends StatelessWidget {
               children: [
                 if (status != null) ...[status, const SizedBox(width: 6)],
                 Expanded(
-                  child: Text(_breakable(value),
-                      style: valueStyle.copyWith(height: 1.4)),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(_breakable(value),
+                          style: valueStyle.copyWith(height: 1.4)),
+                      ?detailText,
+                    ],
+                  ),
                 ),
               ],
             ),
@@ -284,7 +315,16 @@ class InfoRow extends StatelessWidget {
               children: [
                 if (status != null) ...[status, const SizedBox(width: 6)],
                 Flexible(
-                  child: Text(value, textAlign: TextAlign.end, style: valueStyle),
+                  child: detailText == null
+                      ? Text(value, textAlign: TextAlign.end, style: valueStyle)
+                      : Column(
+                          crossAxisAlignment: CrossAxisAlignment.end,
+                          children: [
+                            Text(value, textAlign: TextAlign.end, style: valueStyle),
+                            const SizedBox(height: 3),
+                            detailText,
+                          ],
+                        ),
                 ),
                 ?chevron,
               ],
@@ -422,4 +462,87 @@ class FillOrScroll extends StatelessWidget {
           ),
         ),
       );
+}
+
+/// Short facts on one line ("On battery", "34.3 °C"), split by a thin
+/// vertical rule instead of a dot. Wraps when the line runs out.
+class MetaLine extends StatelessWidget {
+  const MetaLine(this.parts, {super.key, this.style, this.singleLine = false});
+
+  final List<String> parts;
+  final TextStyle? style;
+
+  /// Keeps to one line, shortening parts with an ellipsis when tight.
+  final bool singleLine;
+
+  @override
+  Widget build(BuildContext context) {
+    final st = style ?? context.text.bodySmall!;
+    final rule = Container(
+      width: 1,
+      height: (st.fontSize ?? 12) * 0.95,
+      color: (st.color ?? context.sx.muted).withValues(alpha: 0.45),
+    );
+    if (singleLine) {
+      return Row(children: [
+        for (final (i, p) in parts.indexed) ...[
+          if (i > 0) ...[const SizedBox(width: 8), rule, const SizedBox(width: 8)],
+          Flexible(
+              child: Text(p, style: st, maxLines: 1, overflow: TextOverflow.ellipsis)),
+        ],
+      ]);
+    }
+    return Wrap(
+      crossAxisAlignment: WrapCrossAlignment.center,
+      spacing: 10,
+      runSpacing: 4,
+      children: [
+        for (final (i, p) in parts.indexed) ...[
+          if (i > 0) rule,
+          Text(p, style: st),
+        ],
+      ],
+    );
+  }
+}
+
+/// Labelled values side by side (Now / Low / High), each a small muted
+/// label over its value, split by thin rules.
+class StatStrip extends StatelessWidget {
+  const StatStrip(this.items, {super.key, this.valueColor});
+
+  final List<(String, String)> items;
+  final Color? valueColor;
+
+  @override
+  Widget build(BuildContext context) {
+    final sx = context.sx;
+    return IntrinsicHeight(
+      child: Row(children: [
+        for (final (i, (label, value)) in items.indexed) ...[
+          if (i > 0)
+            Container(
+              width: 1,
+              margin: const EdgeInsets.symmetric(horizontal: 12),
+              color: sx.line,
+            ),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(label,
+                  style: context.text.bodySmall,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis),
+              const SizedBox(height: 2),
+              // Shrinks rather than cuts off on narrow phones or big fonts.
+              FittedBox(
+                fit: BoxFit.scaleDown,
+                alignment: AlignmentDirectional.centerStart,
+                child: Text(value, style: SxText.readout(14, valueColor ?? sx.ink)),
+              ),
+            ]),
+          ),
+        ],
+      ]),
+    );
+  }
 }

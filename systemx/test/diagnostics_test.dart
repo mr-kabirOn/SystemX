@@ -38,7 +38,7 @@ void main() {
   group('automatic tests', () {
     test('Wi-Fi, Bluetooth, NFC and signal read the real state', () async {
       final api = FakeDeviceApi();
-      expect(await runWifi(api, l), (TestStatus.passed, 'Connected · -52 dBm'));
+      expect(await runWifi(api, l), (TestStatus.passed, 'Connected, -52 dBm'));
       expect(await runNfc(api, l), (TestStatus.passed, 'On'));
       expect((await runMobileSignal(api, l)).$1, TestStatus.passed);
       final hw = FakeHardwareTestApi()..bluetooth = 'off';
@@ -94,7 +94,7 @@ void main() {
     final c = await pumpApp(tester, hardware: hw, results: store);
     await tester.tap(find.text('Tests').last);
     await tester.pumpAndSettle();
-    expect(find.text('32 tests · about 6 minutes'), findsOneWidget);
+    expect(find.text('32 tests, about 6 minutes'), findsOneWidget);
 
     await push(tester, Routes.runTest(HwTest.speaker));
     expect(hw.calls, contains('speaker'));

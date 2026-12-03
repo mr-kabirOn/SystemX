@@ -47,10 +47,17 @@ class Spec {
     this.action,
     this.available = true,
     this.items,
+    this.detail,
   });
 
   final String label;
   final String value;
+
+  /// A second, smaller value shown under [value] ("68%" under "7.3 GB").
+  final String? detail;
+
+  /// The value with its detail, for copying, sharing and search.
+  String get fullValue => detail == null ? value : '$value ($detail)';
 
   /// Separate entries shown as chips (ABIs, CPU features); [value] then
   /// holds them joined, for copying, sharing and search.
@@ -82,7 +89,7 @@ String specsToText(String title, List<SpecSection> sections,
     if (specs.isEmpty) continue;
     if (s.title != null) b.write('\n-- ${s.title} --\n');
     for (final spec in specs) {
-      b.write(spec.value.isEmpty ? spec.label : '${spec.label}: ${spec.value}');
+      b.write(spec.value.isEmpty ? spec.label : '${spec.label}: ${spec.fullValue}');
       b.write('\n');
     }
   }
@@ -99,7 +106,7 @@ List<(DeviceCategory, Spec)> searchSpecs(
   for (final MapEntry(key: category, value: sections) in sheets.entries) {
     for (final section in sections) {
       for (final spec in section.specs) {
-        final haystack = [spec.label, spec.value, spec.hint ?? '', section.title ?? '']
+        final haystack = [spec.label, spec.fullValue, spec.hint ?? '', section.title ?? '']
             .join(' ')
             .toLowerCase();
         if (words.every(haystack.contains)) results.add((category, spec));
