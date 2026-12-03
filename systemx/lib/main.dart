@@ -24,11 +24,16 @@ Future<void> main() async {
   ));
 }
 
-/// Bundled fonts are OFL-licensed; list them on the licenses page.
+/// Bundled fonts: Roboto (Apache 2.0) and Noto Sans Bengali and Inter's arrows (OFL); list
+/// them on the licenses page.
 void _registerFontLicenses() {
   LicenseRegistry.addLicense(() async* {
-    for (final font in const ['Inter', 'NotoSansBengali']) {
-      final text = await rootBundle.loadString('assets/fonts/OFL-$font.txt');
+    for (final (font, file) in const [
+      ('Roboto', 'LICENSE-Roboto.txt'),
+      ('NotoSansBengali', 'OFL-NotoSansBengali.txt'),
+      ('Inter (arrows only)', 'OFL-SxArrows.txt'),
+    ]) {
+      final text = await rootBundle.loadString('assets/fonts/$file');
       yield LicenseEntryWithLineBreaks([font], text);
     }
   });

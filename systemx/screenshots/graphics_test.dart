@@ -11,9 +11,12 @@ const _ink = Color(0xFF0B0E17);
 const _signalDeep = Color(0xFF2563EB);
 const _white = Color(0xFFECEEF8);
 
-Future<void> _font(String family, String path) async {
-  final bytes = File(path).readAsBytesSync();
-  await (FontLoader(family)..addFont(Future.value(ByteData.view(bytes.buffer)))).load();
+Future<void> _font(String family, List<String> paths) async {
+  final loader = FontLoader(family);
+  for (final path in paths) {
+    loader.addFont(Future.value(ByteData.view(File(path).readAsBytesSync().buffer)));
+  }
+  await loader.load();
 }
 
 Future<void> _render(WidgetTester tester, Size size, String name, Widget child) async {
@@ -28,7 +31,7 @@ Future<void> _render(WidgetTester tester, Size size, String name, Widget child) 
 
 void main() {
   setUpAll(() async {
-    await _font('Inter', 'assets/fonts/Inter.ttf');
+    await _font('Roboto', [for (final w in const ['Regular', 'Medium', 'Bold']) 'assets/fonts/Roboto-$w.ttf']);
   });
 
   testWidgets('play icon and feature graphic', (tester) async {
@@ -60,14 +63,14 @@ void main() {
               children: [
                 const Text('SystemX',
                     style: TextStyle(
-                        fontFamily: 'Inter',
+                        fontFamily: 'Roboto',
                         fontSize: 72,
                         fontWeight: FontWeight.w700,
                         fontVariations: [FontVariation('wght', 700)],
                         color: _white)),
                 const SizedBox(height: 12),
                 const Text('Device info & phone test',
-                    style: TextStyle(fontFamily: 'Inter', fontSize: 34, color: Color(0xFFC5CBF0))),
+                    style: TextStyle(fontFamily: 'Roboto', fontSize: 34, color: Color(0xFFC5CBF0))),
                 const SizedBox(height: 28),
                 Wrap(spacing: 12, runSpacing: 12, children: [
                   for (final t in const ['Live stats', '32 hardware tests', 'Private by design'])
@@ -78,7 +81,7 @@ void main() {
                         borderRadius: BorderRadius.circular(99),
                       ),
                       child: Text(t,
-                          style: const TextStyle(fontFamily: 'Inter', fontSize: 22, color: _white)),
+                          style: const TextStyle(fontFamily: 'Roboto', fontSize: 22, color: _white)),
                     ),
                 ]),
               ],

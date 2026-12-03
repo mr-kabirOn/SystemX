@@ -15,6 +15,7 @@ class SxColors extends ThemeExtension<SxColors> {
     required this.muted,
     required this.line,
     required this.accent,
+    required this.value,
     required this.onAccent,
     required this.cpu,
     required this.ram,
@@ -40,6 +41,10 @@ class SxColors extends ThemeExtension<SxColors> {
   final Color muted;
   final Color line;
   final Color accent;
+
+  /// Values in spec lists: a soft blue beside white labels, so the eye
+  /// separates "what" from "how much" at a glance.
+  final Color value;
   final Color onAccent;
 
   final Color cpu;
@@ -69,6 +74,7 @@ class SxColors extends ThemeExtension<SxColors> {
     muted: Color(0xFF8C93AE),
     line: Color(0xFF252B3E),
     accent: Color(0xFF367BFD),
+    value: Color(0xFF9EC0FF),
     onAccent: Color(0xFFFFFFFF),
     cpu: Color(0xFFFF9447),
     ram: Color(0xFFA98BFF),
@@ -103,6 +109,7 @@ class SxColors extends ThemeExtension<SxColors> {
     muted: Color(0xFF5E6584),
     line: Color(0xFFE3E5F0),
     accent: Color(0xFF1F6BF2),
+    value: Color(0xFF1A56C9),
     onAccent: Color(0xFFFFFFFF),
     cpu: Color(0xFFE8711F),
     ram: Color(0xFF8452F0),
@@ -130,6 +137,7 @@ class SxColors extends ThemeExtension<SxColors> {
     Color? muted,
     Color? line,
     Color? accent,
+    Color? value,
     Color? onAccent,
     Color? cpu,
     Color? ram,
@@ -155,6 +163,7 @@ class SxColors extends ThemeExtension<SxColors> {
       muted: muted ?? this.muted,
       line: line ?? this.line,
       accent: accent ?? this.accent,
+      value: value ?? this.value,
       onAccent: onAccent ?? this.onAccent,
       cpu: cpu ?? this.cpu,
       ram: ram ?? this.ram,
@@ -186,6 +195,7 @@ class SxColors extends ThemeExtension<SxColors> {
       muted: l(muted, other.muted),
       line: l(line, other.line),
       accent: l(accent, other.accent),
+      value: l(value, other.value),
       onAccent: l(onAccent, other.onAccent),
       cpu: l(cpu, other.cpu),
       ram: l(ram, other.ram),

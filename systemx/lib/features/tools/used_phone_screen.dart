@@ -708,8 +708,10 @@ Future<Uint8List> buildUsedPhonePdf(
   Set<BuyerCheck> ticked,
   DateTime now,
 ) async {
-  final body = pw.Font.ttf(await rootBundle.load('assets/fonts/Inter.ttf'));
-  final theme = pw.ThemeData.withFont(base: body, bold: body);
+  final body = pw.Font.ttf(await rootBundle.load('assets/fonts/Roboto-Regular.ttf'));
+  final bold = pw.Font.ttf(await rootBundle.load('assets/fonts/Roboto-Bold.ttf'));
+  final arrows = pw.Font.ttf(await rootBundle.load('assets/fonts/SxArrows.ttf'));
+  final theme = pw.ThemeData.withFont(base: body, bold: bold, fontFallback: [arrows]);
   const ink = PdfColor.fromInt(0xFF141928);
   const muted = PdfColor.fromInt(0xFF5E6584);
   const line = PdfColor.fromInt(0xFFDDE0EA);

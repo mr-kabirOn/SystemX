@@ -208,7 +208,7 @@ class InfoRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final sx = context.sx;
-    final color = valueColor ?? sx.ink;
+    final color = valueColor ?? sx.value;
     final valueStyle =
         SxText.readout(13.5, color, weight: FontWeight.w500, tabular: false);
     final chevron = onTap == null

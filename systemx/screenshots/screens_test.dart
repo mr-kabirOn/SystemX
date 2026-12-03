@@ -27,15 +27,18 @@ import 'package:systemx/platform/platform.dart';
 import '../test/fakes.dart';
 
 Future<void> _loadFonts() async {
-  Future<void> load(String family, String path) async {
-    final bytes = File(path).readAsBytesSync();
-    final loader = FontLoader(family)
-      ..addFont(Future.value(ByteData.view(bytes.buffer)));
+  Future<void> load(String family, String path, [List<String> more = const []]) async {
+    final loader = FontLoader(family);
+    for (final p in [path, ...more]) {
+      loader.addFont(Future.value(ByteData.view(File(p).readAsBytesSync().buffer)));
+    }
     await loader.load();
   }
 
-  await load('Inter', 'assets/fonts/Inter.ttf');
+  await load('Roboto', 'assets/fonts/Roboto-Regular.ttf',
+      ['assets/fonts/Roboto-Medium.ttf', 'assets/fonts/Roboto-Bold.ttf']);
   await load('NotoSansBengali', 'assets/fonts/NotoSansBengali.ttf');
+  await load('SxArrows', 'assets/fonts/SxArrows.ttf');
   final phosphor = Directory('${Platform.environment['HOME']}/.pub-cache/hosted/pub.dev')
       .listSync()
       .whereType<Directory>()

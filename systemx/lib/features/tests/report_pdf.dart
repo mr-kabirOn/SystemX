@@ -47,8 +47,10 @@ final shareFileProvider =
 /// The checkup report as a PDF, made entirely on the phone.
 Future<Uint8List> buildReportPdf(
     Checkup c, AppLocalizations l, DeviceSnapshot? snap) async {
-  final body = pw.Font.ttf(await rootBundle.load('assets/fonts/Inter.ttf'));
-  final theme = pw.ThemeData.withFont(base: body, bold: body);
+  final body = pw.Font.ttf(await rootBundle.load('assets/fonts/Roboto-Regular.ttf'));
+  final bold = pw.Font.ttf(await rootBundle.load('assets/fonts/Roboto-Bold.ttf'));
+  final arrows = pw.Font.ttf(await rootBundle.load('assets/fonts/SxArrows.ttf'));
+  final theme = pw.ThemeData.withFont(base: body, bold: bold, fontFallback: [arrows]);
 
   const ink = PdfColor.fromInt(0xFF141928);
   const muted = PdfColor.fromInt(0xFF5E6584);

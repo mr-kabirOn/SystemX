@@ -1,12 +1,18 @@
 import 'package:flutter/material.dart';
 
-/// Font families bundled in assets/fonts (all OFL, no network downloads).
-/// One neutral sans for everything keeps the app plain and formal.
+/// Font families bundled in assets/fonts (open licences, no network
+/// downloads). Roboto is Android's own font, so the app reads like part of
+/// the phone; it's bundled so every brand shows the same letters.
 abstract final class SxFonts {
-  static const body = 'Inter';
+  static const body = 'Roboto';
 
-  /// Bengali letters, which Inter doesn't have.
+  /// Bengali letters, which Roboto doesn't have.
   static const bengali = 'NotoSansBengali';
+
+  /// The ↑ ↓ → arrows, which Roboto doesn't have either (a tiny cut of Inter).
+  static const arrows = 'SxArrows';
+
+  static const fallback = [bengali, arrows];
 }
 
 /// The bundled fonts are variable fonts, so the weight has to be passed as a
@@ -22,7 +28,7 @@ TextStyle sxStyle(
 }) {
   return TextStyle(
     fontFamily: family,
-    fontFamilyFallback: const [SxFonts.bengali],
+    fontFamilyFallback: SxFonts.fallback,
     fontSize: size,
     fontWeight: weight,
     fontVariations: [FontVariation('wght', weight.value.toDouble())],
@@ -63,7 +69,7 @@ abstract final class SxText {
   static const _tabular = [FontFeature.tabularFigures()];
 
   /// Values and live readouts. Tabular digits keep changing numbers from
-  /// jumping; text values turn them off, as Inter also widens hyphens then.
+  /// jumping; text values turn them off so words keep their natural spacing.
   static TextStyle readout(double size, Color color,
           {FontWeight weight = FontWeight.w600, bool tabular = true}) =>
       sxStyle(SxFonts.body, size, weight,
