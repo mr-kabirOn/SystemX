@@ -6,7 +6,7 @@ on-demand IP lookup, no
 SDKs that collect data, all data on the device.
 
 ## Privacy policy
-`https://mr-kabiron.github.io/SystemX/privacy.html`
+`https://mrsheikh-dev.github.io/SystemX/privacy.html`
 (Publish it first: see README step 4.)
 
 ## Ads

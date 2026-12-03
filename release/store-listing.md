@@ -69,7 +69,7 @@ HONEST AND PRIVATE
 **Category**: Tools
 **Tags**: Device information, System monitor, Diagnostics
 **Contact email**: mrsheikh.dev@gmail.com (no phone number or website)
-**Privacy policy**: https://mr-kabiron.github.io/SystemX/privacy.html
+**Privacy policy**: https://mrsheikh-dev.github.io/SystemX/privacy.html
 
 ## Bangla (bn-BD)
 

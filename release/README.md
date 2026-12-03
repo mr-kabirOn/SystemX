@@ -71,7 +71,7 @@ shrink code, and this is where a missing keep rule would show up.
 2. Repository › Settings › Pages › Build and deployment › Source:
    **Deploy from a branch**, Branch: **main**, folder: **/docs** › Save.
 3. After a minute, open
-   https://mr-kabiron.github.io/SystemX/privacy.html and check it loads.
+   https://mrsheikh-dev.github.io/SystemX/privacy.html and check it loads.
 
 ## 5. Play Console
 
