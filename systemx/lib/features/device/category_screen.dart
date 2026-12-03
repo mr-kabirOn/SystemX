@@ -77,34 +77,11 @@ class _CategoryScreenState extends ConsumerState<CategoryScreen> {
     super.dispose();
   }
 
-  Future<void> _onAction(SpecAction action) async {
-    switch (action) {
-      case OpenSettings(:final action):
-        await openSystemSettings(context, ref, action);
-      case AskPermission(:final kind):
-        await _askPermission(kind);
-      case ShowSensor(:final sensor):
-        await showSensorSheet(context, sensor);
-      case Dial(:final code):
-        await ref.read(deviceApiProvider).dial(code);
-    }
-  }
-
-  Future<void> _askPermission(String kind) async {
-    final permission = AppPermission.byName(kind);
-    if (permission == null) return;
-    final status = await ref.read(permissionApiProvider).status(kind);
-    if (!mounted) return;
-    if (status == 'granted' && permission == AppPermission.location) {
-      // Allowed already, so the name is hidden because Location is off.
-      await openSystemSettings(context, ref, SettingsActions.location);
-      return;
-    }
-    if (await requestPermission(context, ref, permission)) {
-      _refresh();
-      ref.invalidate(fullSnapshotProvider);
-    }
-  }
+  Future<void> _onAction(SpecAction action) =>
+      runSpecAction(context, ref, action, onChanged: () {
+        _refresh();
+        ref.invalidate(fullSnapshotProvider);
+      });
 
   @override
   Widget build(BuildContext context) {
@@ -158,6 +135,64 @@ class _CategoryScreenState extends ConsumerState<CategoryScreen> {
       ],
     );
   }
+}
+
+/// Does what a spec row's action asks: opens settings, asks for a
+/// permission (then calls [onChanged] so the sheet re-reads), shows a
+/// sensor or opens the dialer. Shared by the device and live screens.
+Future<void> runSpecAction(BuildContext context, WidgetRef ref, SpecAction action,
+    {required VoidCallback onChanged}) async {
+  switch (action) {
+    case OpenSettings(:final action):
+      await openSystemSettings(context, ref, action);
+    case AskPermission(:final kind):
+      final permission = AppPermission.byName(kind);
+      if (permission == null) return;
+      final status = await ref.read(permissionApiProvider).status(kind);
+      if (!context.mounted) return;
+      if (status == 'granted' && permission == AppPermission.location) {
+        // Allowed already, so the name is hidden because Location is off.
+        await openSystemSettings(context, ref, SettingsActions.location);
+        return;
+      }
+      if (await requestPermission(context, ref, permission)) onChanged();
+    case ShowSensor(:final sensor):
+      await showSensorSheet(context, sensor);
+    case Dial(:final code):
+      await ref.read(deviceApiProvider).dial(code);
+  }
+}
+
+/// Re-reads [category] when the app comes back to the front, so a change
+/// made in Settings (Location turned on, a permission allowed) shows at once.
+class RefreshOnResume extends ConsumerStatefulWidget {
+  const RefreshOnResume({super.key, required this.category});
+
+  final DeviceCategory category;
+
+  @override
+  ConsumerState<RefreshOnResume> createState() => _RefreshOnResumeState();
+}
+
+class _RefreshOnResumeState extends ConsumerState<RefreshOnResume> {
+  late final AppLifecycleListener _lifecycle;
+
+  @override
+  void initState() {
+    super.initState();
+    _lifecycle = AppLifecycleListener(
+      onResume: () => ref.invalidate(categorySnapshotProvider(widget.category)),
+    );
+  }
+
+  @override
+  void dispose() {
+    _lifecycle.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
 }
 
 /// Carrier codes (balance, internet, minutes, own number and more) for each

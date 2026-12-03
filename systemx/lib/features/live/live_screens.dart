@@ -14,10 +14,10 @@ import '../../ui/widgets/cards.dart';
 import '../../ui/widgets/gauges.dart';
 import '../../ui/widgets/live_chart.dart';
 import '../../ui/widgets/page_scaffold.dart';
+import '../device/category_screen.dart' show RefreshOnResume, runSpecAction;
 import '../device/device_data.dart';
 import '../device/spec_sheets.dart';
 import '../device/spec_view.dart';
-import '../device/specs.dart';
 import 'live_data.dart';
 
 /// Live detail screens opened from the dashboard tiles and Monitor charts.
@@ -335,12 +335,13 @@ class LiveDetailScreen extends ConsumerWidget {
         .where((s) => !skipTitles.contains(s.title))
         .toList();
     return [
-      SliverToBoxAdapter(child: SectionLabel(l.details)),
+      SliverToBoxAdapter(
+        child: Column(children: [RefreshOnResume(category: c), SectionLabel(l.details)]),
+      ),
       SpecSections(
         sections: sections,
-        onAction: (a) {
-          if (a is OpenSettings) openSystemSettings(context, ref, a.action);
-        },
+        onAction: (a) => runSpecAction(context, ref, a,
+            onChanged: () => ref.invalidate(categorySnapshotProvider(c))),
       ),
     ];
   }

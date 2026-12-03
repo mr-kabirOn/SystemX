@@ -4,6 +4,8 @@ import 'package:go_router/go_router.dart';
 import 'package:systemx/core/router.dart';
 import 'package:systemx/features/device/device_data.dart';
 import 'package:systemx/features/device/spec_sheets.dart';
+import 'package:systemx/features/live/live_data.dart';
+import 'package:systemx/features/live/live_screens.dart';
 import 'package:systemx/platform/platform.dart';
 
 import 'fakes.dart';
@@ -27,6 +29,23 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Show the Wi-Fi name'), findsOneWidget);
 
+    await tester.tap(find.text('Allow'));
+    await tester.pumpAndSettle();
+    expect(perms.requested, ['location']);
+    expect(find.text('HomeNet'), findsOneWidget);
+  });
+
+  testWidgets('live Network page: tapping the hidden Wi-Fi name asks for Location',
+      (tester) async {
+    final api = FakeDeviceApi();
+    final perms = FakePermissionApi(api);
+    final c = await pumpApp(tester, api: api, permissions: perms);
+    await c.read(liveProvider.notifier).tick();
+    await go(tester, Routes.live(LiveMetric.network));
+    await tester.scrollUntilVisible(find.text('Hidden by Android'), 300,
+        scrollable: find.byType(Scrollable).last);
+    await tester.tap(find.text('Hidden by Android'));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Allow'));
     await tester.pumpAndSettle();
     expect(perms.requested, ['location']);

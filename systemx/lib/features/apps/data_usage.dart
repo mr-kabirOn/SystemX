@@ -208,21 +208,25 @@ class _DataUsageScreenState extends ConsumerState<DataUsageScreen> {
 
 /// A row of the usage tables: label, mobile, Wi-Fi and total.
 TableRow _usageRow(BuildContext context, String label, ({int mobile, int wifi}) v,
-    {bool bold = false, VoidCallback? onTap}) {
+    {bool bold = false, bool line = false, VoidCallback? onTap}) {
   final style = bold ? context.text.titleSmall : context.text.bodyMedium;
   Widget cell(String t, {TextAlign align = TextAlign.end}) => InkWell(
         onTap: onTap,
         child: Padding(
-          padding: const EdgeInsets.symmetric(vertical: 8),
+          padding: EdgeInsets.symmetric(vertical: line ? 12 : 8),
           child: Text(t, textAlign: align, style: style),
         ),
       );
-  return TableRow(children: [
-    cell(label, align: TextAlign.start),
-    cell(formatStorage(v.mobile)),
-    cell(formatStorage(v.wifi)),
-    cell(formatStorage(v.mobile + v.wifi)),
-  ]);
+  return TableRow(
+    // A thin line above each day, so the rows read apart.
+    decoration: line ? BoxDecoration(border: Border(top: BorderSide(color: context.sx.line))) : null,
+    children: [
+      cell(label, align: TextAlign.start),
+      cell(formatStorage(v.mobile)),
+      cell(formatStorage(v.wifi)),
+      cell(formatStorage(v.mobile + v.wifi)),
+    ],
+  );
 }
 
 TableRow _usageHeader(BuildContext context) {
@@ -276,6 +280,7 @@ class _DayByDay extends StatelessWidget {
             context,
             i == days.length - 1 ? l.csToday : date.format(DateTime.fromMillisecondsSinceEpoch(days[i].dayStartMs)),
             sumData([days[i]]),
+            line: true,
             onTap: () => onSelect(i),
           ),
       ]),
