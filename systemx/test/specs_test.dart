@@ -234,10 +234,8 @@ void main() {
       final row = find(DeviceCategory.network, 'Network name');
       expect(row.value, 'Hidden by Android');
       expect(row.action, isA<AskPermission>());
-      expect(
-        find(DeviceCategory.network, 'Frequency').value,
-        '5180 MHz · 5 GHz · channel 36',
-      );
+      expect(find(DeviceCategory.network, 'Band').value, '5 GHz');
+      expect(find(DeviceCategory.network, 'Channel').value, '36 (5180 MHz)');
     });
 
     test('SIM details ask for the Phone permission until granted', () async {
@@ -332,6 +330,21 @@ void main() {
     expect(carrierFor(name: 'Robi Axiata')?.name, 'Robi');
     expect(carrierFor(name: 'GP')?.name, 'Grameenphone');
     expect(carrierFor(mccMnc: '31026', name: 'T-Mobile'), isNull);
+  });
+
+  test('carriers abroad: confirmed codes only, no wrong-country matches', () {
+    expect(carrierFor(mccMnc: '42001', name: 'STC')?.balanceCode, '*166#');
+    expect(carrierFor(mccMnc: '42402', name: 'Etisalat')?.balanceCode, '*121#');
+    expect(carrierFor(mccMnc: '42702', name: 'Vodafone')?.balanceCode, '*100#');
+    expect(carrierFor(mccMnc: '405857', name: 'Jio 4G')?.name, 'Jio');
+    expect(carrierFor(mccMnc: '40458', name: 'BSNL MOBILE')?.name, 'BSNL');
+    // Virgin Mobile rides on du's network code but has its own codes.
+    expect(carrierFor(mccMnc: '42403', name: 'Virgin Mobile'), isNull);
+    // India's Airtel must not get Bangladesh Airtel's codes.
+    expect(carrierFor(mccMnc: '40445', name: 'airtel'), isNull);
+    // Unlisted carriers fall back to the universal codes in the UI.
+    expect(carrierFor(mccMnc: '22201', name: 'TIM'), isNull);
+    expect(universalCodes.map((c) => c.code), ['*#06#', '112']);
   });
 
   test('long technical values are tidied for display', () {

@@ -36,6 +36,7 @@ class FakeDeviceApi extends DeviceInfoApi {
         productLocale: 'en-US',
         firstApiLevel: 34,
         hardwareRevision: 'MP1.0',
+        setupTimeMs: DateTime(2025, 3, 2).millisecondsSinceEpoch,
       ));
 
   @override

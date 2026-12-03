@@ -229,6 +229,11 @@ data class DeviceIdentity (
    * phones record at the factory; null when the phone doesn't expose it.
    */
   val manufacturedDate: String? = null,
+  /**
+   * Roughly when the phone was set up since its last factory reset (ms
+   * since epoch): the earliest install time Android recorded for apps.
+   */
+  val setupTimeMs: Long? = null,
   /** The maker's full product code, e.g. Samsung's "SM-S928NZYFLUC". */
   val productCode: String? = null,
   /** "gsm", "cdma", "sip" or "none" (TelephonyManager.getPhoneType). */
@@ -260,10 +265,11 @@ data class DeviceIdentity (
       val oemSkin = pigeonVar_list[18] as String?
       val warrantyVoid = pigeonVar_list[19] as Boolean?
       val manufacturedDate = pigeonVar_list[20] as String?
-      val productCode = pigeonVar_list[21] as String?
-      val phoneType = pigeonVar_list[22] as String?
-      val esimSupported = pigeonVar_list[23] as Boolean?
-      return DeviceIdentity(manufacturer, brand, model, marketName, codename, product, board, hardware, isTablet, deviceName, androidId, salesCode, salesCountryIso, salesCountry, salesRegion, productLocale, firstApiLevel, hardwareRevision, oemSkin, warrantyVoid, manufacturedDate, productCode, phoneType, esimSupported)
+      val setupTimeMs = pigeonVar_list[21] as Long?
+      val productCode = pigeonVar_list[22] as String?
+      val phoneType = pigeonVar_list[23] as String?
+      val esimSupported = pigeonVar_list[24] as Boolean?
+      return DeviceIdentity(manufacturer, brand, model, marketName, codename, product, board, hardware, isTablet, deviceName, androidId, salesCode, salesCountryIso, salesCountry, salesRegion, productLocale, firstApiLevel, hardwareRevision, oemSkin, warrantyVoid, manufacturedDate, setupTimeMs, productCode, phoneType, esimSupported)
     }
   }
   fun toList(): List<Any?> {
@@ -289,6 +295,7 @@ data class DeviceIdentity (
       oemSkin,
       warrantyVoid,
       manufacturedDate,
+      setupTimeMs,
       productCode,
       phoneType,
       esimSupported,
@@ -302,7 +309,7 @@ data class DeviceIdentity (
       return true
     }
     val other = other as DeviceIdentity
-    return DeviceApiPigeonUtils.deepEquals(this.manufacturer, other.manufacturer) && DeviceApiPigeonUtils.deepEquals(this.brand, other.brand) && DeviceApiPigeonUtils.deepEquals(this.model, other.model) && DeviceApiPigeonUtils.deepEquals(this.marketName, other.marketName) && DeviceApiPigeonUtils.deepEquals(this.codename, other.codename) && DeviceApiPigeonUtils.deepEquals(this.product, other.product) && DeviceApiPigeonUtils.deepEquals(this.board, other.board) && DeviceApiPigeonUtils.deepEquals(this.hardware, other.hardware) && DeviceApiPigeonUtils.deepEquals(this.isTablet, other.isTablet) && DeviceApiPigeonUtils.deepEquals(this.deviceName, other.deviceName) && DeviceApiPigeonUtils.deepEquals(this.androidId, other.androidId) && DeviceApiPigeonUtils.deepEquals(this.salesCode, other.salesCode) && DeviceApiPigeonUtils.deepEquals(this.salesCountryIso, other.salesCountryIso) && DeviceApiPigeonUtils.deepEquals(this.salesCountry, other.salesCountry) && DeviceApiPigeonUtils.deepEquals(this.salesRegion, other.salesRegion) && DeviceApiPigeonUtils.deepEquals(this.productLocale, other.productLocale) && DeviceApiPigeonUtils.deepEquals(this.firstApiLevel, other.firstApiLevel) && DeviceApiPigeonUtils.deepEquals(this.hardwareRevision, other.hardwareRevision) && DeviceApiPigeonUtils.deepEquals(this.oemSkin, other.oemSkin) && DeviceApiPigeonUtils.deepEquals(this.warrantyVoid, other.warrantyVoid) && DeviceApiPigeonUtils.deepEquals(this.manufacturedDate, other.manufacturedDate) && DeviceApiPigeonUtils.deepEquals(this.productCode, other.productCode) && DeviceApiPigeonUtils.deepEquals(this.phoneType, other.phoneType) && DeviceApiPigeonUtils.deepEquals(this.esimSupported, other.esimSupported)
+    return DeviceApiPigeonUtils.deepEquals(this.manufacturer, other.manufacturer) && DeviceApiPigeonUtils.deepEquals(this.brand, other.brand) && DeviceApiPigeonUtils.deepEquals(this.model, other.model) && DeviceApiPigeonUtils.deepEquals(this.marketName, other.marketName) && DeviceApiPigeonUtils.deepEquals(this.codename, other.codename) && DeviceApiPigeonUtils.deepEquals(this.product, other.product) && DeviceApiPigeonUtils.deepEquals(this.board, other.board) && DeviceApiPigeonUtils.deepEquals(this.hardware, other.hardware) && DeviceApiPigeonUtils.deepEquals(this.isTablet, other.isTablet) && DeviceApiPigeonUtils.deepEquals(this.deviceName, other.deviceName) && DeviceApiPigeonUtils.deepEquals(this.androidId, other.androidId) && DeviceApiPigeonUtils.deepEquals(this.salesCode, other.salesCode) && DeviceApiPigeonUtils.deepEquals(this.salesCountryIso, other.salesCountryIso) && DeviceApiPigeonUtils.deepEquals(this.salesCountry, other.salesCountry) && DeviceApiPigeonUtils.deepEquals(this.salesRegion, other.salesRegion) && DeviceApiPigeonUtils.deepEquals(this.productLocale, other.productLocale) && DeviceApiPigeonUtils.deepEquals(this.firstApiLevel, other.firstApiLevel) && DeviceApiPigeonUtils.deepEquals(this.hardwareRevision, other.hardwareRevision) && DeviceApiPigeonUtils.deepEquals(this.oemSkin, other.oemSkin) && DeviceApiPigeonUtils.deepEquals(this.warrantyVoid, other.warrantyVoid) && DeviceApiPigeonUtils.deepEquals(this.manufacturedDate, other.manufacturedDate) && DeviceApiPigeonUtils.deepEquals(this.setupTimeMs, other.setupTimeMs) && DeviceApiPigeonUtils.deepEquals(this.productCode, other.productCode) && DeviceApiPigeonUtils.deepEquals(this.phoneType, other.phoneType) && DeviceApiPigeonUtils.deepEquals(this.esimSupported, other.esimSupported)
   }
 
   override fun hashCode(): Int {
@@ -328,13 +335,14 @@ data class DeviceIdentity (
     result = 31 * result + DeviceApiPigeonUtils.deepHash(this.oemSkin)
     result = 31 * result + DeviceApiPigeonUtils.deepHash(this.warrantyVoid)
     result = 31 * result + DeviceApiPigeonUtils.deepHash(this.manufacturedDate)
+    result = 31 * result + DeviceApiPigeonUtils.deepHash(this.setupTimeMs)
     result = 31 * result + DeviceApiPigeonUtils.deepHash(this.productCode)
     result = 31 * result + DeviceApiPigeonUtils.deepHash(this.phoneType)
     result = 31 * result + DeviceApiPigeonUtils.deepHash(this.esimSupported)
     return result
   }
   override fun toString(): String {
-    return "DeviceIdentity(manufacturer=$manufacturer, brand=$brand, model=$model, marketName=$marketName, codename=$codename, product=$product, board=$board, hardware=$hardware, isTablet=$isTablet, deviceName=$deviceName, androidId=$androidId, salesCode=$salesCode, salesCountryIso=$salesCountryIso, salesCountry=$salesCountry, salesRegion=$salesRegion, productLocale=$productLocale, firstApiLevel=$firstApiLevel, hardwareRevision=$hardwareRevision, oemSkin=$oemSkin, warrantyVoid=$warrantyVoid, manufacturedDate=$manufacturedDate, productCode=$productCode, phoneType=$phoneType, esimSupported=$esimSupported)"
+    return "DeviceIdentity(manufacturer=$manufacturer, brand=$brand, model=$model, marketName=$marketName, codename=$codename, product=$product, board=$board, hardware=$hardware, isTablet=$isTablet, deviceName=$deviceName, androidId=$androidId, salesCode=$salesCode, salesCountryIso=$salesCountryIso, salesCountry=$salesCountry, salesRegion=$salesRegion, productLocale=$productLocale, firstApiLevel=$firstApiLevel, hardwareRevision=$hardwareRevision, oemSkin=$oemSkin, warrantyVoid=$warrantyVoid, manufacturedDate=$manufacturedDate, setupTimeMs=$setupTimeMs, productCode=$productCode, phoneType=$phoneType, esimSupported=$esimSupported)"
   }
 }
 

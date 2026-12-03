@@ -70,7 +70,7 @@ class WidgetsScreen extends ConsumerWidget {
             row(SxIcons.apps, sx.accent, l.wgMedium, l.wgMediumBody,
                 () => add(() => api.pinWidget('medium'), l.wgManualWidget)),
             const Divider(indent: 70, endIndent: 16),
-            row(SxIcons.tabToolsOn, sx.network, l.wgTile, l.wgTileBody,
+            row(Icons.grid_view_rounded, sx.network, l.wgTile, l.wgTileBody,
                 () => add(api.addQuickTile, l.wgManualTile)),
           ]),
         )),

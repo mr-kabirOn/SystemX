@@ -928,9 +928,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get specPrivateDns => 'Private DNS';
 
   @override
-  String get specBandwidth => 'Link capacity';
-
-  @override
   String get bandwidthHint =>
       'Android\'s estimate of the connection\'s top speed, not a speed test';
 
@@ -969,9 +966,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get specLinkSpeed => 'Link speed';
-
-  @override
-  String get specTxRx => 'Send / receive';
 
   @override
   String get specOperator => 'Operator';
@@ -1217,15 +1211,6 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String maxFreq(String freq) {
     return 'max $freq';
-  }
-
-  @override
-  String channelN(int channel) {
-    final intl.NumberFormat channelNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
-    final String channelString = channelNumberFormat.format(channel);
-
-    return 'channel $channelString';
   }
 
   @override
@@ -2713,11 +2698,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get codeCare => 'Customer care';
-
-  @override
-  String codeButton(String label, String code) {
-    return '$label · $code';
-  }
 
   @override
   String get specDeviceName => 'Device name';
@@ -4394,4 +4374,83 @@ class AppLocalizationsEn extends AppLocalizations {
   String tempRange(String now, String low, String high) {
     return 'Now $now · Low $low · High $high';
   }
+
+  @override
+  String get codeImei => 'Show IMEI';
+
+  @override
+  String get codeSos => 'Emergency call';
+
+  @override
+  String get codesUniversal =>
+      'Codes for this operator aren\'t listed yet. These work on any phone.';
+
+  @override
+  String get codesReport => 'Wrong or missing code? Tell us';
+
+  @override
+  String get specBand => 'Band';
+
+  @override
+  String get specChannel => 'Channel';
+
+  @override
+  String get specUpLink => 'Upload link';
+
+  @override
+  String get specDownLink => 'Download link';
+
+  @override
+  String get linkSpeedHint =>
+      'Speed between the phone and the router, not your internet speed';
+
+  @override
+  String get specNetworkName => 'Network name';
+
+  @override
+  String get upGroupUsage => 'New or used?';
+
+  @override
+  String get upLooksNew => 'Looks new';
+
+  @override
+  String get upBeenUsed => 'Has been used';
+
+  @override
+  String get upCantTell => 'Can\'t tell for sure';
+
+  @override
+  String get specSetupDate => 'First set up';
+
+  @override
+  String get setupHint => 'Since the last factory reset';
+
+  @override
+  String upSetupDetail(String date, String ago) {
+    return '$date · $ago ago. A new phone shows today\'s date once it\'s set up.';
+  }
+
+  @override
+  String upMadeDetail(String date, String ago) {
+    return '$date · $ago ago. The date the phone was built, not sold.';
+  }
+
+  @override
+  String upCyclesDetail(int count) {
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString full charges so far. A new phone shows close to 0.';
+  }
+
+  @override
+  String get upNewNote =>
+      'A factory reset clears the setup date, so no app can be 100% sure a phone is new. The real activation date is kept by the maker: check it with the phone\'s IMEI (on Samsung, in Samsung Members).';
+
+  @override
+  String get specDownCapacity => 'Download capacity';
+
+  @override
+  String get specUpCapacity => 'Upload capacity';
 }

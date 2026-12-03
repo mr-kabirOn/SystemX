@@ -1874,12 +1874,6 @@ abstract class AppLocalizations {
   /// **'Private DNS'**
   String get specPrivateDns;
 
-  /// No description provided for @specBandwidth.
-  ///
-  /// In en, this message translates to:
-  /// **'Link capacity'**
-  String get specBandwidth;
-
   /// No description provided for @bandwidthHint.
   ///
   /// In en, this message translates to:
@@ -1957,12 +1951,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Link speed'**
   String get specLinkSpeed;
-
-  /// No description provided for @specTxRx.
-  ///
-  /// In en, this message translates to:
-  /// **'Send / receive'**
-  String get specTxRx;
 
   /// No description provided for @specOperator.
   ///
@@ -2413,12 +2401,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'max {freq}'**
   String maxFreq(String freq);
-
-  /// No description provided for @channelN.
-  ///
-  /// In en, this message translates to:
-  /// **'channel {channel}'**
-  String channelN(int channel);
 
   /// No description provided for @signalBars.
   ///
@@ -4585,12 +4567,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Customer care'**
   String get codeCare;
-
-  /// No description provided for @codeButton.
-  ///
-  /// In en, this message translates to:
-  /// **'{label} · {code}'**
-  String codeButton(String label, String code);
 
   /// No description provided for @specDeviceName.
   ///
@@ -7045,6 +7021,138 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Now {now} · Low {low} · High {high}'**
   String tempRange(String now, String low, String high);
+
+  /// No description provided for @codeImei.
+  ///
+  /// In en, this message translates to:
+  /// **'Show IMEI'**
+  String get codeImei;
+
+  /// No description provided for @codeSos.
+  ///
+  /// In en, this message translates to:
+  /// **'Emergency call'**
+  String get codeSos;
+
+  /// No description provided for @codesUniversal.
+  ///
+  /// In en, this message translates to:
+  /// **'Codes for this operator aren\'t listed yet. These work on any phone.'**
+  String get codesUniversal;
+
+  /// No description provided for @codesReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong or missing code? Tell us'**
+  String get codesReport;
+
+  /// No description provided for @specBand.
+  ///
+  /// In en, this message translates to:
+  /// **'Band'**
+  String get specBand;
+
+  /// No description provided for @specChannel.
+  ///
+  /// In en, this message translates to:
+  /// **'Channel'**
+  String get specChannel;
+
+  /// No description provided for @specUpLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload link'**
+  String get specUpLink;
+
+  /// No description provided for @specDownLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Download link'**
+  String get specDownLink;
+
+  /// No description provided for @linkSpeedHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Speed between the phone and the router, not your internet speed'**
+  String get linkSpeedHint;
+
+  /// No description provided for @specNetworkName.
+  ///
+  /// In en, this message translates to:
+  /// **'Network name'**
+  String get specNetworkName;
+
+  /// No description provided for @upGroupUsage.
+  ///
+  /// In en, this message translates to:
+  /// **'New or used?'**
+  String get upGroupUsage;
+
+  /// No description provided for @upLooksNew.
+  ///
+  /// In en, this message translates to:
+  /// **'Looks new'**
+  String get upLooksNew;
+
+  /// No description provided for @upBeenUsed.
+  ///
+  /// In en, this message translates to:
+  /// **'Has been used'**
+  String get upBeenUsed;
+
+  /// No description provided for @upCantTell.
+  ///
+  /// In en, this message translates to:
+  /// **'Can\'t tell for sure'**
+  String get upCantTell;
+
+  /// No description provided for @specSetupDate.
+  ///
+  /// In en, this message translates to:
+  /// **'First set up'**
+  String get specSetupDate;
+
+  /// No description provided for @setupHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Since the last factory reset'**
+  String get setupHint;
+
+  /// No description provided for @upSetupDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'{date} · {ago} ago. A new phone shows today\'s date once it\'s set up.'**
+  String upSetupDetail(String date, String ago);
+
+  /// No description provided for @upMadeDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'{date} · {ago} ago. The date the phone was built, not sold.'**
+  String upMadeDetail(String date, String ago);
+
+  /// No description provided for @upCyclesDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} full charges so far. A new phone shows close to 0.'**
+  String upCyclesDetail(int count);
+
+  /// No description provided for @upNewNote.
+  ///
+  /// In en, this message translates to:
+  /// **'A factory reset clears the setup date, so no app can be 100% sure a phone is new. The real activation date is kept by the maker: check it with the phone\'s IMEI (on Samsung, in Samsung Members).'**
+  String get upNewNote;
+
+  /// No description provided for @specDownCapacity.
+  ///
+  /// In en, this message translates to:
+  /// **'Download capacity'**
+  String get specDownCapacity;
+
+  /// No description provided for @specUpCapacity.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload capacity'**
+  String get specUpCapacity;
 }
 
 class _AppLocalizationsDelegate

@@ -120,6 +120,7 @@ class DeviceIdentity {
     this.oemSkin,
     this.warrantyVoid,
     this.manufacturedDate,
+    this.setupTimeMs,
     this.productCode,
     this.phoneType,
     this.esimSupported,
@@ -179,6 +180,10 @@ class DeviceIdentity {
   /// phones record at the factory; null when the phone doesn't expose it.
   String? manufacturedDate;
 
+  /// Roughly when the phone was set up since its last factory reset (ms
+  /// since epoch): the earliest install time Android recorded for apps.
+  int? setupTimeMs;
+
   /// The maker's full product code, e.g. Samsung's "SM-S928NZYFLUC".
   String? productCode;
 
@@ -211,6 +216,7 @@ class DeviceIdentity {
       oemSkin,
       warrantyVoid,
       manufacturedDate,
+      setupTimeMs,
       productCode,
       phoneType,
       esimSupported,
@@ -244,9 +250,10 @@ class DeviceIdentity {
       oemSkin: result[18] as String?,
       warrantyVoid: result[19] as bool?,
       manufacturedDate: result[20] as String?,
-      productCode: result[21] as String?,
-      phoneType: result[22] as String?,
-      esimSupported: result[23] as bool?,
+      setupTimeMs: result[21] as int?,
+      productCode: result[22] as String?,
+      phoneType: result[23] as String?,
+      esimSupported: result[24] as bool?,
     );
   }
 
@@ -259,7 +266,7 @@ class DeviceIdentity {
     if (identical(this, other)) {
       return true;
     }
-    return _deepEquals(manufacturer, other.manufacturer) && _deepEquals(brand, other.brand) && _deepEquals(model, other.model) && _deepEquals(marketName, other.marketName) && _deepEquals(codename, other.codename) && _deepEquals(product, other.product) && _deepEquals(board, other.board) && _deepEquals(hardware, other.hardware) && _deepEquals(isTablet, other.isTablet) && _deepEquals(deviceName, other.deviceName) && _deepEquals(androidId, other.androidId) && _deepEquals(salesCode, other.salesCode) && _deepEquals(salesCountryIso, other.salesCountryIso) && _deepEquals(salesCountry, other.salesCountry) && _deepEquals(salesRegion, other.salesRegion) && _deepEquals(productLocale, other.productLocale) && _deepEquals(firstApiLevel, other.firstApiLevel) && _deepEquals(hardwareRevision, other.hardwareRevision) && _deepEquals(oemSkin, other.oemSkin) && _deepEquals(warrantyVoid, other.warrantyVoid) && _deepEquals(manufacturedDate, other.manufacturedDate) && _deepEquals(productCode, other.productCode) && _deepEquals(phoneType, other.phoneType) && _deepEquals(esimSupported, other.esimSupported);
+    return _deepEquals(manufacturer, other.manufacturer) && _deepEquals(brand, other.brand) && _deepEquals(model, other.model) && _deepEquals(marketName, other.marketName) && _deepEquals(codename, other.codename) && _deepEquals(product, other.product) && _deepEquals(board, other.board) && _deepEquals(hardware, other.hardware) && _deepEquals(isTablet, other.isTablet) && _deepEquals(deviceName, other.deviceName) && _deepEquals(androidId, other.androidId) && _deepEquals(salesCode, other.salesCode) && _deepEquals(salesCountryIso, other.salesCountryIso) && _deepEquals(salesCountry, other.salesCountry) && _deepEquals(salesRegion, other.salesRegion) && _deepEquals(productLocale, other.productLocale) && _deepEquals(firstApiLevel, other.firstApiLevel) && _deepEquals(hardwareRevision, other.hardwareRevision) && _deepEquals(oemSkin, other.oemSkin) && _deepEquals(warrantyVoid, other.warrantyVoid) && _deepEquals(manufacturedDate, other.manufacturedDate) && _deepEquals(setupTimeMs, other.setupTimeMs) && _deepEquals(productCode, other.productCode) && _deepEquals(phoneType, other.phoneType) && _deepEquals(esimSupported, other.esimSupported);
   }
 
   @override
@@ -268,7 +275,7 @@ class DeviceIdentity {
 
   @override
   String toString() {
-    return 'DeviceIdentity(manufacturer: $manufacturer, brand: $brand, model: $model, marketName: $marketName, codename: $codename, product: $product, board: $board, hardware: $hardware, isTablet: $isTablet, deviceName: $deviceName, androidId: $androidId, salesCode: $salesCode, salesCountryIso: $salesCountryIso, salesCountry: $salesCountry, salesRegion: $salesRegion, productLocale: $productLocale, firstApiLevel: $firstApiLevel, hardwareRevision: $hardwareRevision, oemSkin: $oemSkin, warrantyVoid: $warrantyVoid, manufacturedDate: $manufacturedDate, productCode: $productCode, phoneType: $phoneType, esimSupported: $esimSupported)';
+    return 'DeviceIdentity(manufacturer: $manufacturer, brand: $brand, model: $model, marketName: $marketName, codename: $codename, product: $product, board: $board, hardware: $hardware, isTablet: $isTablet, deviceName: $deviceName, androidId: $androidId, salesCode: $salesCode, salesCountryIso: $salesCountryIso, salesCountry: $salesCountry, salesRegion: $salesRegion, productLocale: $productLocale, firstApiLevel: $firstApiLevel, hardwareRevision: $hardwareRevision, oemSkin: $oemSkin, warrantyVoid: $warrantyVoid, manufacturedDate: $manufacturedDate, setupTimeMs: $setupTimeMs, productCode: $productCode, phoneType: $phoneType, esimSupported: $esimSupported)';
   }
 }
 

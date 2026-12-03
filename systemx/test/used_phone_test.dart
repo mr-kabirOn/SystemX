@@ -3,6 +3,7 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:intl/date_symbol_data_local.dart';
 import 'package:systemx/core/router.dart';
 import 'package:systemx/features/device/device_data.dart';
 import 'package:systemx/features/tests/test_catalog.dart';
@@ -21,6 +22,7 @@ void main() {
   late DeviceSnapshot snap;
 
   setUpAll(() async {
+    await initializeDateFormatting('en');
     snap = await loadSnapshot(FakeDeviceApi(), Probe.values.toSet());
   });
 
@@ -123,4 +125,17 @@ void main() {
     final bytes = await buildUsedPhonePdf(l, snap, r, {BuyerCheck.imei}, now);
     expect(bytes.length, greaterThan(1000));
   });
+
+  test('new or used: cycles and setup date decide, unknown stays unknown', () {
+    expect(newVerdictFor(cycles: 3, setup: now.subtract(const Duration(days: 2)), now: now), NewVerdict.looksNew);
+    expect(newVerdictFor(cycles: 212, now: now), NewVerdict.used);
+    expect(newVerdictFor(cycles: 2, setup: DateTime(2025, 3, 2), now: now), NewVerdict.used);
+    expect(newVerdictFor(now: now), NewVerdict.unknown);
+    // The fake phone (212 cycles, set up March 2025) has clearly been used,
+    // and that doesn't count against the main verdict.
+    final r = eval();
+    expect(r.newVerdict, NewVerdict.used);
+    expect(r.inGroup(CheckGroup.usage).map((c) => c.title), containsAll(['First set up', 'Charge cycles']));
+  });
+
 }

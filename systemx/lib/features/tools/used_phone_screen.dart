@@ -161,6 +161,7 @@ class _UsedPhoneScreenState extends ConsumerState<UsedPhoneScreen> {
               title: l.upGroupSoftware,
             ),
           ),
+          Box(_UsageCard(report: report)),
           Box(
             _GroupCard(
               report: report,
@@ -390,6 +391,7 @@ class _GroupCard extends StatelessWidget {
     required this.color,
     required this.title,
     this.footer,
+    this.summary,
   });
 
   final UsedPhoneReport report;
@@ -398,6 +400,9 @@ class _GroupCard extends StatelessWidget {
   final Color color;
   final String title;
   final Widget? footer;
+
+  /// Replaces the usual "All clear" line, with its color.
+  final (String, Color)? summary;
 
   @override
   Widget build(BuildContext context) {
@@ -413,15 +418,15 @@ class _GroupCard extends StatelessWidget {
           initiallyExpanded:
               worst == CheckLevel.bad ||
               worst == CheckLevel.warn ||
-              footer != null,
+              (footer != null && summary == null),
           tilePadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 4),
           childrenPadding: const EdgeInsets.fromLTRB(14, 0, 14, 14),
           leading: IconBadge(icon, color: color),
           title: Text(title, style: context.text.titleSmall),
           subtitle: Text(
-            groupSummary(l, report, group),
+            summary?.$1 ?? groupSummary(l, report, group),
             style: context.text.bodySmall?.copyWith(
-              color: levelColor(sx, worst),
+              color: summary?.$2 ?? levelColor(sx, worst),
             ),
           ),
           children: [
@@ -455,6 +460,39 @@ class _GroupCard extends StatelessWidget {
             ?footer,
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// (label, color) for the new-or-used verdict.
+(String, Color) newVerdictLook(AppLocalizations l, SxColors sx, NewVerdict v) => switch (v) {
+  NewVerdict.looksNew => (l.upLooksNew, sx.good),
+  NewVerdict.used => (l.upBeenUsed, sx.warn),
+  NewVerdict.unknown => (l.upCantTell, sx.muted),
+};
+
+/// Signs the phone has been used: build date, setup date and charge cycles,
+/// with a note on what no app can know.
+class _UsageCard extends StatelessWidget {
+  const _UsageCard({required this.report});
+
+  final UsedPhoneReport report;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final sx = context.sx;
+    return _GroupCard(
+      report: report,
+      group: CheckGroup.usage,
+      icon: Icons.history_rounded,
+      color: sx.accent,
+      title: l.upGroupUsage,
+      summary: newVerdictLook(l, sx, report.newVerdict),
+      footer: Padding(
+        padding: const EdgeInsets.only(top: 6),
+        child: Text(l.upNewNote, style: context.text.bodySmall?.copyWith(color: sx.muted)),
       ),
     );
   }
@@ -698,6 +736,7 @@ Future<Uint8List> buildUsedPhonePdf(
   };
   String groupName(CheckGroup g) => switch (g) {
     CheckGroup.software => l.upGroupSoftware,
+    CheckGroup.usage => l.upGroupUsage,
     CheckGroup.battery => l.upGroupBattery,
     CheckGroup.hardware => l.upGroupHardware,
   };
@@ -823,6 +862,21 @@ Future<Uint8List> buildUsedPhonePdf(
         for (final g in CheckGroup.values)
           if (report.inGroup(g).isNotEmpty) ...[
             heading(groupName(g)),
+            if (g == CheckGroup.usage)
+              statusRow(
+                switch (report.newVerdict) {
+                  NewVerdict.looksNew => l.upLooksNew,
+                  NewVerdict.used => l.upBeenUsed,
+                  NewVerdict.unknown => l.upCantTell,
+                },
+                switch (report.newVerdict) {
+                  NewVerdict.looksNew => okColor,
+                  NewVerdict.used => warnColor,
+                  NewVerdict.unknown => muted,
+                },
+                l.upGroupUsage,
+                l.upNewNote,
+              ),
             for (final c in report.inGroup(g))
               statusRow(wordOf(c.level), colorOf(c.level), c.title, c.detail),
           ],

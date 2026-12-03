@@ -114,6 +114,15 @@ class SysParsersTest {
     }
 
     @Test
+    fun setupTimeNeedsThreeAppsWithinADay() {
+        val day = 86_400_000L
+        val odd = 1_500_000_000_000L
+        val setup = 1_700_000_000_000L
+        assertEquals(setup, SysParsers.setupTime(listOf(odd, setup, setup + 1000, setup + 2000, setup + 30 * day)))
+        assertNull(SysParsers.setupTime(listOf(odd, setup)))
+    }
+
+    @Test
     fun skinThermalZonesFindBodySensorsOnly() {
         val zones = SysParsers.skinThermalZones(
             mapOf(

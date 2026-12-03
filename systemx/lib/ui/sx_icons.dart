@@ -56,10 +56,10 @@ abstract final class SxIcons {
   static const IconData tabHomeOn = PhosphorIconsFill.houseSimple;
   static const IconData tabDevice = PhosphorIconsRegular.deviceMobile;
   static const IconData tabDeviceOn = PhosphorIconsFill.deviceMobile;
-  static const IconData tabTests = PhosphorIconsRegular.listChecks;
-  static const IconData tabTestsOn = PhosphorIconsFill.listChecks;
+  static const IconData tabTests = PhosphorIconsRegular.stethoscope;
+  static const IconData tabTestsOn = PhosphorIconsFill.stethoscope;
   static const IconData tabMonitor = PhosphorIconsRegular.chartLineUp;
   static const IconData tabMonitorOn = PhosphorIconsFill.chartLineUp;
-  static const IconData tabTools = PhosphorIconsRegular.squaresFour;
-  static const IconData tabToolsOn = PhosphorIconsFill.squaresFour;
+  static const IconData tabTools = PhosphorIconsRegular.toolbox;
+  static const IconData tabToolsOn = PhosphorIconsFill.toolbox;
 }

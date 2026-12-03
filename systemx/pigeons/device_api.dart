@@ -65,6 +65,10 @@ class DeviceIdentity {
   /// phones record at the factory; null when the phone doesn't expose it.
   String? manufacturedDate;
 
+  /// Roughly when the phone was set up since its last factory reset (ms
+  /// since epoch): the earliest install time Android recorded for apps.
+  int? setupTimeMs;
+
   /// The maker's full product code, e.g. Samsung's "SM-S928NZYFLUC".
   String? productCode;
 

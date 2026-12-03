@@ -1,11 +1,16 @@
+import '../../core/format.dart';
 import '../../l10n/app_localizations.dart';
 import '../../platform/platform.dart';
+import '../device/csc_codes.dart' show calendarAge;
 import '../device/device_data.dart';
 import '../tests/test_results.dart';
 
 enum CheckLevel { ok, warn, bad, info }
 
-enum CheckGroup { software, battery, hardware }
+enum CheckGroup { software, usage, battery, hardware }
+
+/// Whether the phone looks new, from charge cycles and the setup date.
+enum NewVerdict { looksNew, used, unknown }
 
 class UsedCheck {
   const UsedCheck(this.group, this.title, this.detail, this.level);
@@ -19,10 +24,13 @@ class UsedCheck {
 enum UsedVerdict { clean, checkFirst, problems, incomplete }
 
 class UsedPhoneReport {
-  const UsedPhoneReport(this.checks, this.verdict, this.checkup);
+  const UsedPhoneReport(this.checks, this.verdict, this.checkup, [this.newVerdict = NewVerdict.unknown]);
 
   final List<UsedCheck> checks;
   final UsedVerdict verdict;
+
+  /// New or used, judged apart from [verdict]: a used phone isn't a fault.
+  final NewVerdict newVerdict;
 
   /// The hardware checkup the verdict used, if a recent one exists.
   final Checkup? checkup;
@@ -109,6 +117,30 @@ UsedPhoneReport evaluateUsedPhone({
     }
   }
 
+  // ---- New or used? ----
+  String ago(DateTime from) {
+    final (y, m, d) = calendarAge(from, now);
+    return [if (y > 0) l.ageYears(y), if (y > 0 || m > 0) l.ageMonths(m), if (y == 0) l.ageDays(d)].join(', ');
+  }
+
+  if (id?.manufacturedDate case final made?) {
+    if (DateTime.tryParse(made) case final date?) {
+      add(CheckGroup.usage, l.specManufactured, l.upMadeDetail(formatDate(date, l.localeName), ago(date)),
+          CheckLevel.info);
+    }
+  }
+  final setup = id?.setupTimeMs == null ? null : DateTime.fromMillisecondsSinceEpoch(id!.setupTimeMs!);
+  if (setup != null) {
+    add(CheckGroup.usage, l.specSetupDate, l.upSetupDetail(formatDate(setup, l.localeName), ago(setup)),
+        CheckLevel.info);
+  }
+  final cycles = snap.battery?.cycleCount;
+  if (cycles != null) {
+    // Past ~800 cycles the battery itself is worn, whatever the phone's story.
+    add(CheckGroup.usage, l.specCycleCount, l.upCyclesDetail(cycles), cycles > 800 ? CheckLevel.warn : CheckLevel.info);
+  }
+  final newVerdict = newVerdictFor(cycles: cycles, setup: setup, now: now);
+
   // ---- Battery ----
   if (snap.battery case final b?) {
     final good = b.health == 2 || b.health == 1; // good, or unknown (not a fault)
@@ -125,9 +157,6 @@ UsedPhoneReport evaluateUsedPhone({
                 ? CheckLevel.warn
                 : CheckLevel.bad,
       );
-    }
-    if (b.cycleCount case final cycles?) {
-      add(CheckGroup.battery, l.specCycleCount, '$cycles', cycles > 800 ? CheckLevel.warn : CheckLevel.ok);
     }
   }
 
@@ -155,5 +184,15 @@ UsedPhoneReport evaluateUsedPhone({
           : checks.any((c) => c.level == CheckLevel.warn)
               ? UsedVerdict.checkFirst
               : UsedVerdict.clean;
-  return UsedPhoneReport(checks, verdict, recent);
+  return UsedPhoneReport(checks, verdict, recent, newVerdict);
+}
+
+/// New or used: more than 30 charge cycles, or a setup more than two weeks
+/// ago, means the phone has been in use. A new phone has both near zero;
+/// with neither known, it can't be told.
+NewVerdict newVerdictFor({int? cycles, DateTime? setup, required DateTime now}) {
+  final setupDays = setup == null ? null : now.difference(setup).inDays;
+  if ((cycles != null && cycles > 30) || (setupDays != null && setupDays > 14)) return NewVerdict.used;
+  if ((cycles != null && cycles <= 15) || setupDays != null) return NewVerdict.looksNew;
+  return NewVerdict.unknown;
 }

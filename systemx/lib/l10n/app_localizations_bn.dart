@@ -931,9 +931,6 @@ class AppLocalizationsBn extends AppLocalizations {
   String get specPrivateDns => 'প্রাইভেট DNS';
 
   @override
-  String get specBandwidth => 'সংযোগের সক্ষমতা';
-
-  @override
   String get bandwidthHint =>
       'সংযোগের সর্বোচ্চ গতি সম্পর্কে অ্যান্ড্রয়েডের অনুমান; এটি গতি পরীক্ষা নয়';
 
@@ -972,9 +969,6 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get specLinkSpeed => 'সংযোগের গতি';
-
-  @override
-  String get specTxRx => 'পাঠানো / গ্রহণ';
 
   @override
   String get specOperator => 'নেটওয়ার্ক অপারেটর';
@@ -1219,15 +1213,6 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String maxFreq(String freq) {
     return 'সর্বোচ্চ $freq';
-  }
-
-  @override
-  String channelN(int channel) {
-    final intl.NumberFormat channelNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
-    final String channelString = channelNumberFormat.format(channel);
-
-    return 'চ্যানেল $channelString';
   }
 
   @override
@@ -2708,11 +2693,6 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get codeCare => 'গ্রাহকসেবা';
-
-  @override
-  String codeButton(String label, String code) {
-    return '$label · $code';
-  }
 
   @override
   String get specDeviceName => 'ডিভাইসের নাম';
@@ -4368,4 +4348,83 @@ class AppLocalizationsBn extends AppLocalizations {
   String tempRange(String now, String low, String high) {
     return 'এখন $now · সর্বনিম্ন $low · সর্বোচ্চ $high';
   }
+
+  @override
+  String get codeImei => 'IMEI দেখুন';
+
+  @override
+  String get codeSos => 'জরুরি কল';
+
+  @override
+  String get codesUniversal =>
+      'এই অপারেটরের কোড এখনো যুক্ত করা হয়নি। নিচের কোডগুলো যেকোনো ফোনে কাজ করে।';
+
+  @override
+  String get codesReport => 'কোনো কোড ভুল বা অনুপস্থিত? আমাদের জানান';
+
+  @override
+  String get specBand => 'ব্যান্ড';
+
+  @override
+  String get specChannel => 'চ্যানেল';
+
+  @override
+  String get specUpLink => 'আপলোড লিংক';
+
+  @override
+  String get specDownLink => 'ডাউনলোড লিংক';
+
+  @override
+  String get linkSpeedHint =>
+      'ফোন ও রাউটারের মধ্যকার সংযোগের গতি, ইন্টারনেটের গতি নয়';
+
+  @override
+  String get specNetworkName => 'নেটওয়ার্কের নাম';
+
+  @override
+  String get upGroupUsage => 'নতুন না ব্যবহৃত?';
+
+  @override
+  String get upLooksNew => 'নতুন মনে হচ্ছে';
+
+  @override
+  String get upBeenUsed => 'ব্যবহৃত হয়েছে';
+
+  @override
+  String get upCantTell => 'নিশ্চিতভাবে বলা যাচ্ছে না';
+
+  @override
+  String get specSetupDate => 'প্রথম সেটআপ';
+
+  @override
+  String get setupHint => 'সর্বশেষ ফ্যাক্টরি রিসেটের পর থেকে';
+
+  @override
+  String upSetupDetail(String date, String ago) {
+    return '$date · $ago আগে। নতুন ফোন সেটআপ করার পর আজকের তারিখ দেখায়।';
+  }
+
+  @override
+  String upMadeDetail(String date, String ago) {
+    return '$date · $ago আগে। এটি ফোন তৈরির তারিখ, বিক্রির নয়।';
+  }
+
+  @override
+  String upCyclesDetail(int count) {
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'এখন পর্যন্ত $countString বার পূর্ণ চার্জ হয়েছে। নতুন ফোনে এটি প্রায় ০ থাকে।';
+  }
+
+  @override
+  String get upNewNote =>
+      'ফ্যাক্টরি রিসেট করলে সেটআপের তারিখ মুছে যায়, তাই কোনো অ্যাপই শতভাগ নিশ্চিত হতে পারে না যে ফোনটি নতুন। প্রকৃত অ্যাক্টিভেশনের তারিখ নির্মাতার কাছে থাকে: ফোনের IMEI দিয়ে তা যাচাই করুন (Samsung-এ Samsung Members অ্যাপে)।';
+
+  @override
+  String get specDownCapacity => 'ডাউনলোড সক্ষমতা';
+
+  @override
+  String get specUpCapacity => 'আপলোড সক্ষমতা';
 }

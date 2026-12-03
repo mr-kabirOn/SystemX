@@ -147,6 +147,13 @@ internal object SysParsers {
             !t.contains("gpu") && !t.contains("cpu")
     }.keys.sorted()
 
+    /** 2015-01-01: install times before this are placeholders, not real dates. */
+    const val PLAUSIBLE_SINCE_MS = 1_420_070_400_000L
+
+    /** The first of three sorted install times that fall within one day. */
+    fun setupTime(sortedTimes: List<Long>): Long? =
+        sortedTimes.windowed(3).firstOrNull { it.last() - it.first() < 86_400_000L }?.first()
+
     /** A thermal zone reading in °C (files hold millidegrees or degrees), or null if implausible. */
     fun thermalC(raw: Long): Double? {
         val c = if (kotlin.math.abs(raw) >= 1000) raw / 1000.0 else raw.toDouble()

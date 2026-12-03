@@ -141,6 +141,10 @@ class SpecBuilder {
         l.ageDays(days),
       ].join(', '));
     }
+    if (d.setupTimeMs case final ms?) {
+      _add(l.specSetupDate, formatDate(DateTime.fromMillisecondsSinceEpoch(ms), l.localeName),
+          hint: l.setupHint);
+    }
     _opt(l.specProductCode, d.productCode);
     _add(l.specCodename, d.codename);
     _add(l.specProduct, d.product);
@@ -645,12 +649,9 @@ class SpecBuilder {
       _add(l.specGateway, n.gateway);
       _add(l.specDns, n.dns.join('\n'));
       _opt(l.specPrivateDns, n.privateDns);
-      if (n.downKbps != null || n.upKbps != null) {
-        _add(
-          l.specBandwidth,
-          '↓ ${_kbps(n.downKbps)} · ↑ ${_kbps(n.upKbps)}',
-          hint: l.bandwidthHint,
-        );
+      if (n.downKbps != null) _add(l.specDownCapacity, _kbps(n.downKbps), hint: l.bandwidthHint);
+      if (n.upKbps != null) {
+        _add(l.specUpCapacity, _kbps(n.upKbps), hint: n.downKbps == null ? l.bandwidthHint : null);
       }
     }
 
@@ -675,15 +676,14 @@ class SpecBuilder {
       _add(l.specWifiStandard, wifiStandardName(n.wifiStandard));
       if (n.freqMhz case final f?) {
         final ch = wifiChannel(f);
-        _add(
-          l.specFrequency,
-          ['$f MHz', ?wifiBand(f), if (ch != null) l.channelN(ch)].join(' · '),
-        );
+        _opt(l.specBand, wifiBand(f));
+        _add(ch == null ? l.specFrequency : l.specChannel,
+            ch == null ? '$f MHz' : '$ch ($f MHz)');
       }
-      _opt(l.specLinkSpeed, n.linkMbps == null ? null : '${n.linkMbps} Mbps');
-      if (n.txMbps != null || n.rxMbps != null) {
-        _add(l.specTxRx, '↑ ${n.txMbps ?? '–'} · ↓ ${n.rxMbps ?? '–'} Mbps');
-      }
+      _opt(l.specLinkSpeed, n.linkMbps == null ? null : '${n.linkMbps} Mbps',
+          hint: l.linkSpeedHint);
+      _opt(l.specUpLink, n.txMbps == null ? null : '${n.txMbps} Mbps');
+      _opt(l.specDownLink, n.rxMbps == null ? null : '${n.rxMbps} Mbps');
     } else if (!n.wifiEnabled) {
       _section('Wi-Fi');
       _add(l.specWifi, l.off);
@@ -695,7 +695,8 @@ class SpecBuilder {
   void _mobile(NetworkInfo n) {
     if (n.operatorName == null && n.signalLevel == null) return;
     _section(l.secMobile);
-    _add(l.specOperator, n.operatorName);
+    // The name the network broadcasts; it can differ from the SIM's operator.
+    _add(l.specNetworkName, n.operatorName);
     _opt(l.specCountry, n.networkCountry);
     _add(l.specRoaming, _yesNo(n.roaming));
     if (n.signalLevel case final level?) {

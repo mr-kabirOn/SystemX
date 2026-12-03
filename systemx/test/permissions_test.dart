@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:systemx/core/router.dart';
 import 'package:systemx/features/device/device_data.dart';
 import 'package:systemx/features/device/spec_sheets.dart';
+import 'package:systemx/platform/platform.dart';
 
 import 'fakes.dart';
 import 'test_app.dart';
@@ -83,9 +84,9 @@ void main() {
 
     // Known from the SIM's MCC+MNC even without the permission.
     expect(find.text('GRAMEENPHONE'), findsOneWidget);
-    await tester.tap(find.text('Balance · *566#'));
-    await tester.tap(find.text('Internet · *121*1*4#'));
-    await tester.tap(find.text('My number · *2#'));
+    await tester.tap(find.text('*566#'));
+    await tester.tap(find.text('*121*1*4#'));
+    await tester.tap(find.text('*2#').first);
     expect(api.dialed, ['*566#', '*121*1*4#', '*2#']);
 
     final list = find.byType(Scrollable).last;
@@ -96,10 +97,21 @@ void main() {
     await tester.pumpAndSettle();
     // With the permission, both SIMs get their codes.
     await tester.scrollUntilVisible(find.text('ROBI'), -300, scrollable: list);
-    expect(find.text('Balance · *222#'), findsOneWidget);
-    expect(find.text('Internet · *8444*88#'), findsOneWidget);
+    expect(find.text('*222#'), findsOneWidget);
+    expect(find.text('*8444*88#'), findsOneWidget);
     await tester.scrollUntilVisible(find.text('SIM 1'), 300, scrollable: list);
     expect(find.text('SIM 1'), findsOneWidget);
+  });
+
+  testWidgets('SIM from an unlisted operator gets codes that work anywhere',
+      (tester) async {
+    final api = _ForeignSimApi();
+    await pumpApp(tester, api: api);
+    await go(tester, Routes.category(DeviceCategory.sim));
+    expect(find.textContaining("aren't listed yet"), findsOneWidget);
+    await tester.tap(find.text('*#06#'));
+    expect(api.dialed, ['*#06#']);
+    expect(find.text('Emergency call'), findsOneWidget);
   });
 
   testWidgets('Privacy screen shows and changes real statuses',
@@ -121,4 +133,15 @@ void main() {
     await tester.pumpAndSettle();
     expect(api.opened, ['app_details']);
   });
+}
+
+class _ForeignSimApi extends FakeDeviceApi {
+  @override
+  Future<SimInfo> sim() async {
+    final s = await super.sim();
+    s.simOperator = '22201';
+    s.simOperatorName = 'TIM';
+    s.cards = [];
+    return s;
+  }
 }

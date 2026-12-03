@@ -3,9 +3,11 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../core/links.dart';
 import '../../core/permissions.dart';
 import '../../core/settings/settings.dart';
 import '../../core/theme/sx_colors.dart';
+import '../../core/theme/sx_type.dart';
 import '../../l10n/app_localizations.dart';
 import '../../platform/platform.dart';
 import '../../ui/widgets/cards.dart';
@@ -159,24 +161,29 @@ class _CategoryScreenState extends ConsumerState<CategoryScreen> {
 }
 
 /// Carrier codes (balance, internet, minutes, own number and more) for each
-/// Bangladeshi SIM. Each opens the dialer with the code filled in.
+/// SIM, as a list: label on the left, code lined up on the right. Each row
+/// opens the dialer with the code filled in. A SIM whose carrier isn't listed
+/// gets the codes that work on any phone.
 class _BalanceCard extends ConsumerWidget {
   const _BalanceCard({required this.sim});
 
   final SimInfo sim;
 
-  List<Carrier> get _carriers {
-    final found = <String, Carrier>{};
+  /// Each SIM's carrier, or null with its name when the carrier isn't listed.
+  List<(String name, Carrier? carrier)> get _sims {
+    final found = <String, (String, Carrier?)>{};
     for (final card in sim.cards) {
       final mccMnc = card.mcc != null && card.mnc != null
           ? '${card.mcc}${card.mnc}'
           : null;
       final c = carrierFor(mccMnc: mccMnc, name: card.carrier);
-      if (c != null) found[c.name] = c;
+      final name = c?.name ?? card.carrier ?? '';
+      found.putIfAbsent(name, () => (name, c));
     }
-    if (found.isEmpty) {
+    if (found.isEmpty && (sim.simOperator != null || sim.simOperatorName != null)) {
       final c = carrierFor(mccMnc: sim.simOperator, name: sim.simOperatorName);
-      if (c != null) found[c.name] = c;
+      final name = c?.name ?? sim.simOperatorName ?? '';
+      found[name] = (name, c);
     }
     return found.values.toList();
   }
@@ -190,48 +197,109 @@ class _BalanceCard extends ConsumerWidget {
         CodeKind.menu => l.codeMenu,
         CodeKind.emergency => l.codeEmergency,
         CodeKind.care => l.codeCare,
+        CodeKind.imei => l.codeImei,
+        CodeKind.sos => l.codeSos,
       };
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final carriers = _carriers;
-    if (carriers.isEmpty) return const SliverToBoxAdapter();
+    final sims = _sims;
+    if (sims.isEmpty) return const SliverToBoxAdapter();
     final l = AppLocalizations.of(context);
     final sx = context.sx;
+    final api = ref.read(deviceApiProvider);
+    // Universal codes are listed once, even with two unlisted SIMs.
+    final groups = <(String, Carrier?)>[
+      ...sims.where((s) => s.$2 != null),
+      ...sims.where((s) => s.$2 == null).take(1),
+    ];
     return Box(SxCard(
+      padding: const EdgeInsets.fromLTRB(0, 18, 0, 8),
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(l.balanceTitle, style: context.text.titleMedium),
-          const SizedBox(height: 4),
-          Text(l.balanceBody,
-              style: context.text.bodySmall?.copyWith(color: sx.muted)),
-          for (final c in carriers) ...[
-            const SizedBox(height: 14),
-            Eyebrow(c.name, color: sx.network),
-            const SizedBox(height: 8),
-            Wrap(spacing: 8, runSpacing: 8, children: [
-              for (final code in c.codes)
-                FilledButton.tonalIcon(
-                  style: FilledButton.styleFrom(
-                    minimumSize: const Size(0, 40),
-                    padding: const EdgeInsets.symmetric(horizontal: 12),
-                    visualDensity: VisualDensity.compact,
-                    textStyle: context.text.labelLarge,
-                  ),
-                  onPressed: () => ref.read(deviceApiProvider).dial(code.code),
-                  icon: Icon(
-                    code.kind == CodeKind.care
-                        ? Icons.support_agent_rounded
-                        : Icons.dialpad_rounded,
-                    size: 18,
-                  ),
-                  label: Text(l.codeButton(_label(l, code.kind), code.code)),
-                ),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 18),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(l.balanceTitle, style: context.text.titleMedium),
+              const SizedBox(height: 4),
+              Text(l.balanceBody, style: context.text.bodySmall?.copyWith(color: sx.muted)),
             ]),
-          ],
+          ),
+          for (final (name, carrier) in groups) ...[
+              const SizedBox(height: 14),
+              if (name.isNotEmpty)
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 18),
+                  child: Eyebrow(name, color: sx.network),
+                ),
+              if (carrier == null)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(18, 4, 18, 0),
+                  child: Text(l.codesUniversal, style: context.text.bodySmall),
+                ),
+              const SizedBox(height: 4),
+              for (final (i, code) in (carrier?.codes ?? universalCodes).indexed) ...[
+                if (i > 0) const Divider(height: 1, indent: 18, endIndent: 18),
+                _CodeRow(
+                  label: _label(l, code.kind),
+                  code: code.code,
+                  call: code.kind == CodeKind.care || code.kind == CodeKind.sos,
+                  onTap: () => api.dial(code.code),
+                ),
+              ],
+            ],
+          if (AppLinks.feedbackEmail.isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.fromLTRB(8, 6, 8, 0),
+              child: Align(
+                alignment: Alignment.centerLeft,
+                child: TextButton(
+                  onPressed: () => api.openLink(
+                      'mailto:${AppLinks.feedbackEmail}?subject=SystemX%20USSD%20code%20'
+                      '${Uri.encodeComponent(sims.map((s) => s.$1).join(', '))}'),
+                  child: Text(l.codesReport),
+                ),
+              ),
+            ),
         ],
       ),
     ));
+  }
+}
+
+/// One code: label left, code right in tabular figures, then a dial icon.
+class _CodeRow extends StatelessWidget {
+  const _CodeRow({required this.label, required this.code, required this.call, required this.onTap});
+
+  final String label;
+  final String code;
+  final bool call;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final sx = context.sx;
+    return Semantics(
+      button: true,
+      label: '$label, $code',
+      excludeSemantics: true,
+      child: InkWell(
+        onTap: onTap,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: 52),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 10),
+            child: Row(children: [
+              Expanded(child: Text(label, style: context.text.bodyLarge)),
+              const SizedBox(width: 12),
+              Text(code, style: SxText.readout(16, sx.accent)),
+              const SizedBox(width: 12),
+              Icon(call ? Icons.call_rounded : Icons.dialpad_rounded, size: 20, color: sx.accent),
+            ]),
+          ),
+        ),
+      ),
+    );
   }
 }
