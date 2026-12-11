@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:phosphor_flutter/phosphor_flutter.dart';
 
 import '../../core/router.dart';
 import '../../core/theme/app_theme.dart';
@@ -20,39 +19,38 @@ class ToolEntry {
   final String route;
 }
 
-/// The Tools tab's sections, in order. Each tool has its own icon, picked
-/// for what it does. Built from the context so labels
+/// The Tools tab's sections, in order. Built from the context so labels
 /// follow the language and colors the theme.
 List<(String, List<ToolEntry>)> toolSections(AppLocalizations l, SxColors sx) => [
       (l.tsMonitor, [
-        ToolEntry(PhosphorIconsFill.pulse, sx.accent, l.monitorTitle, Routes.monitor),
-        ToolEntry(PhosphorIconsFill.browsers, sx.accent, l.fmTitle, Routes.floating),
-        ToolEntry(PhosphorIconsFill.bellRinging, sx.accent, l.tsLiveStatus, Routes.alerts),
-        ToolEntry(PhosphorIconsFill.layout, sx.network, l.tsWidgets, Routes.widgets),
+        ToolEntry(SxIcons.tabMonitorOn, sx.accent, l.monitorTitle, Routes.monitor),
+        ToolEntry(SxIcons.floating, sx.accent, l.fmTitle, Routes.floating),
+        ToolEntry(SxIcons.notifications, sx.accent, l.tsLiveStatus, Routes.alerts),
+        ToolEntry(SxIcons.widgets, sx.network, l.tsWidgets, Routes.widgets),
       ]),
       (l.tsCheck, [
-        ToolEntry(PhosphorIconsFill.sealCheck, sx.good, l.upTitle, Routes.usedPhone),
-        ToolEntry(PhosphorIconsFill.flame, sx.cpu, l.stTitle, Routes.stress),
-        ToolEntry(PhosphorIconsFill.monitorPlay, sx.display, l.rrTitle, Routes.refreshRate),
-        ToolEntry(PhosphorIconsFill.crosshair, sx.accent, l.trTitle, Routes.touchRate),
+        ToolEntry(SxIcons.security, sx.good, l.upTitle, Routes.usedPhone),
+        ToolEntry(SxIcons.speed, sx.cpu, l.stTitle, Routes.stress),
+        ToolEntry(SxIcons.display, sx.display, l.rrTitle, Routes.refreshRate),
+        ToolEntry(SxIcons.touch, sx.accent, l.trTitle, Routes.touchRate),
       ]),
       (l.tsUsage, [
         ToolEntry(SxIcons.screenTime, sx.accent, l.stmTitle, Routes.screenTime),
-        ToolEntry(PhosphorIconsFill.chartDonut, sx.network, l.duTitle, Routes.dataUsage),
-        ToolEntry(PhosphorIconsFill.batteryVerticalHigh, sx.battery, l.bhTitle, Routes.batteryHealth),
-        ToolEntry(PhosphorIconsFill.chargingStation, sx.battery, l.chargingSessions, Routes.sessions),
-        ToolEntry(PhosphorIconsFill.appWindow, sx.storage, l.appsTitle, Routes.apps),
+        ToolEntry(SxIcons.dataUsage, sx.network, l.duTitle, Routes.dataUsage),
+        ToolEntry(SxIcons.battery, sx.battery, l.bhTitle, Routes.batteryHealth),
+        ToolEntry(SxIcons.charging, sx.battery, l.chargingSessions, Routes.sessions),
+        ToolEntry(SxIcons.apps, sx.storage, l.appsTitle, Routes.apps),
       ]),
       (l.tsNetwork, [
-        ToolEntry(PhosphorIconsFill.broadcast, sx.network, l.wifiMeter, Routes.wifiMeter),
-        ToolEntry(PhosphorIconsFill.globeHemisphereWest, sx.network, l.ipTitle, Routes.ipLookup),
+        ToolEntry(SxIcons.network, sx.network, l.wifiMeter, Routes.wifiMeter),
+        ToolEntry(SxIcons.globe, sx.network, l.ipTitle, Routes.ipLookup),
       ]),
       (l.tsMeasure, [
-        ToolEntry(PhosphorIconsFill.angle, sx.good, l.mtLevel, Routes.level),
-        ToolEntry(PhosphorIconsFill.compassRose, sx.bad, l.mtCompass, Routes.compass),
-        ToolEntry(PhosphorIconsFill.waveform, sx.ram, l.mtSound, Routes.soundMeter),
-        ToolEntry(PhosphorIconsFill.sun, sx.display, l.mtLight, Routes.lightMeter),
-        ToolEntry(PhosphorIconsFill.magnetStraight, sx.cpu, l.mtMagnet, Routes.magnet),
+        ToolEntry(SxIcons.level, sx.good, l.mtLevel, Routes.level),
+        ToolEntry(SxIcons.sensors, sx.bad, l.mtCompass, Routes.compass),
+        ToolEntry(SxIcons.mic, sx.ram, l.mtSound, Routes.soundMeter),
+        ToolEntry(SxIcons.brightness, sx.display, l.mtLight, Routes.lightMeter),
+        ToolEntry(SxIcons.magnet, sx.cpu, l.mtMagnet, Routes.magnet),
       ]),
     ];
 
