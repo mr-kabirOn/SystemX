@@ -1,5 +1,5 @@
 # SystemX privacy policy
-Effective 14 November 2026
+Effective 11 December 2026
 SystemX shows information about your Android phone and tests its hardware. It is built so that your data stays on your phone.
 ## The short version
 - SystemX has no account, no ads, no analytics and no tracking.
@@ -13,8 +13,9 @@ SystemX works without any of these. Each one is asked for only when you open the
 - Location: Android only shows the Wi-Fi network name to apps with this permission; also used during the GPS test. SystemX never records or stores your location.
 - Phone: to show SIM slots, carrier names and the mobile network type. It is not used to make calls or read your phone number.
 - Camera: only during the camera test. The photo is shown on screen and deleted when the test ends.
-- Microphone: only during the microphone tests. A few seconds are recorded, played back once and discarded.
-- Notifications: only for the alerts and live status you turn on.
+- Microphone: only during the microphone tests. A few seconds are recorded, played back once and discarded. The sound level meter in Tools only measures loudness while it is open; nothing is recorded or saved.
+- Notifications: only for the alerts, live status and internet speed meter you turn on.
+- Display over other apps: only for the floating monitor you turn on in Tools. It draws its own small box with live readings and reads nothing from other apps.
 - Usage access: to show how much storage each app and its cache use on the Apps screen, for Screen time: how long each app was on screen, how often it was opened, unlocks and daily screen-on time, and for Data usage: how much Wi-Fi and mobile data each app used, from Android's own network statistics. SystemX reads this on the phone only, never stores a copy and never sends it anywhere.
 Fingerprint and face checks use Android's own prompt. SystemX only learns whether it matched; it never receives biometric data.
 ## IP lookup
