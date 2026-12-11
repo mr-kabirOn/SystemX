@@ -4303,10 +4303,11 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get wgTitle => 'Widgets and Quick Settings';
+  String get wgTitle => 'Widgets and shortcuts';
 
   @override
-  String get wgBody => 'See battery and temperature without opening the app.';
+  String get wgBody =>
+      'See battery and temperature, or jump straight to a tool, without opening the app first.';
 
   @override
   String get wgSmall => 'Battery widget';
@@ -4462,4 +4463,49 @@ class AppLocalizationsEn extends AppLocalizations {
   String trScreenHz(String hz) {
     return 'This phone\'s screen refreshes up to $hz Hz. That\'s a separate number: the touch rate can be higher or lower.';
   }
+
+  @override
+  String get wgSecWidgets => 'Widgets';
+
+  @override
+  String get wgSecShortcuts => 'Home-screen shortcuts';
+
+  @override
+  String get wgScDataUsage => 'Data usage';
+
+  @override
+  String get wgScDataUsageBody =>
+      'Opens today\'s Wi-Fi and mobile data by app.';
+
+  @override
+  String get wgScSpeed => 'Speed meter';
+
+  @override
+  String get wgScSpeedBody => 'Opens live download and upload speed.';
+
+  @override
+  String get wgScCompass => 'Compass';
+
+  @override
+  String get wgScCompassBody => 'Opens the compass.';
+
+  @override
+  String get wgManualShortcut =>
+      'Your launcher can\'t add shortcuts from here. Touch and hold the SystemX icon instead to see its shortcuts.';
+
+  @override
+  String get netSpeedMeterSub =>
+      'Shows download and upload speed in the status bar and notification';
+
+  @override
+  String get netTools => 'More network tools';
+
+  @override
+  String get netToolWifi => 'Wi-Fi signal strength as you move around';
+
+  @override
+  String get netToolData => 'Wi-Fi and mobile data used by each app';
+
+  @override
+  String get netToolIp => 'Your public IP address and internet provider';
 }

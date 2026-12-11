@@ -4277,10 +4277,11 @@ class AppLocalizationsBn extends AppLocalizations {
   }
 
   @override
-  String get wgTitle => 'উইজেট ও কুইক সেটিংস';
+  String get wgTitle => 'উইজেট ও শর্টকাট';
 
   @override
-  String get wgBody => 'অ্যাপ না খুলেই ব্যাটারি ও তাপমাত্রা দেখুন।';
+  String get wgBody =>
+      'অ্যাপ না খুলেই ব্যাটারি ও তাপমাত্রা দেখুন, বা সরাসরি কোনো টুলে যান।';
 
   @override
   String get wgSmall => 'ব্যাটারি উইজেট';
@@ -4436,4 +4437,49 @@ class AppLocalizationsBn extends AppLocalizations {
   String trScreenHz(String hz) {
     return 'এই ফোনের স্ক্রিন সর্বোচ্চ $hz Hz-এ রিফ্রেশ হয়। এটি আলাদা সংখ্যা: টাচ রেট এর চেয়ে বেশি বা কম হতে পারে।';
   }
+
+  @override
+  String get wgSecWidgets => 'উইজেট';
+
+  @override
+  String get wgSecShortcuts => 'হোম স্ক্রিন শর্টকাট';
+
+  @override
+  String get wgScDataUsage => 'ডেটা ব্যবহার';
+
+  @override
+  String get wgScDataUsageBody =>
+      'অ্যাপ অনুযায়ী আজকের Wi-Fi ও মোবাইল ডেটা খোলে।';
+
+  @override
+  String get wgScSpeed => 'স্পিড মিটার';
+
+  @override
+  String get wgScSpeedBody => 'লাইভ ডাউনলোড ও আপলোড গতি খোলে।';
+
+  @override
+  String get wgScCompass => 'কম্পাস';
+
+  @override
+  String get wgScCompassBody => 'কম্পাস খোলে।';
+
+  @override
+  String get wgManualShortcut =>
+      'আপনার লঞ্চার এখান থেকে শর্টকাট যোগ করতে পারে না। এর বদলে SystemX আইকনটি চেপে ধরে শর্টকাটগুলো দেখুন।';
+
+  @override
+  String get netSpeedMeterSub =>
+      'স্ট্যাটাস বার ও নোটিফিকেশনে ডাউনলোড ও আপলোড গতি দেখায়';
+
+  @override
+  String get netTools => 'আরও নেটওয়ার্ক টুল';
+
+  @override
+  String get netToolWifi => 'চলাফেরার সময় Wi-Fi সিগন্যালের শক্তি';
+
+  @override
+  String get netToolData => 'প্রতিটি অ্যাপের Wi-Fi ও মোবাইল ডেটা ব্যবহার';
+
+  @override
+  String get netToolIp => 'আপনার পাবলিক IP ঠিকানা ও ইন্টারনেট প্রোভাইডার';
 }

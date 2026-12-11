@@ -323,3 +323,47 @@ class _Chips<T> extends StatelessWidget {
     );
   }
 }
+
+/// The live notification's choices in the order the Alerts page lists them.
+const liveOrder = ['battery', 'temp', 'power', 'net', 'ram'];
+
+/// Whether the live notification is showing internet speed.
+bool speedMeterOn(BackgroundConfig c) =>
+    c.liveStatus && c.liveItems.any((i) => i == 'down' || i == 'up');
+
+/// Turns the internet speed meter in the live notification on or off, from
+/// any page. Turning it on asks for notifications first and also puts the
+/// download speed in the status bar; turning it off leaves the other live
+/// values as they were (or turns the notification off if nothing is left).
+Future<void> setSpeedMeter(BuildContext context, WidgetRef ref, bool on) async {
+  final l = AppLocalizations.of(context);
+  final c = await ref.read(backgroundConfigProvider.future);
+  if (!context.mounted) return;
+  if (on && !c.liveStatus) {
+    final ok = await requestPermission(context, ref, AppPermission.notifications);
+    if (!ok) {
+      if (context.mounted) {
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(l.notificationsNeeded)));
+      }
+      return;
+    }
+  }
+  final others = [for (final i in c.liveItems) if (i != 'down' && i != 'up') i];
+  await ref.read(backgroundConfigProvider.notifier).change((c) => on
+      ? copyConfig(c,
+          liveStatus: true,
+          // Only the speed when the notification was off; otherwise added
+          // to what it already shows.
+          liveItems: c.liveStatus
+              ? liveItemsFrom([
+                  for (final o in liveOrder)
+                    if (o == 'net' || liveChoices(c.liveItems).contains(o)) o,
+                ])
+              : const ['down', 'up'],
+          statusIcon: 'net_speed')
+      : copyConfig(c,
+          liveStatus: others.isNotEmpty && c.liveStatus,
+          liveItems: others.isEmpty ? const ['battery'] : others,
+          statusIcon: c.statusIcon == 'net_speed' ? 'battery_level' : c.statusIcon));
+}

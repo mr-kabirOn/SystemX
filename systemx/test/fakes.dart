@@ -472,6 +472,12 @@ class FakeDeviceApi extends DeviceInfoApi {
   }
 
   @override
+  Future<bool> pinShortcut(String id, String label, String link, Uint8List icon) async {
+    pinned.add('$id $link');
+    return canPin;
+  }
+
+  @override
   Future<bool> addQuickTile() async {
     pinned.add('tile');
     return canPin;

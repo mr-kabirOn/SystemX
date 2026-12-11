@@ -2934,6 +2934,12 @@ interface DeviceInfoApi {
    */
   fun addQuickTile(): Boolean
   /**
+   * Asks the launcher to add a home-screen shortcut named [label] that
+   * opens [link] (a systemx://open/... address), drawn with [icon], a
+   * square PNG. False when the launcher can't pin shortcuts.
+   */
+  fun pinShortcut(id: String, label: String, link: String, icon: ByteArray): Boolean
+  /**
    * Screen time for the days starting at [dayStartsMs] (local midnights,
    * oldest first). Needs Usage access; days are empty without it.
    */
@@ -3318,6 +3324,26 @@ interface DeviceInfoApi {
           channel.setMessageHandler { _, reply ->
             val wrapped: List<Any?> = try {
               listOf(api.addQuickTile())
+            } catch (exception: Throwable) {
+              DeviceApiPigeonUtils.wrapError(exception)
+            }
+            reply.reply(wrapped)
+          }
+        } else {
+          channel.setMessageHandler(null)
+        }
+      }
+      run {
+        val channel = BasicMessageChannel<Any?>(binaryMessenger, "dev.flutter.pigeon.systemx.DeviceInfoApi.pinShortcut$separatedMessageChannelSuffix", codec)
+        if (api != null) {
+          channel.setMessageHandler { message, reply ->
+            val args = message as List<Any?>
+            val idArg = args[0] as String
+            val labelArg = args[1] as String
+            val linkArg = args[2] as String
+            val iconArg = args[3] as ByteArray
+            val wrapped: List<Any?> = try {
+              listOf(api.pinShortcut(idArg, labelArg, linkArg, iconArg))
             } catch (exception: Throwable) {
               DeviceApiPigeonUtils.wrapError(exception)
             }

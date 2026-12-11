@@ -6893,13 +6893,13 @@ abstract class AppLocalizations {
   /// No description provided for @wgTitle.
   ///
   /// In en, this message translates to:
-  /// **'Widgets and Quick Settings'**
+  /// **'Widgets and shortcuts'**
   String get wgTitle;
 
   /// No description provided for @wgBody.
   ///
   /// In en, this message translates to:
-  /// **'See battery and temperature without opening the app.'**
+  /// **'See battery and temperature, or jump straight to a tool, without opening the app first.'**
   String get wgBody;
 
   /// No description provided for @wgSmall.
@@ -7171,6 +7171,90 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This phone\'s screen refreshes up to {hz} Hz. That\'s a separate number: the touch rate can be higher or lower.'**
   String trScreenHz(String hz);
+
+  /// No description provided for @wgSecWidgets.
+  ///
+  /// In en, this message translates to:
+  /// **'Widgets'**
+  String get wgSecWidgets;
+
+  /// No description provided for @wgSecShortcuts.
+  ///
+  /// In en, this message translates to:
+  /// **'Home-screen shortcuts'**
+  String get wgSecShortcuts;
+
+  /// No description provided for @wgScDataUsage.
+  ///
+  /// In en, this message translates to:
+  /// **'Data usage'**
+  String get wgScDataUsage;
+
+  /// No description provided for @wgScDataUsageBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Opens today\'s Wi-Fi and mobile data by app.'**
+  String get wgScDataUsageBody;
+
+  /// No description provided for @wgScSpeed.
+  ///
+  /// In en, this message translates to:
+  /// **'Speed meter'**
+  String get wgScSpeed;
+
+  /// No description provided for @wgScSpeedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Opens live download and upload speed.'**
+  String get wgScSpeedBody;
+
+  /// No description provided for @wgScCompass.
+  ///
+  /// In en, this message translates to:
+  /// **'Compass'**
+  String get wgScCompass;
+
+  /// No description provided for @wgScCompassBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Opens the compass.'**
+  String get wgScCompassBody;
+
+  /// No description provided for @wgManualShortcut.
+  ///
+  /// In en, this message translates to:
+  /// **'Your launcher can\'t add shortcuts from here. Touch and hold the SystemX icon instead to see its shortcuts.'**
+  String get wgManualShortcut;
+
+  /// No description provided for @netSpeedMeterSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Shows download and upload speed in the status bar and notification'**
+  String get netSpeedMeterSub;
+
+  /// No description provided for @netTools.
+  ///
+  /// In en, this message translates to:
+  /// **'More network tools'**
+  String get netTools;
+
+  /// No description provided for @netToolWifi.
+  ///
+  /// In en, this message translates to:
+  /// **'Wi-Fi signal strength as you move around'**
+  String get netToolWifi;
+
+  /// No description provided for @netToolData.
+  ///
+  /// In en, this message translates to:
+  /// **'Wi-Fi and mobile data used by each app'**
+  String get netToolData;
+
+  /// No description provided for @netToolIp.
+  ///
+  /// In en, this message translates to:
+  /// **'Your public IP address and internet provider'**
+  String get netToolIp;
 }
 
 class _AppLocalizationsDelegate

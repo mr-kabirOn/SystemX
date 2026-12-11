@@ -117,6 +117,31 @@ void main() {
     expect(find.text('33.1 °C'), findsWidgets);
   });
 
+  testWidgets('Network page turns the speed meter on and off', (tester) async {
+    final api = FakeDeviceApi();
+    final bg = FakeBackgroundApi();
+    final perms = FakePermissionApi(api);
+    final c = await pumpApp(tester, api: api, permissions: perms, background: bg);
+    await ticks(tester, c);
+    await go(tester, Routes.live(LiveMetric.network));
+    final meter = find.widgetWithText(SwitchListTile, 'Internet speed meter');
+    await tester.scrollUntilVisible(meter, 200, scrollable: find.byType(Scrollable).last);
+    await tester.tap(meter);
+    await tester.pumpAndSettle();
+    // Notifications are needed first.
+    await tester.tap(find.text('Allow'));
+    await tester.pumpAndSettle();
+    expect(perms.requested, ['notifications']);
+    expect(bg.config.liveStatus, isTrue);
+    expect(bg.config.liveItems, ['down', 'up']);
+    expect(bg.config.statusIcon, 'net_speed');
+
+    await tester.tap(meter);
+    await tester.pumpAndSettle();
+    expect(bg.config.liveStatus, isFalse);
+    expect(find.text('Wi-Fi and mobile data used by each app'), findsOneWidget);
+  });
+
   testWidgets('thermal page shows the phone temperature with readable charts',
       (tester) async {
     final c = await pumpApp(tester);

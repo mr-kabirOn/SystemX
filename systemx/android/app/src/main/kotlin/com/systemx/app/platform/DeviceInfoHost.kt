@@ -6,6 +6,9 @@ import android.content.ActivityNotFoundException
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.content.pm.ShortcutInfo
+import android.content.pm.ShortcutManager
+import android.graphics.BitmapFactory
 import android.graphics.drawable.Icon
 import android.hardware.Sensor
 import android.hardware.SensorEvent
@@ -14,6 +17,7 @@ import android.hardware.SensorManager
 import android.net.Uri
 import android.os.Build
 import android.provider.Settings
+import com.systemx.app.MainActivity
 import com.systemx.app.R
 import com.systemx.app.background.MediumWidget
 import com.systemx.app.background.QuickTile
@@ -63,6 +67,23 @@ class DeviceInfoHost(context: Context) : DeviceInfoApi {
             else -> return false
         }
         return Sys.safe { awm.requestPinAppWidget(ComponentName(ctx, provider), null, null) } ?: false
+    }
+
+    override fun pinShortcut(id: String, label: String, link: String, icon: ByteArray): Boolean {
+        val sm = ctx.getSystemService(ShortcutManager::class.java) ?: return false
+        if (!sm.isRequestPinShortcutSupported) return false
+        return Sys.safe {
+            val bitmap = BitmapFactory.decodeByteArray(icon, 0, icon.size)
+            val intent = Intent(Intent.ACTION_VIEW, Uri.parse(link))
+                .setClass(ctx, MainActivity::class.java)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+            val info = ShortcutInfo.Builder(ctx, id)
+                .setShortLabel(label)
+                .setIcon(Icon.createWithAdaptiveBitmap(bitmap))
+                .setIntent(intent)
+                .build()
+            sm.requestPinShortcut(info, null)
+        } ?: false
     }
 
     override fun addQuickTile(): Boolean {

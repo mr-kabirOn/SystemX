@@ -3646,6 +3646,28 @@ class DeviceInfoApi {
     return pigeonVar_replyValue! as bool;
   }
 
+  /// Asks the launcher to add a home-screen shortcut named [label] that
+  /// opens [link] (a systemx://open/... address), drawn with [icon], a
+  /// square PNG. False when the launcher can't pin shortcuts.
+  Future<bool> pinShortcut(String id, String label, String link, Uint8List icon) async {
+    final pigeonVar_channelName = 'dev.flutter.pigeon.systemx.DeviceInfoApi.pinShortcut$pigeonVar_messageChannelSuffix';
+    final pigeonVar_channel = BasicMessageChannel<Object?>(
+      pigeonVar_channelName,
+      pigeonChannelCodec,
+      binaryMessenger: pigeonVar_binaryMessenger,
+    );
+    final Future<Object?> pigeonVar_sendFuture = pigeonVar_channel.send(<Object?>[id, label, link, icon]);
+    final pigeonVar_replyList = await pigeonVar_sendFuture as List<Object?>?;
+
+    final Object? pigeonVar_replyValue = _extractReplyValueOrThrow(
+        pigeonVar_replyList,
+        pigeonVar_channelName,
+        isNullValid: false,
+    )
+    ;
+    return pigeonVar_replyValue! as bool;
+  }
+
   /// Screen time for the days starting at [dayStartsMs] (local midnights,
   /// oldest first). Needs Usage access; days are empty without it.
   Future<ScreenTimeReport> screenTime(List<int> dayStartsMs) async {

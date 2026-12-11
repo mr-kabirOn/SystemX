@@ -714,6 +714,11 @@ abstract class DeviceInfoApi {
   /// that isn't possible.
   bool addQuickTile();
 
+  /// Asks the launcher to add a home-screen shortcut named [label] that
+  /// opens [link] (a systemx://open/... address), drawn with [icon], a
+  /// square PNG. False when the launcher can't pin shortcuts.
+  bool pinShortcut(String id, String label, String link, Uint8List icon);
+
   /// Screen time for the days starting at [dayStartsMs] (local midnights,
   /// oldest first). Needs Usage access; days are empty without it.
   @TaskQueue(type: TaskQueueType.serialBackgroundThread)

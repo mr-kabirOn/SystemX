@@ -10,10 +10,13 @@ import '../../core/settings/settings.dart';
 import '../../core/theme/sx_colors.dart';
 import '../../core/theme/sx_type.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/sx_icons.dart';
 import '../../ui/widgets/cards.dart';
 import '../../ui/widgets/gauges.dart';
 import '../../ui/widgets/live_chart.dart';
 import '../../ui/widgets/page_scaffold.dart';
+import '../background/alerts_screen.dart' show setSpeedMeter, speedMeterOn;
+import '../background/background.dart' show backgroundConfigProvider;
 import '../device/category_screen.dart' show RefreshOnResume, runSpecAction;
 import '../device/device_data.dart';
 import '../device/spec_sheets.dart';
@@ -217,12 +220,40 @@ class LiveDetailScreen extends ConsumerWidget {
           ),
           const SizedBox(height: 10),
           Text(l.networkSpeedHint, style: context.text.bodySmall),
-          const SizedBox(height: 12),
-          OutlinedButton.icon(
-            onPressed: () => context.push(Routes.wifiMeter),
-            icon: const Icon(Icons.wifi_find_rounded),
-            label: Text(l.wifiMeter),
-          ),
+        ]),
+      )),
+      // Speed meter on/off right here, without a trip to Alerts.
+      Box(SxCard(
+        padding: const EdgeInsets.symmetric(vertical: 6),
+        child: Consumer(builder: (context, ref, _) {
+          final config = ref.watch(backgroundConfigProvider).value;
+          return SwitchListTile(
+            secondary: IconBadge(SxIcons.speed, color: sx.network, size: 36),
+            title: Text(l.liSpeedMeter),
+            subtitle: Text(l.netSpeedMeterSub),
+            value: config != null && speedMeterOn(config),
+            onChanged: config == null ? null : (v) => setSpeedMeter(context, ref, v),
+          );
+        }),
+      )),
+      SliverToBoxAdapter(child: SectionLabel(l.netTools)),
+      Box(SxCard(
+        padding: const EdgeInsets.symmetric(vertical: 4),
+        child: Column(children: [
+          for (final (i, (icon, label, sub, route)) in [
+            (SxIcons.network, l.wifiMeter, l.netToolWifi, Routes.wifiMeter),
+            (SxIcons.dataUsage, l.duTitle, l.netToolData, Routes.dataUsage),
+            (SxIcons.globe, l.ipTitle, l.netToolIp, Routes.ipLookup),
+          ].indexed) ...[
+            if (i > 0) const Divider(indent: 66, endIndent: 16),
+            CategoryRow(
+              icon: icon,
+              color: sx.network,
+              title: label,
+              subtitle: sub,
+              onTap: () => context.push(route),
+            ),
+          ],
         ]),
       )),
       ..._specs(context, ref, DeviceCategory.network),
