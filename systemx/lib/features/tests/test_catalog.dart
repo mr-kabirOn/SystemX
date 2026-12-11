@@ -4,7 +4,6 @@ import 'package:phosphor_flutter/phosphor_flutter.dart';
 import '../../core/permissions.dart';
 import '../../core/theme/sx_colors.dart';
 import '../../l10n/app_localizations.dart';
-import '../../ui/sx_icons.dart';
 
 enum TestGroup { display, audio, haptics, cameras, sensors, connectivity, biometrics, power }
 
@@ -60,38 +59,40 @@ enum HwTest {
     return null;
   }
 
+  /// Each test has its own icon, picked for what the test checks.
   IconData get icon => switch (this) {
-        deadPixels => PhosphorIconsFill.squaresFour,
-        colorBanding => PhosphorIconsFill.palette,
-        burnIn => PhosphorIconsFill.circleHalf,
-        touchGrid => SxIcons.touch,
-        multiTouch => PhosphorIconsFill.hand,
-        brightness => SxIcons.brightness,
-        speaker => SxIcons.speaker,
-        speakerMicLoop => PhosphorIconsFill.waveform,
-        earpiece => SxIcons.earpiece,
-        microphone => SxIcons.mic,
+        deadPixels => PhosphorIconsFill.magnifyingGlassPlus,
+        colorBanding => PhosphorIconsFill.rainbow,
+        burnIn => PhosphorIconsFill.circleHalfTilt,
+        touchGrid => PhosphorIconsFill.handTap,
+        multiTouch => PhosphorIconsFill.handSwipeRight,
+        brightness => PhosphorIconsFill.sunDim,
+        speaker => PhosphorIconsFill.speakerHifi,
+        speakerMicLoop => PhosphorIconsFill.equalizer,
+        earpiece => PhosphorIconsFill.ear,
+        microphone => PhosphorIconsFill.microphoneStage,
         headphones => PhosphorIconsFill.headphones,
         usbAudio => PhosphorIconsFill.usb,
-        vibration => SxIcons.vibration,
+        vibration => PhosphorIconsFill.vibrate,
         volumeUp => PhosphorIconsFill.speakerSimpleHigh,
         volumeDown => PhosphorIconsFill.speakerSimpleLow,
-        rearCamera || frontCamera => SxIcons.camera,
-        flashlight => SxIcons.flashlight,
-        accelerometer => PhosphorIconsFill.arrowsOutCardinal,
-        gyroscope => PhosphorIconsFill.arrowsClockwise,
-        compass => PhosphorIconsFill.compass,
-        proximity => PhosphorIconsFill.eye,
-        light => PhosphorIconsFill.lightbulb,
+        rearCamera => PhosphorIconsFill.camera,
+        frontCamera => PhosphorIconsFill.userFocus,
+        flashlight => PhosphorIconsFill.flashlight,
+        accelerometer => PhosphorIconsFill.cube,
+        gyroscope => PhosphorIconsFill.spiral,
+        compass => PhosphorIconsFill.compassRose,
+        proximity => PhosphorIconsFill.deviceMobileSpeaker,
+        light => PhosphorIconsFill.lightbulbFilament,
         barometer => PhosphorIconsFill.gauge,
-        wifi => SxIcons.network,
-        bluetooth => SxIcons.bluetooth,
-        gps => SxIcons.gps,
+        wifi => PhosphorIconsFill.wifiHigh,
+        bluetooth => PhosphorIconsFill.bluetoothConnected,
+        gps => PhosphorIconsFill.navigationArrow,
         nfc => PhosphorIconsFill.contactlessPayment,
-        mobileSignal => PhosphorIconsFill.cellSignalHigh,
-        biometrics => SxIcons.fingerprint,
-        charging => SxIcons.charging,
-        storageSpeed => SxIcons.speed,
+        mobileSignal => PhosphorIconsFill.cellTower,
+        biometrics => PhosphorIconsFill.fingerprint,
+        charging => PhosphorIconsFill.plugCharging,
+        storageSpeed => PhosphorIconsFill.hardDrives,
       };
 
   Color color(SxColors sx) => switch (group) {
