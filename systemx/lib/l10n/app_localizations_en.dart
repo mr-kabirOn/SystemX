@@ -4450,11 +4450,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get specUpCapacity => 'Upload capacity';
 
   @override
-  String ofDesign(String pct) {
-    return '$pct of design';
-  }
-
-  @override
   String get rangeNow => 'Now';
 
   @override

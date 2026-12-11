@@ -4424,11 +4424,6 @@ class AppLocalizationsBn extends AppLocalizations {
   String get specUpCapacity => 'আপলোড সক্ষমতা';
 
   @override
-  String ofDesign(String pct) {
-    return 'ডিজাইনের $pct';
-  }
-
-  @override
   String get rangeNow => 'এখন';
 
   @override

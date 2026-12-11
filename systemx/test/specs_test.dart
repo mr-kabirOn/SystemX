@@ -130,7 +130,7 @@ void main() {
       expect((current.value, current.detail), ('+2140 mA', '9 W'));
       // 3284 mAh left at 78% -> about 4210 mAh, 92% of 4575.
       final est = find(DeviceCategory.battery, 'Estimated full capacity');
-      expect((est.value, est.detail), ('4210 mAh', '92% of design'));
+      expect((est.value, est.detail), ('4210 mAh', null));
       final f = SpecBuilder(l, tempUnit: TempUnit.fahrenheit, now: now)
           .build(DeviceCategory.battery, snap)
           .expand((x) => x.specs)

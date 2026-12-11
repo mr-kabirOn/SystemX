@@ -562,13 +562,9 @@ class SpecBuilder {
     final est = estimatedCapacity(b);
     final design = b.designCapacityMah;
     if (est != null) {
-      final pct = design != null && design > 0
-          ? l.ofDesign('${(est * 100 / design).round()}%')
-          : null;
       _add(
         l.specEstCapacity,
         '${est.round()} mAh',
-        detail: pct,
         hint: l.estCapacityHint,
       );
     } else {

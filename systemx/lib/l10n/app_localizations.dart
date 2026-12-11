@@ -7148,12 +7148,6 @@ abstract class AppLocalizations {
   /// **'Upload capacity'**
   String get specUpCapacity;
 
-  /// No description provided for @ofDesign.
-  ///
-  /// In en, this message translates to:
-  /// **'{pct} of design'**
-  String ofDesign(String pct);
-
   /// No description provided for @rangeNow.
   ///
   /// In en, this message translates to:

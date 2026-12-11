@@ -1290,8 +1290,6 @@
   "upNewNote": "A factory reset clears the setup date, so no app can be 100% sure a phone is new. The real activation date is kept by the maker: check it with the phone's IMEI (on Samsung, in Samsung Members).",
   "specDownCapacity": "Download capacity",
   "specUpCapacity": "Upload capacity",
-  "ofDesign": "{pct} of design",
-  "@ofDesign": {"placeholders": {"pct": {"type": "String"}}},
   "rangeNow": "Now",
   "rangeLow": "Low",
   "rangeHigh": "High",
