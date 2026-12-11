@@ -4436,4 +4436,9 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get rangeHigh => 'সর্বোচ্চ';
+
+  @override
+  String trScreenHz(String hz) {
+    return 'এই ফোনের স্ক্রিন সর্বোচ্চ $hz Hz-এ রিফ্রেশ হয়। এটি আলাদা সংখ্যা: টাচ রেট এর চেয়ে বেশি বা কম হতে পারে।';
+  }
 }

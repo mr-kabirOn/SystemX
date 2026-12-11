@@ -4462,4 +4462,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get rangeHigh => 'High';
+
+  @override
+  String trScreenHz(String hz) {
+    return 'This phone\'s screen refreshes up to $hz Hz. That\'s a separate number: the touch rate can be higher or lower.';
+  }
 }

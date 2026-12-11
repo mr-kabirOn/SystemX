@@ -7171,6 +7171,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'High'**
   String get rangeHigh;
+
+  /// No description provided for @trScreenHz.
+  ///
+  /// In en, this message translates to:
+  /// **'This phone\'s screen refreshes up to {hz} Hz. That\'s a separate number: the touch rate can be higher or lower.'**
+  String trScreenHz(String hz);
 }
 
 class _AppLocalizationsDelegate

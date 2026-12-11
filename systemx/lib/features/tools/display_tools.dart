@@ -205,14 +205,14 @@ class _RefreshRateScreenState extends ConsumerState<RefreshRateScreen>
 }
 
 /// Measures how often touch positions reach apps while a finger moves.
-class TouchRateScreen extends StatefulWidget {
+class TouchRateScreen extends ConsumerStatefulWidget {
   const TouchRateScreen({super.key});
 
   @override
-  State<TouchRateScreen> createState() => _TouchRateScreenState();
+  ConsumerState<TouchRateScreen> createState() => _TouchRateScreenState();
 }
 
-class _TouchRateScreenState extends State<TouchRateScreen> {
+class _TouchRateScreenState extends ConsumerState<TouchRateScreen> {
   final _times = <Duration>[];
   final _points = <Offset>[];
   double? _rate;
@@ -244,6 +244,15 @@ class _TouchRateScreenState extends State<TouchRateScreen> {
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
     final sx = context.sx;
+    // This phone's top screen refresh rate (60, 90, 120, 144 Hz...), so the
+    // touch rate isn't mistaken for it.
+    final display = ref
+        .watch(categorySnapshotProvider(DeviceCategory.display))
+        .value
+        ?.display;
+    final screenHz = display == null || display.refreshRates.isEmpty
+        ? display?.refreshRate
+        : display.refreshRates.reduce(math.max);
     return Scaffold(
       appBar: AppBar(title: Text(l.trTitle)),
       body: SafeArea(
@@ -279,6 +288,13 @@ class _TouchRateScreenState extends State<TouchRateScreen> {
                     l.trNote,
                     style: context.text.bodySmall?.copyWith(color: sx.muted),
                   ),
+                  if (screenHz != null && screenHz > 0) ...[
+                    const SizedBox(height: 4),
+                    Text(
+                      l.trScreenHz('${screenHz.round()}'),
+                      style: context.text.bodySmall?.copyWith(color: sx.muted),
+                    ),
+                  ],
                 ],
               ),
             ),

@@ -34,6 +34,8 @@ void main() {
   testWidgets('touch test reports the event rate', (tester) async {
     await pumpApp(tester);
     await go(tester, Routes.touchRate);
+    // The phone's own top refresh rate (the fake reports 60 and 120 Hz).
+    expect(find.textContaining('refreshes up to 120 Hz'), findsOneWidget);
     final center = tester.getCenter(find.text('Draw here'));
     final g = TestPointer(1, PointerDeviceKind.touch);
     var now = Duration.zero;
