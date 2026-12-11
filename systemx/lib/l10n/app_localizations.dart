@@ -98,12 +98,6 @@ abstract class AppLocalizations {
     Locale('en'),
   ];
 
-  /// No description provided for @appName.
-  ///
-  /// In en, this message translates to:
-  /// **'SystemX'**
-  String get appName;
-
   /// No description provided for @navHome.
   ///
   /// In en, this message translates to:
@@ -121,12 +115,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Tests'**
   String get navTests;
-
-  /// No description provided for @navMonitor.
-  ///
-  /// In en, this message translates to:
-  /// **'Monitor'**
-  String get navMonitor;
 
   /// No description provided for @onb1Title.
   ///
@@ -283,18 +271,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Unplug at 80% to slow battery wear.'**
   String get tipChargeLimit;
-
-  /// No description provided for @tipSetAlarm.
-  ///
-  /// In en, this message translates to:
-  /// **'Set alarm'**
-  String get tipSetAlarm;
-
-  /// No description provided for @sample.
-  ///
-  /// In en, this message translates to:
-  /// **'Sample'**
-  String get sample;
 
   /// No description provided for @deviceTitle.
   ///
@@ -524,12 +500,6 @@ abstract class AppLocalizations {
   /// **'Start checkup'**
   String get startCheckup;
 
-  /// No description provided for @singleTests.
-  ///
-  /// In en, this message translates to:
-  /// **'Single tests'**
-  String get singleTests;
-
   /// No description provided for @testDisplay.
   ///
   /// In en, this message translates to:
@@ -583,12 +553,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Sensors'**
   String get testSensors;
-
-  /// No description provided for @testButtons.
-  ///
-  /// In en, this message translates to:
-  /// **'Buttons'**
-  String get testButtons;
 
   /// No description provided for @testWifi.
   ///
@@ -757,12 +721,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'বাংলা'**
   String get langBangla;
-
-  /// No description provided for @secLive.
-  ///
-  /// In en, this message translates to:
-  /// **'Live data'**
-  String get secLive;
 
   /// No description provided for @refreshRate.
   ///
@@ -4220,12 +4178,6 @@ abstract class AppLocalizations {
   /// **'Alerts & Live status'**
   String get alertsTitle;
 
-  /// No description provided for @alertsRowSub.
-  ///
-  /// In en, this message translates to:
-  /// **'Charge alarm, battery and storage alerts, live notification'**
-  String get alertsRowSub;
-
   /// No description provided for @alertsUnavailable.
   ///
   /// In en, this message translates to:
@@ -4261,12 +4213,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Summaries and reminders'**
   String get secSummaries;
-
-  /// No description provided for @secAlerts.
-  ///
-  /// In en, this message translates to:
-  /// **'Alerts'**
-  String get secAlerts;
 
   /// No description provided for @liveStatus.
   ///
@@ -4411,12 +4357,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Each charge with its speed and temperature'**
   String get chargingSessionsSub;
-
-  /// No description provided for @sessionsEmpty.
-  ///
-  /// In en, this message translates to:
-  /// **'No charges recorded yet. Plug in your phone to start.'**
-  String get sessionsEmpty;
 
   /// No description provided for @clearHistory.
   ///
@@ -4754,23 +4694,11 @@ abstract class AppLocalizations {
   /// **'Apps'**
   String get appsTitle;
 
-  /// No description provided for @appsEntry.
-  ///
-  /// In en, this message translates to:
-  /// **'Installed apps'**
-  String get appsEntry;
-
   /// No description provided for @appsEntryBody.
   ///
   /// In en, this message translates to:
   /// **'Size and cache of each app'**
   String get appsEntryBody;
-
-  /// No description provided for @appsCount.
-  ///
-  /// In en, this message translates to:
-  /// **'{count, plural, =1{1 app} other{{count} apps}}'**
-  String appsCount(int count);
 
   /// No description provided for @appsTotalSize.
   ///
@@ -7237,12 +7165,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Wi-Fi signal strength as you move around'**
   String get netToolWifi;
-
-  /// No description provided for @netToolData.
-  ///
-  /// In en, this message translates to:
-  /// **'Wi-Fi and mobile data used by each app'**
-  String get netToolData;
 
   /// No description provided for @netToolIp.
   ///

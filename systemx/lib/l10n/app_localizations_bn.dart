@@ -9,9 +9,6 @@ class AppLocalizationsBn extends AppLocalizations {
   AppLocalizationsBn([String locale = 'bn']) : super(locale);
 
   @override
-  String get appName => 'SystemX';
-
-  @override
   String get navHome => 'হোম';
 
   @override
@@ -19,9 +16,6 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get navTests => 'পরীক্ষা';
-
-  @override
-  String get navMonitor => 'পর্যবেক্ষণ';
 
   @override
   String get onb1Title => 'আপনার ফোনকে ভেতর থেকে জানুন';
@@ -112,12 +106,6 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get tipChargeLimit =>
       'ব্যাটারির আয়ু বাড়াতে ৮০% চার্জ হলে চার্জার খুলে ফেলুন।';
-
-  @override
-  String get tipSetAlarm => 'অ্যালার্ম সেট করুন';
-
-  @override
-  String get sample => 'নমুনা';
 
   @override
   String get deviceTitle => 'ডিভাইস';
@@ -244,9 +232,6 @@ class AppLocalizationsBn extends AppLocalizations {
   String get startCheckup => 'পরীক্ষা শুরু করুন';
 
   @override
-  String get singleTests => 'আলাদা পরীক্ষা';
-
-  @override
   String get testDisplay => 'ডিসপ্লে';
 
   @override
@@ -272,9 +257,6 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get testSensors => 'সেন্সর';
-
-  @override
-  String get testButtons => 'বোতাম';
 
   @override
   String get testWifi => 'ওয়াই-ফাই';
@@ -361,9 +343,6 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get langBangla => 'বাংলা';
-
-  @override
-  String get secLive => 'তাৎক্ষণিক তথ্য';
 
   @override
   String get refreshRate => 'হালনাগাদের ব্যবধান';
@@ -2477,10 +2456,6 @@ class AppLocalizationsBn extends AppLocalizations {
   String get alertsTitle => 'সতর্কবার্তা ও তাৎক্ষণিক অবস্থা';
 
   @override
-  String get alertsRowSub =>
-      'চার্জ অ্যালার্ম, ব্যাটারি ও স্টোরেজের সতর্কবার্তা, তাৎক্ষণিক বিজ্ঞপ্তি';
-
-  @override
   String get alertsUnavailable => 'এই ফোনে সতর্কবার্তা সুবিধা উপলব্ধ নয়।';
 
   @override
@@ -2498,9 +2473,6 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get secSummaries => 'সারাংশ ও অনুস্মারক';
-
-  @override
-  String get secAlerts => 'সতর্কবার্তা';
 
   @override
   String get liveStatus => 'তাৎক্ষণিক অবস্থার বিজ্ঞপ্তি';
@@ -2579,10 +2551,6 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get chargingSessionsSub => 'প্রতিটি চার্জের গতি ও তাপমাত্রা';
-
-  @override
-  String get sessionsEmpty =>
-      'এখনো কোনো চার্জ রেকর্ড করা হয়নি। শুরু করতে ফোন চার্জে দিন।';
 
   @override
   String get clearHistory => 'সব ইতিহাস মুছুন';
@@ -2793,24 +2761,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get appsTitle => 'অ্যাপ';
 
   @override
-  String get appsEntry => 'ইনস্টল করা অ্যাপ';
-
-  @override
   String get appsEntryBody => 'প্রতিটি অ্যাপের আকার ও ক্যাশ';
-
-  @override
-  String appsCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
-    final String countString = countNumberFormat.format(count);
-
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$countStringটি অ্যাপ',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get appsTotalSize => 'মোট আকার';
@@ -4473,9 +4424,6 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get netToolWifi => 'চলাফেরার সময় Wi-Fi সিগন্যালের শক্তি';
-
-  @override
-  String get netToolData => 'প্রতিটি অ্যাপের Wi-Fi ও মোবাইল ডেটা ব্যবহার';
 
   @override
   String get netToolIp => 'আপনার পাবলিক IP ঠিকানা ও ইন্টারনেট প্রোভাইডার';

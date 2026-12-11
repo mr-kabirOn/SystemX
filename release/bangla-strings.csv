@@ -1,0 +1,1248 @@
+﻿Screen / place,All places used,Key,English,Bangla
+Alerts & live status,Alerts & live status,alertsFootnote,"Without live status, SystemX checks every 15 minutes, and every 2 minutes while charging. History is kept on this phone for 8 days.",তাৎক্ষণিক অবস্থা বন্ধ থাকলে SystemX প্রতি ১৫ মিনিটে এবং চার্জের সময় প্রতি ২ মিনিটে তথ্য যাচাই করে। ইতিহাস এই ফোনে ৮ দিন সংরক্ষিত থাকে।
+Alerts & live status,Alerts & live status,alertsIntro,"Everything here is off until you turn it on. Each type has its own notification channel, so you can also mute it in Android settings.","আপনি চালু না করা পর্যন্ত এখানকার সবকিছু বন্ধ থাকবে। প্রতিটি ধরনের জন্য আলাদা বিজ্ঞপ্তি চ্যানেল রয়েছে, তাই অ্যান্ড্রয়েড সেটিংস থেকেও এগুলো নীরব করতে পারবেন।"
+Alerts & live status,Alerts & live status,alertsTitle,Alerts & Live status,সতর্কবার্তা ও তাৎক্ষণিক অবস্থা
+Alerts & live status,"Alerts & live status, Tools › Floating monitor",alertsUnavailable,Alerts are not available on this phone.,এই ফোনে সতর্কবার্তা সুবিধা উপলব্ধ নয়।
+Alerts & live status,Alerts & live status,batteryHotAlert,Battery hot,ব্যাটারি গরম
+Alerts & live status,Alerts & live status,batteryHotSub,Notify at {temp},{temp}-এ জানানো হবে
+Alerts & live status,Alerts & live status,batteryLowAlert,Battery low,ব্যাটারি কম
+Alerts & live status,Alerts & live status,batteryLowSub,Notify at {level}% when not charging,চার্জে না থাকলে {level}%-এ জানানো হবে
+Alerts & live status,"Alerts & live status, Welcome screens (first launch)",chargeAlarm,Charge alarm,চার্জ অ্যালার্ম
+Alerts & live status,Alerts & live status,chargeAlarmSub,Notify when the battery reaches {level}%,ব্যাটারি {level}% হলে জানানো হবে
+Alerts & live status,Alerts & live status,chargingDone,Charging finished,চার্জ সম্পন্ন
+Alerts & live status,Alerts & live status,chargingDoneSub,With a summary of the charge,চার্জের সারাংশসহ
+Alerts & live status,Alerts & live status,checkupReminder,Monthly checkup reminder,মাসিক পরীক্ষার অনুস্মারক
+Alerts & live status,Alerts & live status,checkupReminderSub,When your last checkup is a month old,সর্বশেষ পরীক্ষার এক মাস পূর্ণ হলে
+Alerts & live status,"Alerts & live status, Data usage, Home › live pages (CPU, Battery, Network, Thermal, Memory)",download,Download,ডাউনলোড
+Alerts & live status,"Alerts & live status, Tests tab, Home tab, Tools › Used phone check",lastCheckup,Last checkup,সর্বশেষ পরীক্ষা
+Alerts & live status,"Alerts & live status, Tools › Floating monitor",liPower,Power (W),বিদ্যুৎ (W)
+Alerts & live status,"Alerts & live status, Tools › Floating monitor",liRam,RAM in use,ব্যবহৃত র‍্যাম
+Alerts & live status,"Alerts & live status, Home › live pages (CPU, Battery, Network, Thermal, Memory)",liSpeedMeter,Internet speed meter,ইন্টারনেট স্পিড মিটার
+Alerts & live status,Alerts & live status,liSpeedMeterSub,"Live download and upload speeds, shown side by side","তাৎক্ষণিক ডাউনলোড ও আপলোডের গতি, পাশাপাশি দেখানো হয়"
+Alerts & live status,Alerts & live status,liveShows,Values in the notification,বিজ্ঞপ্তিতে যে মানগুলো দেখাবে
+Alerts & live status,Alerts & live status,liveShowsNote,The first four also show when the notification is collapsed. At least one stays on.,বিজ্ঞপ্তি ছোট অবস্থায় প্রথম চারটি দেখা যায়। অন্তত একটি চালু থাকবে।
+Alerts & live status,"Alerts & live status, Welcome screens (first launch)",liveStatus,Live status notification,তাৎক্ষণিক অবস্থার বিজ্ঞপ্তি
+Alerts & live status,Alerts & live status,liveStatusSub,"An ongoing notification with live battery, temperature, power, network and RAM.","ব্যাটারি, তাপমাত্রা, বিদ্যুৎ, নেটওয়ার্ক ও র‍্যামের তাৎক্ষণিক তথ্যসহ একটি স্থায়ী বিজ্ঞপ্তি।"
+Alerts & live status,"Alerts & live status, History charts (Monitor), Home tab, Tools › Monitor",metricBattery,Battery,ব্যাটারি
+Alerts & live status,Alerts & live status,notifAllow,Allow,চালু করুন
+Alerts & live status,Alerts & live status,notifBlockedBody,"SystemX can't show the speed meter, live status or alerts until notifications are allowed. Your choices are kept and start as soon as you allow them.","নোটিফিকেশন চালু না করা পর্যন্ত SystemX স্পিড মিটার, লাইভ স্ট্যাটাস বা সতর্কতা দেখাতে পারবে না। আপনার পছন্দগুলো রাখা আছে, চালু করলেই শুরু হবে।"
+Alerts & live status,Alerts & live status,notifBlockedTitle,Notifications are off,নোটিফিকেশন বন্ধ
+Alerts & live status,"Alerts & live status, Tools › Floating monitor",notificationsNeeded,"Notifications are off for SystemX, so this can't be turned on.","SystemX-এর বিজ্ঞপ্তি বন্ধ রয়েছে, তাই এটি চালু করা যাচ্ছে না।"
+Alerts & live status,Alerts & live status,notifyAt,Notify at,কখন জানানো হবে
+Alerts & live status,Alerts & live status,secBatteryAlerts,Battery,ব্যাটারি
+Alerts & live status,Alerts & live status,secLiveStatus,Live status,তাৎক্ষণিক অবস্থা
+Alerts & live status,Alerts & live status,secStorageAlerts,Storage,স্টোরেজ
+Alerts & live status,Alerts & live status,secSummaries,Summaries and reminders,সারাংশ ও অনুস্মারক
+Alerts & live status,Alerts & live status,statusBarShows,Status bar icon,স্ট্যাটাস বারের আইকন
+Alerts & live status,Alerts & live status,statusBarShowsNote,The value next to the clock. The notification always shows all values.,ঘড়ির পাশে প্রদর্শিত মান। বিজ্ঞপ্তিতে সবসময় সব মান দেখা যায়।
+Alerts & live status,Alerts & live status,storageAlert,Storage almost full,স্টোরেজ প্রায় পূর্ণ
+Alerts & live status,Alerts & live status,storageAlertSub,Notify when storage is {percent}% full,স্টোরেজ {percent}% পূর্ণ হলে জানানো হবে
+Alerts & live status,Alerts & live status,weeklySummary,Weekly summary,সাপ্তাহিক সারাংশ
+Alerts & live status,Alerts & live status,weeklySummarySub,"Charges, hottest temperature and lowest level, every week","প্রতি সপ্তাহে চার্জের সংখ্যা, সর্বোচ্চ তাপমাত্রা ও সর্বনিম্ন চার্জের মাত্রা"
+Android: Alerts (background checks),Android: Alerts (background checks),n_reminder_text,Your last checkup was a month ago. It takes about 6 minutes.,আপনার সর্বশেষ পরীক্ষা এক মাস আগে হয়েছিল। এতে প্রায় ৬ মিনিট সময় লাগে।
+Android: Alerts (background checks),Android: Alerts (background checks),n_reminder_title,Time for a checkup,পরীক্ষার সময় হয়েছে
+Android: Alerts (background checks),Android: Alerts (background checks),n_weekly_text,%1$d charges · hottest %2$s · lowest %3$d%%,%1$d বার চার্জ · সর্বোচ্চ তাপমাত্রা %2$s · সর্বনিম্ন %3$d%%
+Android: Alerts (background checks),Android: Alerts (background checks),n_weekly_title,Your week in battery,এই সপ্তাহের ব্যাটারি সারাংশ
+"Android: Android system (app name, widget & tile names)","Android: Android system (app name, widget & tile names), DeviceInfoHost.kt, Quick Settings tile",app_name,SystemX,SystemX (same in both languages)
+"Android: Android system (app name, widget & tile names)","Android: Android system (app name, widget & tile names)",fgs_reason,"Optional live device status (battery, temperature, charging power, network speed, memory) that the user turns on in Settings and can stop from the notification.",(not shown in the app: a note for Google about the live status service)
+"Android: Android system (app name, widget & tile names)","Android: Android system (app name, widget & tile names)",w_medium_name,Dashboard,ড্যাশবোর্ড
+"Android: Android system (app name, widget & tile names)","Android: Android system (app name, widget & tile names)",w_small_name,Battery,ব্যাটারি
+Android: App icon long-press shortcuts,Android: App icon long-press shortcuts,sc_battery,Battery,ব্যাটারি
+Android: App icon long-press shortcuts,Android: App icon long-press shortcuts,sc_checkup,Run checkup,পরীক্ষা শুরু করুন
+Android: App icon long-press shortcuts,Android: App icon long-press shortcuts,sc_monitor,Monitor,পর্যবেক্ষণ
+Android: Floating monitor overlay,Android: Floating monitor overlay,o_free,Free,খালি
+Android: Floating monitor overlay,Android: Floating monitor overlay,o_temp,Temp,তাপ
+Android: Home-screen widgets,Android: Home-screen widgets,w_battery,On battery,ব্যাটারিতে চলছে
+Android: Home-screen widgets,Android: Home-screen widgets,w_charging,Charging,চার্জ হচ্ছে
+Android: Home-screen widgets,Android: Home-screen widgets,w_free,%1$s free,%1$s খালি
+Android: Home-screen widgets,Android: Home-screen widgets,w_medium_desc,"Battery, temperature, memory and free storage","ব্যাটারি, তাপমাত্রা, মেমরি ও খালি স্টোরেজ"
+Android: Home-screen widgets,Android: Home-screen widgets,w_ram,RAM %1$d%%,র‍্যাম %1$d%%
+Android: Home-screen widgets,Android: Home-screen widgets,w_small_desc,Battery level and temperature,ব্যাটারির চার্জের মাত্রা ও তাপমাত্রা
+Android: Live status notification,Android: Live status notification,health_cold,Too cold,অতিরিক্ত ঠান্ডা
+Android: Live status notification,Android: Live status notification,health_dead,Dead,অকেজো
+Android: Live status notification,Android: Live status notification,health_failure,Failure,ত্রুটি
+Android: Live status notification,Android: Live status notification,health_good,Good,ভালো
+Android: Live status notification,Android: Live status notification,health_over_voltage,Over voltage,অতিরিক্ত ভোল্টেজ
+Android: Live status notification,Android: Live status notification,health_overheat,Overheating,অতিরিক্ত গরম
+Android: Live status notification,Android: Live status notification,live_battery,Battery %1$d%%,ব্যাটারি %1$d%%
+Android: Live status notification,Android: Live status notification,live_health,Health %1$s,স্বাস্থ্য %1$s
+Android: Live status notification,Android: Live status notification,live_stop,Stop live status,তাৎক্ষণিক অবস্থা বন্ধ করুন
+Android: Live status notification,Android: Live status notification,live_temp,Temperature %1$s,তাপমাত্রা %1$s
+Android: Live status notification,Android: Live status notification,n_label_battery,Battery,ব্যাটারি
+Android: Live status notification,Android: Live status notification,n_label_charging,Charging,চার্জ হচ্ছে
+Android: Live status notification,Android: Live status notification,n_label_down,Download,ডাউনলোড
+Android: Live status notification,Android: Live status notification,n_label_power,Power,বিদ্যুৎ
+Android: Live status notification,Android: Live status notification,n_label_ram,RAM used,ব্যবহৃত র‍্যাম
+Android: Live status notification,Android: Live status notification,n_label_temp,Temperature,তাপমাত্রা
+Android: Live status notification,Android: Live status notification,n_label_up,Upload,আপলোড
+Android: Live status notification,Android: Live status notification,n_label_using,In use,খরচ হচ্ছে
+Android: Live status notification & alerts,Android: Live status notification & alerts,n_full_text,%1$d%% to %2$d%% in %3$d h %4$d min,"%1$d%% থেকে %2$d%%, %3$d ঘণ্টা %4$d মিনিটে"
+Android: Live status notification & alerts,Android: Live status notification & alerts,n_full_title,Charging finished,চার্জ সম্পন্ন
+Android: Live status notification & alerts,Android: Live status notification & alerts,n_hot_text,Close heavy apps or take off the case for a while.,ভারী অ্যাপ বন্ধ করুন অথবা কিছুক্ষণ কভার খুলে রাখুন।
+Android: Live status notification & alerts,Android: Live status notification & alerts,n_hot_title,Phone is warm (%1$s),ফোন গরম (%1$s)
+Android: Live status notification & alerts,Android: Live status notification & alerts,n_limit_text,Unplug now to protect battery health.,ব্যাটারির সুরক্ষায় এখন চার্জার খুলে ফেলুন।
+Android: Live status notification & alerts,Android: Live status notification & alerts,n_limit_title,Charged to %1$d%%,%1$d%% চার্জ হয়েছে
+Android: Live status notification & alerts,Android: Live status notification & alerts,n_low_text,"Plug in soon, or turn on Battery Saver.",শীঘ্রই চার্জে দিন অথবা ব্যাটারি সেভার চালু করুন।
+Android: Live status notification & alerts,Android: Live status notification & alerts,n_low_title,Battery at %1$d%%,ব্যাটারি %1$d%%
+Android: Live status notification & alerts,Android: Live status notification & alerts,n_peak,peak %1$d mA,সর্বোচ্চ %1$d mA
+Android: Live status notification & alerts,Android: Live status notification & alerts,n_storage_text,Free up space to keep apps and updates working.,অ্যাপ ও আপডেট সঠিকভাবে চালাতে জায়গা খালি করুন।
+Android: Live status notification & alerts,Android: Live status notification & alerts,n_storage_title,Storage is %1$d%% full,স্টোরেজ %1$d%% পূর্ণ
+Android: Notifications,Android: Notifications,ch_battery,Battery alerts,ব্যাটারির সতর্কবার্তা
+Android: Notifications,Android: Notifications,ch_live,Live status,তাৎক্ষণিক অবস্থা
+Android: Notifications,Android: Notifications,ch_storage,Storage alerts,স্টোরেজের সতর্কবার্তা
+Android: Notifications,Android: Notifications,ch_summary,Summaries and reminders,সারাংশ ও অনুস্মারক
+App (general),"App (general), Alerts & live status, Tests › System tests (buttons, vibration, Wi-Fi, GPS…), Tests › Sensor tests, Tests › Audio tests, Tools › Level, Compass, Sound, Light, Magnet, Device › category pages",listen,Listen,শুনুন
+App (general),"App (general), Settings tab, Settings",pureBlack,Pure black,সম্পূর্ণ কালো
+Battery health,Battery health,bhAndroidHealth,Health reported by Android,অ্যান্ড্রয়েডের জানানো অবস্থা
+Battery health,Battery health,bhAndroidHealthHint,"A basic status from the battery (Good, Overheat, Dead…), not a percentage","ব্যাটারির একটি সাধারণ অবস্থা (ভালো, অতিরিক্ত গরম, অকেজো…), শতাংশ নয়"
+Battery health,Battery health,bhAtOriginal,At or above original,মূলের সমান বা বেশি
+Battery health,Battery health,bhBasedOn,"{count, plural, =1{Based on 1 measured charge} other{Based on {count} measured charges}}","{count, plural, other{{count}টি পরিমাপকৃত চার্জের ভিত্তিতে}}"
+Battery health,Battery health,bhCollecting,Collecting data,তথ্য সংগ্রহ করা হচ্ছে
+Battery health,Battery health,bhCollectingCharges,Collecting: {count} of {needed} charges,তথ্য সংগ্রহ: {needed}টির মধ্যে {count}টি চার্জ
+Battery health,Battery health,bhConfHigh,High,উচ্চ
+Battery health,Battery health,bhConfidence,Confidence,নির্ভরযোগ্যতা
+Battery health,Battery health,bhConfLow,Low (measurements vary),কম (পরিমাপে তারতম্য আছে)
+Battery health,Battery health,bhConfMedium,Medium,মাঝারি
+Battery health,Battery health,bhCyclesCounted,Cycles counted by SystemX,SystemX-এর গণনাকৃত চক্র
+Battery health,Battery health,bhCyclesCountedHint,"Full charges added up since {date}. This is not the battery's lifetime count, which this phone doesn't report.",{date} থেকে পূর্ণ চার্জের সমষ্টি। এটি ব্যাটারির আজীবন হিসাব নয়; এই ফোন সেই তথ্য দেয় না।
+Battery health,Battery health,bhDesignCapacity,Original (design) capacity,মূল (ডিজাইন) ধারণক্ষমতা
+Battery health,Battery health,bhDesignLine,Original,মূল
+Battery health,Battery health,bhDrain,Drain per hour (last 7 days),ঘণ্টাপ্রতি চার্জ ক্ষয় (গত ৭ দিন)
+Battery health,Battery health,bhDrainNote,"Estimates from SystemX's background readings, not a prediction of remaining battery life. They become more reliable after 3+ hours of each; with live status on, readings are more frequent.",SystemX-এর ব্যাকগ্রাউন্ড পরিমাপ থেকে প্রাপ্ত অনুমান; অবশিষ্ট ব্যাটারি কতক্ষণ চলবে তার পূর্বাভাস নয়। প্রতিটির ক্ষেত্রে ৩ ঘণ্টার বেশি তথ্য থাকলে অধিক নির্ভরযোগ্য হয়; তাৎক্ষণিক অবস্থা চালু থাকলে পরিমাপ আরও ঘন ঘন নেওয়া হয়।
+Battery health,Battery health,bhEntry,Battery health,ব্যাটারির স্বাস্থ্য
+Battery health,"Battery health, Related tools (Home & Device pages)",bhEntryBody,Measured capacity and drain per hour,পরিমাপকৃত ধারণক্ষমতা ও ঘণ্টাপ্রতি চার্জ ক্ষয়
+Battery health,"Battery health, Tools › Used phone check",bhEstimatedCapacity,Estimated capacity,আনুমানিক ধারণক্ষমতা
+Battery health,Battery health,bhEstimatedPct,{pct}% (estimated),{pct}% (আনুমানিক)
+Battery health,Battery health,bhFair,Fair,মোটামুটি
+Battery health,Battery health,bhGood,Good,ভালো
+Battery health,Battery health,bhHours,{hours} h measured,{hours} ঘণ্টা পরিমাপ করা হয়েছে
+Battery health,Battery health,bhHow,"How this works: each charge of 15% or more is measured with the battery's own charge counter (charge that went in ÷ percent gained). The estimate is the middle value of the last 5 measurements. It is an estimate, not a hardware test: heat, fast charging and the phone's calibration can move it a few percent either way.","যেভাবে কাজ করে: ১৫% বা তার বেশি প্রতিটি চার্জ ব্যাটারির নিজস্ব চার্জ কাউন্টার দিয়ে পরিমাপ করা হয় (প্রবেশ করা চার্জ ÷ বৃদ্ধি পাওয়া শতাংশ)। সর্বশেষ ৫টি পরিমাপের মধ্যমানই হলো অনুমিত মান। এটি একটি অনুমান, হার্ডওয়্যার পরীক্ষা নয়: তাপ, দ্রুত চার্জিং ও ফোনের ক্যালিব্রেশনের কারণে কয়েক শতাংশ কমবেশি হতে পারে।"
+Battery health,Battery health,bhInsufficient,Not enough data yet,এখনো যথেষ্ট তথ্য নেই
+Battery health,Battery health,bhLowConfidence,low confidence,নির্ভরযোগ্যতা কম
+Battery health,Battery health,bhNoCounter,"This phone doesn't report its battery charge counter, so capacity can't be measured.","এই ফোন ব্যাটারির চার্জ কাউন্টারের তথ্য দেয় না, তাই ধারণক্ষমতা পরিমাপ করা সম্ভব নয়।"
+Battery health,Battery health,bhNotYet,Not measured yet. A measurement is taken each time you charge by 15% or more while SystemX's background features are on.,এখনো পরিমাপ করা হয়নি। SystemX-এর ব্যাকগ্রাউন্ড সুবিধা চালু থাকা অবস্থায় প্রতিবার ১৫% বা তার বেশি চার্জ দিলে একটি পরিমাপ নেওয়া হয়।
+Battery health,Battery health,bhOfOriginal,Capacity vs original,মূল ধারণক্ষমতার তুলনায়
+Battery health,Battery health,bhOver100,Health is shown as 100% at most. The measured capacity can read slightly above the original rating because of normal measurement variation; it means the battery is close to new.,স্বাস্থ্য সর্বোচ্চ ১০০% দেখানো হয়। স্বাভাবিক পরিমাপগত তারতম্যের কারণে পরিমাপকৃত ধারণক্ষমতা মূল মানের চেয়ে সামান্য বেশি দেখাতে পারে; এর অর্থ ব্যাটারিটি প্রায় নতুনের মতো।
+Battery health,Battery health,bhPerHour,{rate}% per hour,ঘণ্টায় {rate}%
+Battery health,Battery health,bhPoor,Worn,ক্ষয়প্রাপ্ত
+Battery health,Battery health,bhRange,Measured between {min} and {max} mAh,পরিমাপকৃত পরিসর {min} থেকে {max} mAh
+Battery health,Battery health,bhScreenOn,Screen on,স্ক্রিন চালু
+Battery health,Battery health,bhStandby,Standby,স্ট্যান্ডবাই
+Battery health,"Battery health, Tools tab",bhTitle,Battery health,ব্যাটারির স্বাস্থ্য
+Battery health,Battery health,bhTrend,Measured capacity by charge,প্রতি চার্জে পরিমাপকৃত ধারণক্ষমতা
+Battery health,Battery health,bhTrendSub,Each dot is one measured charge. The dashed line is the original capacity.,প্রতিটি বিন্দু একটি পরিমাপকৃত চার্জ নির্দেশ করে। ড্যাশযুক্ত রেখাটি মূল ধারণক্ষমতা।
+Battery health,"Battery health, Device › category pages",cycleHint,Reported by the battery,ব্যাটারি থেকে প্রাপ্ত তথ্য
+Battery health,"Battery health, Device › category pages",notAvailable,Not available on this device,এই ডিভাইসে পাওয়া যায় না
+Battery health,"Battery health, Tools › Used phone check, Device › category pages",specCycleCount,Charge cycles,চার্জ চক্র
+Bottom navigation / app frame,"Bottom navigation / app frame, Settings tab, Tests › System tests (buttons, vibration, Wi-Fi, GPS…), Tests › Sensor tests, Tests › Display tests, Tests › Audio tests, Tools › Level, Compass, Sound, Light, Magnet, Tools › CPU stress test, Home › live pages, Home › Network › Wi-Fi meter, Device › category pages",cancel,Cancel,বাতিল
+Bottom navigation / app frame,Bottom navigation / app frame,navDevice,Device,ডিভাইস
+Bottom navigation / app frame,Bottom navigation / app frame,navHome,Home,হোম
+Bottom navigation / app frame,Bottom navigation / app frame,navTests,Tests,পরীক্ষা
+Bottom navigation / app frame,Bottom navigation / app frame,navTools,Tools,সরঞ্জাম
+Charging sessions,"Charging sessions, Device › category pages",batCharging,Charging,চার্জ হচ্ছে
+Charging sessions,"Charging sessions, History charts (Monitor), Tools tab",chargingSessions,Charging sessions,চার্জিংয়ের রেকর্ড
+Charging sessions,Charging sessions,csAddedLabel,Added,যুক্ত হয়েছে
+Charging sessions,Charging sessions,csAvgAdded,Average charge added,গড়ে যুক্ত চার্জ
+Charging sessions,Charging sessions,csAvgCurrent,Average current,গড় বিদ্যুৎপ্রবাহ
+Charging sessions,Charging sessions,csAvgSpeed,Average charging speed,গড় চার্জিং গতি
+Charging sessions,Charging sessions,csAvgTime,Average duration,গড় সময়কাল
+Charging sessions,Charging sessions,csBasedOnValid,"Based on {count, plural, =1{1 charge} other{{count} charges}} of {minutes} minutes or longer.","{minutes} মিনিট বা তার বেশি সময়ের {count, plural, other{{count}টি চার্জের}} ভিত্তিতে।"
+Charging sessions,Charging sessions,csCharges,Charges,চার্জ
+Charging sessions,Charging sessions,csChart,Charge added per charge,প্রতি চার্জে যুক্ত চার্জ
+Charging sessions,Charging sessions,csChartLegend,Tap a bar to see that charge. Amber: battery reached 42 °C; red: 45 °C or more.,কোনো বারে ট্যাপ করে সেই চার্জের বিবরণ দেখুন। কমলা-হলুদ: ব্যাটারি ৪২ °C ছুঁয়েছিল; লাল: ৪৫ °C বা তার বেশি।
+Charging sessions,Charging sessions,csChartSub,Percent of battery gained in the last {count} charges,সর্বশেষ {count}টি চার্জে ব্যাটারিতে যুক্ত শতাংশ
+Charging sessions,Charging sessions,csEmptyBody,"Charges are recorded while SystemX's background features are on. Plug in your phone, and each charge will appear here with its speed and temperature.",SystemX-এর ব্যাকগ্রাউন্ড সুবিধা চালু থাকলে চার্জ রেকর্ড করা হয়। ফোন চার্জে দিলে প্রতিটি চার্জ তার গতি ও তাপমাত্রাসহ এখানে দেখা যাবে।
+Charging sessions,Charging sessions,csEmptyTitle,No charges recorded yet,এখনো কোনো চার্জ রেকর্ড করা হয়নি
+Charging sessions,Charging sessions,csExcluded,"{count, plural, =1{1 shorter connection isn't counted.} other{{count} shorter connections aren't counted.}}","{count, plural, other{{count}টি স্বল্পস্থায়ী সংযোগ গণনায় নেওয়া হয়নি।}}"
+Charging sessions,Charging sessions,csHottest,Highest temperature,সর্বোচ্চ তাপমাত্রা
+Charging sessions,Charging sessions,csHourShort,h,ঘ
+Charging sessions,Charging sessions,csInsightDeep,Often charged from below 15%,প্রায়ই ১৫%-এর নিচ থেকে চার্জ দেওয়া হয়
+Charging sessions,Charging sessions,csInsightDeepBody,"Deep discharges are harder on the battery. Plugging in earlier, around 20–30%, is gentler.",চার্জ প্রায় শূন্যে নামিয়ে আনা ব্যাটারির জন্য বেশি ক্ষতিকর। ২০–৩০%-এর মধ্যে চার্জে দেওয়া ভালো।
+Charging sessions,Charging sessions,csInsightGood,Your charging habits look battery-friendly,আপনার চার্জিংয়ের অভ্যাস ব্যাটারির জন্য উপযোগী
+Charging sessions,Charging sessions,csInsightGoodBody,"No long full charges, deep discharges or heat in the last 30 days.","গত ৩০ দিনে দীর্ঘ সময় পূর্ণ চার্জ, ব্যাটারি প্রায় শূন্যে নামা বা অতিরিক্ত তাপের ঘটনা নেই।"
+Charging sessions,Charging sessions,csInsightHot,The battery got hot while charging,চার্জের সময় ব্যাটারি অতিরিক্ত গরম হয়েছিল
+Charging sessions,Charging sessions,csInsightHotBody,"It reached {temp} during {count, plural, =1{1 charge} other{{count} charges}}. Stop heavy use while charging, remove the case, and keep the phone out of the sun. If it keeps happening, try another charger.","{count, plural, other{{count}টি চার্জের সময়}} তাপমাত্রা {temp} পর্যন্ত উঠেছিল। চার্জের সময় ভারী ব্যবহার এড়িয়ে চলুন, কভার খুলে রাখুন এবং ফোন রোদ থেকে দূরে রাখুন। বারবার এমন হলে অন্য চার্জার ব্যবহার করে দেখুন।"
+Charging sessions,Charging sessions,csInsightOvernight,Frequent overnight charging,প্রায়ই সারারাত চার্জ দেওয়া হয়
+Charging sessions,Charging sessions,csInsightOvernightBody,"Long overnight charges keep the battery full for hours. If your phone has a battery protection or adaptive charging setting, turn it on.",সারারাত চার্জে রাখলে ব্যাটারি দীর্ঘ সময় পূর্ণ অবস্থায় থাকে। ফোনে ব্যাটারি সুরক্ষা বা অ্যাডাপ্টিভ চার্জিং সুবিধা থাকলে তা চালু করুন।
+Charging sessions,Charging sessions,csInsights,Charging habits,চার্জিংয়ের অভ্যাস
+Charging sessions,Charging sessions,csInsightToFull,Most charges go to 100%,অধিকাংশ সময় ১০০% পর্যন্ত চার্জ দেওয়া হয়
+Charging sessions,Charging sessions,csInsightToFullBody,Keeping the battery at full charge speeds up wear. Stopping around 80–85% helps it last longer; the charge alarm can remind you.,ব্যাটারি পূর্ণ চার্জ অবস্থায় রাখলে দ্রুত ক্ষয় হয়। ৮০–৮৫%-এ চার্জ বন্ধ করলে ব্যাটারি দীর্ঘস্থায়ী হয়; চার্জ অ্যালার্ম আপনাকে মনে করিয়ে দিতে পারে।
+Charging sessions,Charging sessions,csInsightWarm,Some charges ran warm,কিছু চার্জের সময় ব্যাটারি গরম হয়েছিল
+Charging sessions,Charging sessions,csInsightWarmBody,"{count, plural, =1{1 charge reached 42 °C or more (highest {temp}).} other{{count} charges reached 42 °C or more (highest {temp}).}} A brief warm peak is normal with fast charging; charging without a case helps.",{count}টি চার্জে তাপমাত্রা ৪২ °C বা তার বেশি হয়েছিল (সর্বোচ্চ {temp})। দ্রুত চার্জিংয়ে অল্প সময়ের জন্য গরম হওয়া স্বাভাবিক; কভার ছাড়া চার্জ দেওয়া উপকারী।
+Charging sessions,Charging sessions,csMaxTemp,Max temp,সর্বোচ্চ তাপমাত্রা
+Charging sessions,Charging sessions,csMeasured,Measured capacity {mah} mAh,পরিমাপকৃত ধারণক্ষমতা {mah} mAh
+Charging sessions,Charging sessions,csMinShort,min,মি
+Charging sessions,Charging sessions,csNow,now,এখন
+Charging sessions,Charging sessions,csOfCount,{count} of {total},{total}টির মধ্যে {count}টি
+Charging sessions,Charging sessions,csPeak,Peak,সর্বোচ্চ
+Charging sessions,Charging sessions,csPerHourLong,{pct}% per hour,ঘণ্টায় {pct}%
+Charging sessions,Charging sessions,csSetAlarm,Set charge alarm,চার্জ অ্যালার্ম সেট করুন
+Charging sessions,Charging sessions,csShort,"Short connection ({from}% → {to}%), too short to measure. Not counted in the summary.","স্বল্পস্থায়ী সংযোগ ({from}% → {to}%), পরিমাপের জন্য যথেষ্ট নয়। সারাংশে গণনা করা হয়নি।"
+Charging sessions,Charging sessions,csSpeed,Speed,গতি
+Charging sessions,Charging sessions,csSpeedDefinition,Charging speed is the total charge added divided by the total charging time.,চার্জিংয়ের গতি = মোট যুক্ত চার্জ ÷ মোট চার্জিং সময়।
+Charging sessions,Charging sessions,csSummary,Last 30 days,গত ৩০ দিন
+Charging sessions,Charging sessions,csTempSource,Temperatures are the battery sensor's highest reading during each charge.,তাপমাত্রা হলো প্রতিটি চার্জের সময় ব্যাটারি সেন্সরের সর্বোচ্চ মান।
+Charging sessions,"Charging sessions, Screen time, Data usage",csToday,Today,আজ
+Charging sessions,Charging sessions,csToFull,Full charges,পূর্ণ চার্জ
+Charging sessions,"Charging sessions, Data usage",csYesterday,Yesterday,গতকাল
+Data usage,Data usage,duAccessBody,"Data usage is read from Android's own network statistics, which need Usage access. Nothing leaves this phone.","ডেটা ব্যবহারের তথ্য অ্যান্ড্রয়েডের নিজস্ব নেটওয়ার্ক পরিসংখ্যান থেকে নেওয়া হয়, যার জন্য ব্যবহারের তথ্যে প্রবেশাধিকার (Usage access) প্রয়োজন। কোনো তথ্য ফোনের বাইরে যায় না।"
+Data usage,Data usage,duApps,Apps using data,ডেটা ব্যবহারকারী অ্যাপ
+Data usage,Data usage,duDownUp,↓ {down}    ↑ {up},↓ {down}    ↑ {up}
+Data usage,Data usage,duNone,No data used on this network on this day.,এই দিনে এই নেটওয়ার্কে কোনো ডেটা ব্যবহার হয়নি।
+Data usage,Data usage,duNote,"Figures come from Android's network statistics, the same source as the phone's own data usage screen. Your operator may count slightly differently.","হিসাবগুলো অ্যান্ড্রয়েডের নেটওয়ার্ক পরিসংখ্যান থেকে নেওয়া, যা ফোনের নিজস্ব ডেটা ব্যবহারের পাতার উৎসও। আপনার অপারেটরের হিসাব সামান্য ভিন্ন হতে পারে।"
+Data usage,Data usage,duOther,Other apps,অন্যান্য অ্যাপ
+Data usage,Data usage,duRemoved,Removed apps,মুছে ফেলা অ্যাপ
+Data usage,Data usage,duSystem,Android system,অ্যান্ড্রয়েড সিস্টেম
+Data usage,Data usage,duTethering,Hotspot and tethering,হটস্পট ও টেদারিং
+Data usage,Data usage,ihDaily,Day by day,দিনভিত্তিক
+Data usage,Data usage,ihMonth,Last 30 days,গত ৩০ দিন
+Data usage,"Data usage, Device › category pages",netMobile,Mobile data,মোবাইল ডেটা
+Data usage,"Data usage, Device › category pages",specWifi,Wi-Fi,ওয়াই-ফাই
+Data usage,"Data usage, Home › live pages (CPU, Battery, Network, Thermal, Memory)",upload,Upload,আপলোড
+Device info (values),Device info (values),catBatterySub,"Health, temperature, charging speed","স্বাস্থ্য, তাপমাত্রা, চার্জিংয়ের গতি"
+Device info (values),Device info (values),catCameras,Cameras,ক্যামেরা
+Device info (values),Device info (values),catCamerasSub,"Megapixels, aperture, video","মেগাপিক্সেল, অ্যাপারচার, ভিডিও"
+Device info (values),Device info (values),catDevice,Device,ডিভাইস
+Device info (values),Device info (values),catDeviceSub,"Model, maker, codename","মডেল, নির্মাতা, কোডনাম"
+Device info (values),Device info (values),catDisplay,Display,ডিসপ্লে
+Device info (values),Device info (values),catDisplaySub,"Resolution, refresh rate, HDR","রেজোলিউশন, রিফ্রেশ রেট, HDR"
+Device info (values),Device info (values),catFeatures,Features,বৈশিষ্ট্য
+Device info (values),Device info (values),catFeaturesSub,"Bluetooth, NFC, 5G, fingerprint","ব্লুটুথ, NFC, 5G, ফিঙ্গারপ্রিন্ট"
+Device info (values),Device info (values),catGpu,Graphics,গ্রাফিক্স
+Device info (values),Device info (values),catGpuSub,"GPU, OpenGL ES, Vulkan","জিপিইউ, OpenGL ES, Vulkan"
+Device info (values),Device info (values),catMedia,Media,মিডিয়া
+Device info (values),Device info (values),catMediaSub,"Codecs, DRM, audio outputs","কোডেক, DRM, অডিও আউটপুট"
+Device info (values),Device info (values),catMemory,Memory,মেমরি
+Device info (values),Device info (values),catMemorySub,RAM in use and available,ব্যবহৃত ও অবশিষ্ট র‍্যাম
+Device info (values),Device info (values),catNetworkSub,"Wi-Fi, mobile data, IP addresses","ওয়াই-ফাই, মোবাইল ডেটা, আইপি ঠিকানা"
+Device info (values),Device info (values),catProcessorSub,"Chip, cores, live clock speeds","চিপ, কোর, তাৎক্ষণিক ক্লক স্পিড"
+Device info (values),Device info (values),catSecurity,Security check,নিরাপত্তা যাচাই
+Device info (values),Device info (values),catSecuritySub,"Screen lock, encryption, updates","স্ক্রিন লক, এনক্রিপশন, আপডেট"
+Device info (values),Device info (values),catSensors,Sensors,সেন্সর
+Device info (values),Device info (values),catSensorsSub,Every sensor with live readings,প্রতিটি সেন্সর ও তার তাৎক্ষণিক মান
+Device info (values),Device info (values),catSim,SIM & mobile,সিম ও মোবাইল
+Device info (values),Device info (values),catSimSub,"Carrier, signal, balance check","অপারেটর, সিগন্যাল, ব্যালেন্স যাচাই"
+Device info (values),Device info (values),catStorage,Storage,স্টোরেজ
+Device info (values),Device info (values),catStorageSub,"Internal space, SD card, USB","অভ্যন্তরীণ স্টোরেজ, এসডি কার্ড, USB"
+Device info (values),Device info (values),catSystem,System,সিস্টেম
+Device info (values),Device info (values),catSystemSub,"Android version, security patch, kernel","অ্যান্ড্রয়েড সংস্করণ, নিরাপত্তা প্যাচ, কার্নেল"
+Device tab,Device tab,copiedAll,All specs copied,সকল স্পেসিফিকেশন কপি করা হয়েছে
+Device tab,Device tab,copyAll,Copy all specs,সকল স্পেসিফিকেশন কপি করুন
+Device tab,"Device tab, Device › Search",deviceSearch,Search specs,স্পেসিফিকেশন খুঁজুন
+Device tab,Device tab,deviceTitle,Device,ডিভাইস
+Device tab,Device tab,securityPatchOn,Security patch {date},নিরাপত্তা প্যাচ {date}
+Device › Apps,Device › Apps,appsCacheBody,"Android doesn't let one app clear other apps' cache. Tap an app, then Storage, then Clear cache. Your phone's storage manager can also free space in one place.","অ্যান্ড্রয়েড কোনো অ্যাপকে অন্য অ্যাপের ক্যাশ মুছতে দেয় না। একটি অ্যাপে ট্যাপ করুন, এরপর স্টোরেজ, তারপর ক্যাশ মুছুন। ফোনের স্টোরেজ ম্যানেজার থেকেও এক জায়গায় জায়গা খালি করা যায়।"
+Device › Apps,Device › Apps,appsCacheTitle,Clearing cache,ক্যাশ পরিষ্কার করা
+Device › Apps,Device › Apps,appsCacheTotal,Cache,ক্যাশ
+Device › Apps,Device › Apps,appsEmpty,No apps match,কোনো অ্যাপ পাওয়া যায়নি
+Device › Apps,Device › Apps,appsFreeUp,Free up space,জায়গা খালি করুন
+Device › Apps,Device › Apps,appsSearch,Search apps,অ্যাপ খুঁজুন
+Device › Apps,Device › Apps,appsShowSystem,System apps,সিস্টেম অ্যাপ
+Device › Apps,Device › Apps,appsSizeLine,"{size}, cache {cache}","{size}, ক্যাশ {cache}"
+Device › Apps,Device › Apps,appsSortCache,Cache,ক্যাশ
+Device › Apps,Device › Apps,appsSortName,Name,নাম
+Device › Apps,Device › Apps,appsSortRecent,Updated,সর্বশেষ আপডেট
+Device › Apps,Device › Apps,appsSortSize,Size,আকার
+Device › Apps,Device › Apps,appsTotalSize,Total size,মোট আকার
+Device › Apps,Device › Apps,appsUsageBody,Allow Usage access so SystemX can read how much storage each app and its cache use. Nothing leaves your phone.,ব্যবহারের তথ্যে প্রবেশাধিকার (Usage access) দিলে SystemX জানতে পারবে প্রতিটি অ্যাপ ও তার ক্যাশ কতটুকু জায়গা ব্যবহার করছে। কোনো তথ্য ফোনের বাইরে যায় না।
+Device › Apps,Device › Apps,appsUsageTitle,See app sizes,অ্যাপের আকার দেখুন
+Device › Search,Device › Search,clearSearch,Clear,মুছুন
+Device › Search,Device › Search,searchHint,"Search every spec on this phone, like ""Vulkan"", ""5 GHz"" or ""patch"".","এই ফোনের যেকোনো স্পেসিফিকেশন খুঁজুন, যেমন ""Vulkan"", ""5 GHz"" বা ""patch""।"
+Device › Search,Device › Search,searchNoResults,"Nothing matches ""{query}"".","""{query}""-এর সাথে মিলে এমন কিছু পাওয়া যায়নি।"
+Device › Sensors (live sheet),Device › Sensors (live sheet),liveReading,Live reading,তাৎক্ষণিক মান
+Device › Sensors (live sheet),Device › Sensors (live sheet),sensorOnChange,When the value changes,মান বদলালে
+Device › Sensors (live sheet),Device › Sensors (live sheet),sensorPower,Power use,বিদ্যুৎ খরচ
+Device › Sensors (live sheet),Device › Sensors (live sheet),sensorRange,Maximum range,সর্বোচ্চ পরিসর
+Device › Sensors (live sheet),Device › Sensors (live sheet),sensorRate,Fastest rate,সর্বোচ্চ হার
+Device › Sensors (live sheet),Device › Sensors (live sheet),sensorResolution,Resolution,সূক্ষ্মতা
+Device › Sensors (live sheet),Device › Sensors (live sheet),sensorVersion,Driver version,ড্রাইভার সংস্করণ
+Device › Sensors (live sheet),Device › Sensors (live sheet),sensorWaiting,"Waiting for a reading. Some sensors only report when something changes, like covering the proximity sensor.","মানের জন্য অপেক্ষা করা হচ্ছে। কিছু সেন্সর শুধু পরিবর্তন হলে মান জানায়, যেমন প্রক্সিমিটি সেন্সর ঢেকে দিলে।"
+Device › Sensors (live sheet),Device › Sensors (live sheet),sensorWakeUp,Wake-up sensor,ওয়েক-আপ সেন্সর
+Device › Sensors (live sheet),"Device › Sensors (live sheet), Device › category pages",sensorWakeUpHint,Can wake the phone from sleep to deliver a reading,মান জানাতে ফোনকে নিষ্ক্রিয় অবস্থা থেকে সক্রিয় করতে পারে
+Device › Sensors (live sheet),"Device › Sensors (live sheet), Device › category pages",specVendor,Vendor,নির্মাতা
+Device › Share spec sheet,"Device › Share spec sheet, Device tab",deviceHeroTitle,This phone,এই ফোন
+Device › Share spec sheet,Device › Share spec sheet,specSheetHeader,{device} spec sheet ({date}),{device} স্পেসিফিকেশন ({date})
+Device › Share spec sheet,Device › Share spec sheet,specSheetSubject,{device} specs,{device}-এর স্পেসিফিকেশন
+Device › category pages,Device › category pages,adbHint,Turn off when you are not developing apps,অ্যাপ ডেভেলপমেন্টের কাজ না করলে বন্ধ রাখুন
+Device › category pages,Device › category pages,androidIdHint,Unique to this phone and app. Changes after a factory reset.,এই ফোন ও অ্যাপের জন্য স্বতন্ত্র। ফ্যাক্টরি রিসেটের পর পরিবর্তিত হয়।
+Device › category pages,Device › category pages,balanceBody,Tap a code to open your dialer with it filled in. Nothing is dialed until you press call.,কোডে ট্যাপ করলে তা বসানো অবস্থায় ডায়ালার খুলবে। আপনি কল বোতাম না চাপা পর্যন্ত কিছুই ডায়াল হবে না।
+Device › category pages,Device › category pages,balanceTitle,Balance and quick codes,ব্যালেন্স ও প্রয়োজনীয় কোড
+Device › category pages,Device › category pages,bandwidthHint,"Android's estimate of the connection's top speed, not a speed test",সংযোগের সর্বোচ্চ গতি সম্পর্কে অ্যান্ড্রয়েডের অনুমান; এটি গতি পরীক্ষা নয়
+Device › category pages,Device › category pages,batDischarging,Discharging,চার্জ কমছে
+Device › category pages,Device › category pages,batFull,Full,পূর্ণ
+Device › category pages,Device › category pages,batNotCharging,"Plugged in, not charging","চার্জার সংযুক্ত, চার্জ হচ্ছে না"
+Device › category pages,Device › category pages,bioEnrolled,Enrolled,নিবন্ধিত
+Device › category pages,Device › category pages,bioNoHardware,No hardware,হার্ডওয়্যার নেই
+Device › category pages,Device › category pages,bioNone,Not set up,নিবন্ধিত নয়
+Device › category pages,Device › category pages,brightnessHint,Raw value; the range depends on the maker,মূল মান; পরিসর নির্মাতাভেদে ভিন্ন
+Device › category pages,Device › category pages,builtOn,Built {date},তৈরির তারিখ {date}
+Device › category pages,Device › category pages,cameraExternal,External camera,বাহ্যিক ক্যামেরা
+Device › category pages,Device › category pages,cameraFront,Front camera,সামনের ক্যামেরা
+Device › category pages,Device › category pages,cameraRear,Rear camera,পেছনের ক্যামেরা
+Device › category pages,Device › category pages,camerasCount,"{count, plural, =1{1 camera} other{{count} cameras}}","{count, plural, other{{count}টি ক্যামেরা}}"
+Device › category pages,Device › category pages,checksPassed,{passed} of {total} checks passed,{total}টির মধ্যে {passed}টি যাচাইয়ে উত্তীর্ণ
+Device › category pages,Device › category pages,codeBalance,Balance,ব্যালেন্স
+Device › category pages,Device › category pages,codeCare,Customer care,গ্রাহকসেবা
+Device › category pages,Device › category pages,codecDecode,Decode,ডিকোড
+Device › category pages,Device › category pages,codecDecodeHw,Decode (hardware),ডিকোড (হার্ডওয়্যার)
+Device › category pages,Device › category pages,codecDecodeSw,Decode (software),ডিকোড (সফটওয়্যার)
+Device › category pages,Device › category pages,codecEncode,Encode,এনকোড
+Device › category pages,Device › category pages,codecEncodeHw,Encode (hardware),এনকোড (হার্ডওয়্যার)
+Device › category pages,Device › category pages,codecEncodeSw,Encode (software),এনকোড (সফটওয়্যার)
+Device › category pages,Device › category pages,codecsCount,"{count, plural, =1{1 codec} other{{count} codecs}}","{count, plural, other{{count}টি কোডেক}}"
+Device › category pages,Device › category pages,codeEmergency,Emergency balance,জরুরি ব্যালেন্স
+Device › category pages,Device › category pages,codeImei,Show IMEI,IMEI দেখুন
+Device › category pages,Device › category pages,codeInternet,Internet,ইন্টারনেট
+Device › category pages,Device › category pages,codeMenu,Menu & offers,মেনু ও অফার
+Device › category pages,Device › category pages,codeMinutes,Minutes,মিনিট
+Device › category pages,Device › category pages,codeOwnNumber,My number,আমার নম্বর
+Device › category pages,Device › category pages,codeSms,SMS,SMS
+Device › category pages,Device › category pages,codeSos,Emergency call,জরুরি কল
+Device › category pages,Device › category pages,codesReport,Wrong or missing code? Tell us,কোনো কোড ভুল বা অনুপস্থিত? আমাদের জানান
+Device › category pages,Device › category pages,codesUniversal,Codes for this operator aren't listed yet. These work on any phone.,এই অপারেটরের কোড এখনো যুক্ত করা হয়নি। নিচের কোডগুলো যেকোনো ফোনে কাজ করে।
+Device › category pages,Device › category pages,coreOffline,Offline (sleeping),অফলাইন (নিষ্ক্রিয়)
+Device › category pages,Device › category pages,coresCount,"{count, plural, =1{1 core} other{{count} cores}}","{count, plural, other{{count}টি কোর}}"
+Device › category pages,Device › category pages,cscOpen,Unlocked (open market),আনলকড (খোলা বাজার)
+Device › category pages,Device › category pages,cycleTrackedHint,Counted by SystemX from charging since {date}. This phone doesn't report the battery's own count.,{date} থেকে চার্জিং পর্যবেক্ষণ করে SystemX গণনা করেছে। এই ফোন ব্যাটারির নিজস্ব হিসাব জানায় না।
+Device › category pages,Device › category pages,designCapacityHint,From the system power profile; some makers leave it wrong,সিস্টেমের পাওয়ার প্রোফাইল থেকে নেওয়া; কিছু নির্মাতার ক্ষেত্রে মানটি সঠিক নাও হতে পারে
+Device › category pages,Device › category pages,detected,Detected,পাওয়া গেছে
+Device › category pages,Device › category pages,devicePhone,Phone,ফোন
+Device › category pages,Device › category pages,deviceTablet,Tablet,ট্যাবলেট
+Device › category pages,Device › category pages,encrypted,Encrypted,এনক্রিপ্টেড
+Device › category pages,Device › category pages,estCapacityHint,"Estimate, from the charge counter",চার্জ কাউন্টার থেকে আনুমানিক হিসাব
+Device › category pages,Device › category pages,featFace,Face unlock hardware,ফেস আনলক হার্ডওয়্যার
+Device › category pages,Device › category pages,featFingerprint,Fingerprint,ফিঙ্গারপ্রিন্ট
+Device › category pages,Device › category pages,featIr,IR blaster,IR ব্লাস্টার
+Device › category pages,Device › category pages,featLe2m,LE 2M PHY (faster),LE 2M PHY (দ্রুততর)
+Device › category pages,Device › category pages,featLeCoded,LE Coded PHY (long range),LE Coded PHY (দীর্ঘ পরিসর)
+Device › category pages,Device › category pages,featLeExtAdv,LE extended advertising,LE বর্ধিত অ্যাডভার্টাইজিং
+Device › category pages,Device › category pages,featTelephony,Mobile network,মোবাইল নেটওয়ার্ক
+Device › category pages,Device › category pages,featureCount,"{count, plural, =1{1 feature} other{{count} features}}","{count, plural, other{{count}টি বৈশিষ্ট্য}}"
+Device › category pages,Device › category pages,featUsbHost,USB host (OTG),USB হোস্ট (OTG)
+Device › category pages,Device › category pages,featUwb,Ultra-wideband (UWB),আল্ট্রা-ওয়াইডব্যান্ড (UWB)
+Device › category pages,Device › category pages,featWifiRtt,Wi-Fi RTT (indoor location),ওয়াই-ফাই RTT (ভবনের ভেতরে অবস্থান নির্ণয়)
+Device › category pages,Device › category pages,healthCold,Too cold,অতিরিক্ত ঠান্ডা
+Device › category pages,Device › category pages,healthDead,Dead,অকেজো
+Device › category pages,Device › category pages,healthFailure,Failure,ত্রুটি
+Device › category pages,Device › category pages,healthGood,Good,ভালো
+Device › category pages,Device › category pages,healthOverheat,Overheating,অতিরিক্ত গরম
+Device › category pages,Device › category pages,healthOverVoltage,Over voltage,অতিরিক্ত ভোল্টেজ
+Device › category pages,Device › category pages,imeiHint,Android 10 and later shows these only to the phone's own apps. Tap to dial *#06#.,অ্যান্ড্রয়েড ১০ ও পরবর্তী সংস্করণে এগুলো শুধু ফোনের নিজস্ব অ্যাপ দেখতে পারে। *#06# ডায়াল করতে ট্যাপ করুন।
+Device › category pages,Device › category pages,linkSpeedHint,"Speed between the phone and the router, not your internet speed","ফোন ও রাউটারের মধ্যকার সংযোগের গতি, ইন্টারনেটের গতি নয়"
+Device › category pages,Device › category pages,locked,Locked,লক করা
+Device › category pages,Device › category pages,lockHint,Anyone who picks up the phone can open it,যে কেউ ফোনটি হাতে নিয়ে খুলতে পারবে
+Device › category pages,Device › category pages,lockNotSet,Not set,নির্ধারিত নয়
+Device › category pages,Device › category pages,lockSet,Set,নির্ধারিত
+Device › category pages,Device › category pages,lowMemoryHint,Android starts closing background apps below this,এর নিচে নামলে অ্যান্ড্রয়েড ব্যাকগ্রাউন্ডের অ্যাপ বন্ধ করতে শুরু করে
+Device › category pages,Device › category pages,mainCamera,{mp} main,{mp} মূল
+Device › category pages,Device › category pages,manufacturedHint,Factory calibration date recorded on the phone,ফোনে সংরক্ষিত কারখানার ক্যালিব্রেশনের তারিখ
+Device › category pages,Device › category pages,maxFreq,max {freq},সর্বোচ্চ {freq}
+Device › category pages,Device › category pages,needsPhone,Needs Phone permission,ফোনের অনুমতি প্রয়োজন
+Device › category pages,Device › category pages,needsPhoneHint,Tap to allow it and show SIM details,সিমের তথ্য দেখতে ট্যাপ করে অনুমতি দিন
+Device › category pages,Device › category pages,netNoInternet,"Connected, no internet","সংযুক্ত, ইন্টারনেট নেই"
+Device › category pages,Device › category pages,netNone,Not connected,সংযুক্ত নয়
+Device › category pages,Device › category pages,netOther,Other,অন্যান্য
+Device › category pages,Device › category pages,netWorking,Working,সক্রিয়
+Device › category pages,Device › category pages,notDetected,Not detected,পাওয়া যায়নি
+Device › category pages,Device › category pages,notEncrypted,Not encrypted,এনক্রিপ্টেড নয়
+Device › category pages,Device › category pages,notSupported,Not supported,সমর্থিত নয়
+Device › category pages,Device › category pages,plugAc,Charger,চার্জার
+Device › category pages,Device › category pages,plugBattery,On battery,ব্যাটারিতে চলছে
+Device › category pages,Device › category pages,plugDock,Dock,ডক
+Device › category pages,Device › category pages,plugUsb,USB,USB
+Device › category pages,Device › category pages,plugWireless,Wireless,তারবিহীন
+Device › category pages,Device › category pages,salesCodeHint,The regional build code (CSC on Samsung phones),অঞ্চলভিত্তিক বিল্ড কোড (Samsung ফোনে CSC)
+Device › category pages,Device › category pages,secAllFeatures,All system features ({count}),সকল সিস্টেম বৈশিষ্ট্য ({count})
+Device › category pages,Device › category pages,secAudio,Audio,অডিও
+Device › category pages,Device › category pages,secAudioCodecs,Audio codecs,অডিও কোডেক
+Device › category pages,Device › category pages,secCapacity,Capacity,ধারণক্ষমতা
+Device › category pages,Device › category pages,secCharging,Charging,চার্জিং
+Device › category pages,Device › category pages,secDrm,Video protection (DRM),ভিডিও সুরক্ষা (DRM)
+Device › category pages,Device › category pages,secGooglePlay,Google Play,Google Play
+Device › category pages,Device › category pages,secHardware,Hardware,হার্ডওয়্যার
+Device › category pages,Device › category pages,secIdentifiers,Identifiers,শনাক্তকারী
+Device › category pages,Device › category pages,secMobile,Mobile network,মোবাইল নেটওয়ার্ক
+Device › category pages,Device › category pages,secPlatform,Platform,প্ল্যাটফর্ম
+Device › category pages,Device › category pages,secSales,Sales region,বিক্রয় অঞ্চল
+Device › category pages,Device › category pages,secSession,Session,সেশন
+Device › category pages,Device › category pages,secSettings,Settings,সেটিংস
+Device › category pages,Device › category pages,secVideoCodecs,Video codecs,ভিডিও কোডেক
+Device › category pages,Device › category pages,secVolume,Storage volume,স্টোরেজ ভলিউম
+Device › category pages,Device › category pages,sensorCount,"{count, plural, =1{1 sensor} other{{count} sensors}}","{count, plural, other{{count}টি সেন্সর}}"
+Device › category pages,Device › category pages,sensorGroupEnvironment,Environment,পরিবেশ
+Device › category pages,Device › category pages,sensorGroupHealth,Health,স্বাস্থ্য
+Device › category pages,Device › category pages,sensorGroupMotion,Motion,গতি
+Device › category pages,Device › category pages,sensorGroupOther,Other,অন্যান্য
+Device › category pages,Device › category pages,sensorGroupPosition,Position,অবস্থান
+Device › category pages,Device › category pages,settingsUnavailable,Your phone doesn't have this settings screen.,আপনার ফোনে এই সেটিংস স্ক্রিন নেই।
+Device › category pages,Device › category pages,setupHint,Since the last factory reset,সর্বশেষ ফ্যাক্টরি রিসেটের পর থেকে
+Device › category pages,"Device › category pages, Device tab",shareSpecs,Share spec sheet,স্পেসিফিকেশন শেয়ার করুন
+Device › category pages,Device › category pages,signalExcellent,Excellent,চমৎকার
+Device › category pages,Device › category pages,signalFair,Fair,মোটামুটি
+Device › category pages,Device › category pages,signalGood,Good,ভালো
+Device › category pages,Device › category pages,signalWeak,Weak,দুর্বল
+Device › category pages,Device › category pages,simAbsent,No SIM,সিম নেই
+Device › category pages,Device › category pages,simDisabled,Disabled,নিষ্ক্রিয়
+Device › category pages,Device › category pages,simError,Card error,কার্ডে ত্রুটি
+Device › category pages,Device › category pages,simLocked,Network locked,নেটওয়ার্ক লক করা
+Device › category pages,Device › category pages,simN,SIM {slot},সিম {slot}
+Device › category pages,Device › category pages,simNotReady,Not ready,প্রস্তুত নয়
+Device › category pages,Device › category pages,simPhysical,Physical SIM,ফিজিক্যাল সিম
+Device › category pages,Device › category pages,simPin,PIN required,PIN প্রয়োজন
+Device › category pages,Device › category pages,simPuk,PUK required,PUK প্রয়োজন
+Device › category pages,Device › category pages,simReady,Ready,প্রস্তুত
+Device › category pages,Device › category pages,sizeHint,Calculated from the pixel density the screen reports,স্ক্রিনের পিক্সেল ঘনত্ব থেকে হিসাব করা
+Device › category pages,Device › category pages,slotsCount,"{count, plural, =1{1 slot} other{{count} slots}}","{count, plural, other{{count}টি স্লট}}"
+Device › category pages,Device › category pages,specAbis,Supported ABIs,সমর্থিত ABI
+Device › category pages,Device › category pages,specAndroidId,Android ID,অ্যান্ড্রয়েড আইডি
+Device › category pages,Device › category pages,specAperture,Aperture,অ্যাপারচার
+Device › category pages,Device › category pages,specApiLevel,API level,API লেভেল
+Device › category pages,Device › category pages,specArchitecture,Architecture,আর্কিটেকচার
+Device › category pages,Device › category pages,specAspect,Aspect ratio,দৈর্ঘ্য-প্রস্থ অনুপাত
+Device › category pages,Device › category pages,specAudioOutputs,Audio outputs,অডিও আউটপুট
+Device › category pages,Device › category pages,specAvailable,Available,অবশিষ্ট
+Device › category pages,Device › category pages,specBand,Band,ব্যান্ড
+Device › category pages,Device › category pages,specBaseband,Baseband (modem),বেসব্যান্ড (মডেম)
+Device › category pages,Device › category pages,specBiometrics,Biometrics,বায়োমেট্রিক্স
+Device › category pages,Device › category pages,specBoard,Board,বোর্ড
+Device › category pages,Device › category pages,specBootloader,Bootloader,বুটলোডার
+Device › category pages,Device › category pages,specBrand,Brand,ব্র্যান্ড
+Device › category pages,Device › category pages,specBrightness,Brightness level,উজ্জ্বলতার মান
+Device › category pages,Device › category pages,specBuildDate,Build date,বিল্ডের তারিখ
+Device › category pages,Device › category pages,specBuildNumber,Build number,বিল্ড নম্বর
+Device › category pages,Device › category pages,specBuildType,Build type,বিল্ডের ধরন
+Device › category pages,Device › category pages,specCamera2Level,Camera2 API level,Camera2 API লেভেল
+Device › category pages,Device › category pages,specCameraId,Camera ID,ক্যামেরা আইডি
+Device › category pages,Device › category pages,specCarrier,Carrier,সিম অপারেটর
+Device › category pages,Device › category pages,specChannel,Channel,চ্যানেল
+Device › category pages,Device › category pages,specChargeCounter,Charge counter,চার্জ কাউন্টার
+Device › category pages,Device › category pages,specClusters,Clusters,ক্লাস্টার
+Device › category pages,Device › category pages,specCodename,Codename,কোডনাম
+Device › category pages,Device › category pages,specConnection,Connection,সংযোগ
+Device › category pages,Device › category pages,specCores,Cores,কোর
+Device › category pages,Device › category pages,specCoreTypes,Core types,কোরের ধরন
+Device › category pages,Device › category pages,specCountry,Country,দেশ
+Device › category pages,Device › category pages,specCurrentAvg,Average current,গড় বিদ্যুৎপ্রবাহ
+Device › category pages,Device › category pages,specCurrentNow,Current now,বর্তমান বিদ্যুৎপ্রবাহ
+Device › category pages,Device › category pages,specCutout,Camera cutout,ক্যামেরা কাটআউট
+Device › category pages,Device › category pages,specCycleCountTracked,Charge cycles (estimated),চার্জ চক্র (আনুমানিক)
+Device › category pages,Device › category pages,specDataSim,Used for mobile data,মোবাইল ডেটার জন্য ব্যবহৃত
+Device › category pages,Device › category pages,specDensity,Pixel density,পিক্সেল ঘনত্ব
+Device › category pages,Device › category pages,specDesignCapacity,Design capacity,মূল (ডিজাইন) ধারণক্ষমতা
+Device › category pages,Device › category pages,specDeviceAge,Device age,ডিভাইসের বয়স
+Device › category pages,Device › category pages,specDeviceName,Device name,ডিভাইসের নাম
+Device › category pages,Device › category pages,specDeviceType,Device type,ডিভাইসের ধরন
+Device › category pages,Device › category pages,specDevOptions,Developer options,ডেভেলপার বিকল্প
+Device › category pages,Device › category pages,specDownCapacity,Download capacity,ডাউনলোড সক্ষমতা
+Device › category pages,Device › category pages,specDownLink,Download link,ডাউনলোড লিংক
+Device › category pages,Device › category pages,specDynamicPartitions,Dynamic partitions,ডায়নামিক পার্টিশন
+Device › category pages,Device › category pages,specEncryption,Encryption,এনক্রিপশন
+Device › category pages,Device › category pages,specEsim,eSIM,ই-সিম
+Device › category pages,Device › category pages,specEstCapacity,Estimated full capacity,আনুমানিক পূর্ণ ধারণক্ষমতা
+Device › category pages,Device › category pages,specFileSystem,File system,ফাইল সিস্টেম
+Device › category pages,Device › category pages,specFingerprint,Build fingerprint,বিল্ড ফিঙ্গারপ্রিন্ট
+Device › category pages,Device › category pages,specFlash,Flash,ফ্ল্যাশ
+Device › category pages,Device › category pages,specFocalLength,Focal length,ফোকাল দৈর্ঘ্য
+Device › category pages,Device › category pages,specFontScale,Font size,ফন্টের আকার
+Device › category pages,Device › category pages,specFree,Free,খালি
+Device › category pages,Device › category pages,specGlDriver,Driver version,ড্রাইভার সংস্করণ
+Device › category pages,Device › category pages,specGlExtensions,OpenGL extensions,OpenGL এক্সটেনশন
+Device › category pages,Device › category pages,specGovernor,Governor,গভর্নর
+Device › category pages,Device › category pages,specHardware,Hardware,হার্ডওয়্যার
+Device › category pages,Device › category pages,specHdcp,Max HDCP,সর্বোচ্চ HDCP
+Device › category pages,Device › category pages,specHdr,HDR,HDR
+Device › category pages,Device › category pages,specHwRevision,Hardware revision,হার্ডওয়্যার সংস্করণ
+Device › category pages,Device › category pages,specImei,IMEI and serial number,IMEI ও সিরিয়াল নম্বর
+Device › category pages,Device › category pages,specIncremental,Incremental version,ইনক্রিমেন্টাল সংস্করণ
+Device › category pages,Device › category pages,specInstructions,Instruction features,ইনস্ট্রাকশন সেট
+Device › category pages,Device › category pages,specInterface,Interface,ইন্টারফেস
+Device › category pages,Device › category pages,specInternet,Internet,ইন্টারনেট
+Device › category pages,Device › category pages,specInUse,In use,ব্যবহৃত
+Device › category pages,Device › category pages,specKernel,Kernel,কার্নেল
+Device › category pages,Device › category pages,specLanguage,Language,ভাষা
+Device › category pages,Device › category pages,specLaunchedWith,Launched with,বাজারে আসার সময়ের অ্যান্ড্রয়েড সংস্করণ
+Device › category pages,Device › category pages,specLevel,Level,চার্জের মাত্রা
+Device › category pages,Device › category pages,specLowLatency,Low-latency audio,স্বল্প বিলম্বের অডিও
+Device › category pages,Device › category pages,specLowMemoryAt,Low-memory point,স্বল্প মেমরির সীমা
+Device › category pages,Device › category pages,specLowMemoryNow,Low on memory now,বর্তমানে মেমরি কম
+Device › category pages,Device › category pages,specManufacturer,Manufacturer,নির্মাতা
+Device › category pages,Device › category pages,specMaxVideo,Maximum video resolution,সর্বোচ্চ ভিডিও রেজোলিউশন
+Device › category pages,Device › category pages,specMccMnc,MCC / MNC,MCC / MNC
+Device › category pages,Device › category pages,specMetered,Metered,সীমিত ডেটা (মিটারড)
+Device › category pages,Device › category pages,specMultiCamera,Combines several lenses,একাধিক লেন্স একসাথে ব্যবহার করে
+Device › category pages,Device › category pages,specNetworkName,Network name,নেটওয়ার্কের নাম
+Device › category pages,Device › category pages,specNetworkType,Network type,নেটওয়ার্কের ধরন
+Device › category pages,Device › category pages,specOemSkin,Manufacturer UI,নির্মাতার ইন্টারফেস
+Device › category pages,Device › category pages,specOis,Optical stabilization (OIS),অপটিক্যাল স্থিতিশীলতা (OIS)
+Device › category pages,Device › category pages,specOpenGlEs,OpenGL ES,OpenGL ES
+Device › category pages,Device › category pages,specOperator,Operator,নেটওয়ার্ক অপারেটর
+Device › category pages,Device › category pages,specPhoneType,Phone type,ফোনের ধরন
+Device › category pages,Device › category pages,specPlayServices,Google Play services,Google Play পরিষেবা
+Device › category pages,Device › category pages,specPlayStore,Play Store,Play Store
+Device › category pages,Device › category pages,specPlaySystemUpdate,Google Play system update,Google Play সিস্টেম আপডেট
+Device › category pages,Device › category pages,specPowerSource,Power source,বিদ্যুতের উৎস
+Device › category pages,Device › category pages,specPrivateDns,Private DNS,প্রাইভেট DNS
+Device › category pages,Device › category pages,specProAudio,Pro audio,পেশাদার অডিও
+Device › category pages,Device › category pages,specProcess,Process node,প্রসেস নোড
+Device › category pages,Device › category pages,specProduct,Product,পণ্য
+Device › category pages,Device › category pages,specProductCode,Product code,প্রোডাক্ট কোড
+Device › category pages,Device › category pages,specProductLocale,Default language,পূর্বনির্ধারিত ভাষা
+Device › category pages,Device › category pages,specRaw,RAW photos,RAW ছবি
+Device › category pages,Device › category pages,specRefreshRate,Refresh rate now,বর্তমান রিফ্রেশ রেট
+Device › category pages,Device › category pages,specRefreshRates,Supported refresh rates,সমর্থিত রিফ্রেশ রেট
+Device › category pages,Device › category pages,specRenderer,GPU,জিপিইউ
+Device › category pages,Device › category pages,specResolution,Resolution,রেজোলিউশন
+Device › category pages,Device › category pages,specRoaming,Roaming,রোমিং
+Device › category pages,Device › category pages,specRoot,Root access,রুট অ্যাক্সেস
+Device › category pages,Device › category pages,specRuntime,Runtime,রানটাইম
+Device › category pages,Device › category pages,specSalesCarrier,Carrier,অপারেটর
+Device › category pages,Device › category pages,specSalesCode,Sales code,বিক্রয় কোড
+Device › category pages,Device › category pages,specSalesCountry,Sales country,বিক্রয়ের দেশ
+Device › category pages,Device › category pages,specSalesRegion,Region,অঞ্চল
+Device › category pages,Device › category pages,specScreenLock,Screen lock,স্ক্রিন লক
+Device › category pages,Device › category pages,specSeamlessUpdates,Seamless (A/B) updates,নিরবচ্ছিন্ন (A/B) আপডেট
+Device › category pages,Device › category pages,specSensorKinds,Sensor types,সেন্সরের ধরন
+Device › category pages,Device › category pages,specSensorSize,Sensor size,সেন্সরের আকার
+Device › category pages,Device › category pages,specSensorTotal,Total sensors,মোট সেন্সর
+Device › category pages,Device › category pages,specSensorVendor,Manufacturer-specific,নির্মাতার নিজস্ব
+Device › category pages,Device › category pages,specSensorWakeUp,Wake-up sensors,ওয়েক-আপ সেন্সর
+Device › category pages,Device › category pages,specSimDetails,SIM details,সিমের তথ্য
+Device › category pages,Device › category pages,specSimName,Name,নাম
+Device › category pages,Device › category pages,specSimState,SIM status,সিমের অবস্থা
+Device › category pages,Device › category pages,specSimType,Type,ধরন
+Device › category pages,Device › category pages,specSize,Screen size,স্ক্রিনের আকার
+Device › category pages,Device › category pages,specSlots,SIM slots,সিম স্লট
+Device › category pages,Device › category pages,specSocMaker,Chip maker,চিপ নির্মাতা
+Device › category pages,Device › category pages,specSocModel,Chip model code,চিপের মডেল কোড
+Device › category pages,Device › category pages,specSpatial,Spatial audio,স্থানিক অডিও (স্প্যাশিয়াল)
+Device › category pages,Device › category pages,specState,State,অবস্থা
+Device › category pages,Device › category pages,specStatus,Status,অবস্থা
+Device › category pages,Device › category pages,specSwap,Swap (zRAM),সোয়াপ (zRAM)
+Device › category pages,Device › category pages,specSwapUsed,Swap in use,ব্যবহৃত সোয়াপ
+Device › category pages,Device › category pages,specTechnology,Technology,প্রযুক্তি
+Device › category pages,Device › category pages,specTemperature,Temperature,তাপমাত্রা
+Device › category pages,Device › category pages,specTimeout,Screen timeout,স্ক্রিন বন্ধ হওয়ার সময়
+Device › category pages,Device › category pages,specTimeToFull,Time to full,পূর্ণ হতে বাকি
+Device › category pages,Device › category pages,specTreble,Project Treble,Project Treble
+Device › category pages,Device › category pages,specUpCapacity,Upload capacity,আপলোড সক্ষমতা
+Device › category pages,Device › category pages,specUpLink,Upload link,আপলোড লিংক
+Device › category pages,Device › category pages,specUptime,Uptime,চালু থাকার সময়
+Device › category pages,Device › category pages,specUsable,Usable by Android,অ্যান্ড্রয়েডের ব্যবহারযোগ্য
+Device › category pages,Device › category pages,specUsbDebugging,USB debugging,USB ডিবাগিং
+Device › category pages,Device › category pages,specUsed,Used,ব্যবহৃত
+Device › category pages,Device › category pages,specVerifiedBoot,Verified boot,যাচাইকৃত বুট (Verified boot)
+Device › category pages,Device › category pages,specVoltage,Voltage,ভোল্টেজ
+Device › category pages,Device › category pages,specVolumeType,Type,ধরন
+Device › category pages,Device › category pages,specVpn,VPN,VPN
+Device › category pages,Device › category pages,specVulkan,Vulkan,Vulkan
+Device › category pages,Device › category pages,specWideColor,Wide color,প্রশস্ত রঙের পরিসর
+Device › category pages,Device › category pages,specWidevine,Widevine level,Widevine লেভেল
+Device › category pages,Device › category pages,specWidevineVersion,Widevine version,Widevine সংস্করণ
+Device › category pages,Device › category pages,specWifiName,Network name,নেটওয়ার্কের নাম
+Device › category pages,Device › category pages,specWifiStandard,Wi-Fi standard,ওয়াই-ফাই মান
+Device › category pages,Device › category pages,supported,Supported,সমর্থিত
+Device › category pages,Device › category pages,unlocked,Unlocked,আনলক করা
+Device › category pages,Device › category pages,usableHint,Part of the RAM is reserved for the modem and GPU,র‍্যামের একটি অংশ মডেম ও জিপিইউ-এর জন্য সংরক্ষিত থাকে
+Device › category pages,Device › category pages,volumeInternal,Internal,অভ্যন্তরীণ
+Device › category pages,Device › category pages,volumeOther,Other,অন্যান্য
+Device › category pages,Device › category pages,volumeRemovable,Removable (SD card or USB),অপসারণযোগ্য (এসডি কার্ড বা USB)
+Device › category pages,Device › category pages,warrantyHint,Set permanently if unofficial software was ever installed,কখনো অনানুষ্ঠানিক সফটওয়্যার ইনস্টল করা হলে এটি স্থায়ীভাবে চিহ্নিত হয়ে যায়
+Device › category pages,Device › category pages,warrantyIntact,Intact (0x0),অক্ষত (0x0)
+Device › category pages,Device › category pages,widevineL1Hint,L1 allows HD and 4K streaming,L1 থাকলে HD ও 4K স্ট্রিমিং করা যায়
+Device › category pages,Device › category pages,wifiNameHidden,Hidden by Android,অ্যান্ড্রয়েড গোপন রেখেছে
+Device › category pages,Device › category pages,wifiNameHint,Tap to allow Location and show it,দেখতে ট্যাপ করে লোকেশনের অনুমতি দিন
+History charts (Monitor),"History charts (Monitor), Related tools (Home & Device pages)",chargingSessionsSub,Each charge with its speed and temperature,প্রতিটি চার্জের গতি ও তাপমাত্রা
+History charts (Monitor),"History charts (Monitor), Home › live pages (CPU, Battery, Network, Thermal, Memory)",chartTemperature,Battery temperature,ব্যাটারির তাপমাত্রা
+History charts (Monitor),"History charts (Monitor), Alerts & live status",history,History,ইতিহাস
+History charts (Monitor),History charts (Monitor),historyEmpty,History builds up in the background. Check back in an hour.,ইতিহাস ব্যাকগ্রাউন্ডে সংগৃহীত হয়। এক ঘণ্টা পর আবার দেখুন।
+History charts (Monitor),History charts (Monitor),historyNote,"{count} readings, taken every 15 minutes in the background","{count}টি মান, ব্যাকগ্রাউন্ডে প্রতি ১৫ মিনিটে সংগৃহীত"
+History charts (Monitor),"History charts (Monitor), Tools › Monitor",monitorRam,Memory use,মেমরির ব্যবহার
+History charts (Monitor),History charts (Monitor),range24h,24 h,২৪ ঘণ্টা
+History charts (Monitor),History charts (Monitor),range7d,7 days,৭ দিন
+Home tab,Home tab,daysAgo,"{n, plural, =1{yesterday} other{{n} days ago}}","{n, plural, =1{গতকাল} other{{n} দিন আগে}}"
+Home tab,Home tab,factorCheckup,Last checkup,সর্বশেষ পরীক্ষা
+Home tab,Home tab,factorMemory,Free memory,খালি মেমরি
+Home tab,Home tab,factorStorage,Free storage,খালি স্টোরেজ
+Home tab,Home tab,factorTemperature,Temperature,তাপমাত্রা
+Home tab,"Home tab, Device › category pages",freeAmount,{amount} free,{amount} খালি
+Home tab,Home tab,greetingAfternoon,Good afternoon,শুভ অপরাহ্ন
+Home tab,Home tab,greetingEvening,Good evening,শুভ সন্ধ্যা
+Home tab,Home tab,greetingMorning,Good morning,শুভ সকাল
+Home tab,"Home tab, Home › live pages (CPU, Battery, Network, Thermal, Memory), Home › live pages",headroom,Headroom {percent}%,তাপসীমা পর্যন্ত বাকি {percent}%
+Home tab,Home tab,healthExcellent,Excellent health,চমৎকার অবস্থা
+Home tab,Home tab,healthScoreLabel,Score,স্কোর
+Home tab,Home tab,healthScoreSpoken,"Health score {score} of 100, {word}","স্বাস্থ্য স্কোর ১০০-এর মধ্যে {score}, {word}"
+Home tab,Home tab,homeYourPhone,Your phone,আপনার ফোন
+Home tab,Home tab,hoursAgo,{n} h ago,{n} ঘণ্টা আগে
+Home tab,Home tab,justNow,just now,এইমাত্র
+Home tab,Home tab,lastCheckupLine,"Last checkup {ago}
+{passed} of {total} passed","সর্বশেষ পরীক্ষা {ago}
+{total}টির মধ্যে {passed}টি উত্তীর্ণ"
+Home tab,"Home tab, Tools › Monitor, Tools › Widgets & shortcuts, Home › live pages",live,Live,তাৎক্ষণিক
+Home tab,"Home tab, Home › live pages (CPU, Battery, Network, Thermal, Memory)",loadEstimate,Load (estimate),লোড (আনুমানিক)
+Home tab,"Home tab, Tools › Monitor",metricCpu,CPU,সিপিইউ
+Home tab,Home tab,metricMemory,Memory,মেমরি
+Home tab,Home tab,metricNetwork,Network,নেটওয়ার্ক
+Home tab,Home tab,metricStorage,Storage,স্টোরেজ
+Home tab,"Home tab, Home › live pages (CPU, Battery, Network, Thermal, Memory)",metricThermal,Thermal,তাপীয় অবস্থা
+Home tab,Home tab,minutesAgo,{n} min ago,{n} মিনিট আগে
+Home tab,Home tab,noCheckupYet,No checkup yet. Run one to include it in the score.,এখনো কোনো পরীক্ষা করা হয়নি। স্কোরে অন্তর্ভুক্ত করতে একটি পরীক্ষা চালান।
+Home tab,Home tab,runCheckup,Run checkup,পরীক্ষা শুরু করুন
+Home tab,Home tab,scoreExplain,The score combines what your phone reports right now. Anything Android doesn't share is left out instead of guessed.,"এই মুহূর্তে আপনার ফোন যে তথ্য দেয়, তার ভিত্তিতে স্কোর নির্ধারিত হয়। অ্যান্ড্রয়েড যা প্রকাশ করে না, তা অনুমান না করে বাদ দেওয়া হয়।"
+Home tab,Home tab,scoreFair,Fair health,মোটামুটি অবস্থা
+Home tab,Home tab,scoreGood,Good health,ভালো অবস্থা
+Home tab,Home tab,scoreHow,How the score works,স্কোর যেভাবে নির্ধারিত হয়
+Home tab,Home tab,scorePoor,Needs attention,মনোযোগ দরকার
+Home tab,"Home tab, Home › live pages (CPU, Battery, Network, Thermal, Memory), Home › Health score & tips",thermalStatus,Thermal status,তাপীয় অবস্থা
+Home tab,Home tab,tipBatteryHot,Phone is warm ({temp}). Close heavy apps or take off the case for a while.,ফোন গরম ({temp})। ভারী অ্যাপ বন্ধ করুন অথবা কিছুক্ষণ কভার খুলে রাখুন।
+Home tab,Home tab,tipChargeLimit,Unplug at 80% to slow battery wear.,ব্যাটারির আয়ু বাড়াতে ৮০% চার্জ হলে চার্জার খুলে ফেলুন।
+Home tab,Home tab,tipMemoryLow,"Memory is almost full, so Android is closing background apps.","মেমরি প্রায় পূর্ণ, তাই অ্যান্ড্রয়েড ব্যাকগ্রাউন্ডের অ্যাপ বন্ধ করছে।"
+Home tab,Home tab,tipNoScreenLock,No screen lock is set. Anyone who picks up your phone can open it.,কোনো স্ক্রিন লক নির্ধারণ করা নেই। যে কেউ আপনার ফোন খুলতে পারবে।
+Home tab,Home tab,tipOpen,Open,খুলুন
+Home tab,Home tab,tipPatchOld,Security patch is {months} months old. Check for a system update.,নিরাপত্তা প্যাচ {months} মাস পুরোনো। সিস্টেম আপডেট আছে কি না দেখুন।
+Home tab,Home tab,tipStorageLow,Storage is {percent}% full. Free up space to keep apps fast.,স্টোরেজ {percent}% পূর্ণ। অ্যাপ দ্রুত রাখতে জায়গা খালি করুন।
+Home tab,Home tab,tipUnplug,Charged to {level}%. Unplugging around 80% slows battery wear.,{level}% চার্জ হয়েছে। ৮০%-এর কাছাকাছি চার্জার খুলে ফেললে ব্যাটারির ক্ষয় কমে।
+Home tab,Home tab,weightN,weight {weight},গুরুত্ব {weight}
+Home › Network › Wi-Fi meter,Home › Network › Wi-Fi meter,bestHere,Best so far,এখন পর্যন্ত সেরা
+Home › Network › Wi-Fi meter,"Home › Network › Wi-Fi meter, Device › category pages",specFrequency,Frequency,ফ্রিকোয়েন্সি
+Home › Network › Wi-Fi meter,"Home › Network › Wi-Fi meter, Device › category pages",specLinkSpeed,Link speed,সংযোগের গতি
+Home › Network › Wi-Fi meter,"Home › Network › Wi-Fi meter, Device › category pages",specSignal,Signal,সিগন্যাল
+Home › Network › Wi-Fi meter,"Home › Network › Wi-Fi meter, Device › category pages",specsUnavailable,Android didn't share this information on your phone.,আপনার ফোনে অ্যান্ড্রয়েড এই তথ্য প্রকাশ করেনি।
+Home › Network › Wi-Fi meter,Home › Network › Wi-Fi meter,wifiMeterHint,"Walk around slowly. The ring fills as the signal gets stronger, so you can find the best spot for working or placing your router.","ধীরে ধীরে হাঁটুন। সিগন্যাল যত শক্তিশালী হবে, বৃত্তটি তত পূর্ণ হবে; এভাবে কাজের বা রাউটার রাখার সবচেয়ে উপযুক্ত জায়গা খুঁজে পাবেন।"
+Home › Network › Wi-Fi meter,Home › Network › Wi-Fi meter,wifiMeterOff,Connect to Wi-Fi to measure its signal.,সিগন্যাল পরিমাপ করতে ওয়াই-ফাইয়ে সংযুক্ত হন।
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",avgClock,Average clock,গড় ক্লক
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory), Device info (values)",catBattery,Battery,ব্যাটারি
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory), Device info (values)",catNetwork,Network,নেটওয়ার্ক
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory), Device info (values)",catProcessor,Processor,প্রসেসর
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",chartBatteryTemp,Battery temperature,ব্যাটারির তাপমাত্রা
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",chartClockLast60,Average clock over the last 60 readings,সর্বশেষ ৬০টি মানের গড় ক্লক
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",chartCpuTemp,CPU temperature,সিপিইউ-এর তাপমাত্রা
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",chartCurrent,Charge current,চার্জিং বিদ্যুৎপ্রবাহ
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",chartNetwork,Network speed,নেটওয়ার্কের গতি
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",chartPhoneTemp,Body temperature,ফোনের বাইরের অংশের তাপমাত্রা
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory), Device › category pages",coreN,Core {index},কোর {index}
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",cpuTempUnavailable,Your phone doesn't let apps read the CPU temperature. Battery temperature and thermal status are shown instead.,আপনার ফোন অ্যাপকে সিপিইউ-এর তাপমাত্রা জানতে দেয় না। এর পরিবর্তে ব্যাটারির তাপমাত্রা ও তাপের অবস্থা দেখানো হচ্ছে।
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",currentUnavailable,Your phone doesn't report charging current.,আপনার ফোন চার্জিং বিদ্যুৎপ্রবাহের তথ্য দেয় না।
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",loadEstimateHint,"Android 8 and later hide real CPU usage from apps, so load is estimated from clock speeds.","অ্যান্ড্রয়েড ৮ ও পরবর্তী সংস্করণে অ্যাপ প্রকৃত সিপিইউ ব্যবহার দেখতে পারে না, তাই ক্লক স্পিড থেকে লোড অনুমান করা হয়।"
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",netSpeedMeterSub,Shows download and upload speed in the status bar and notification,স্ট্যাটাস বার ও নোটিফিকেশনে ডাউনলোড ও আপলোড গতি দেখায়
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",networkSpeedHint,"All traffic on this phone, from every app. This is not a speed test.",এই ফোনের সকল অ্যাপের মোট ডেটা আদান-প্রদান। এটি গতি পরীক্ষা নয়।
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory), Device › category pages",off,Off,বন্ধ
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",phoneTemp,Phone temperature,ফোনের তাপমাত্রা
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",phoneTempBattery,Measured by the battery sensor,ব্যাটারির সেন্সর দিয়ে পরিমাপ করা
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",phoneTempBody,Measured on the phone's body,ফোনের বাইরের অংশে পরিমাপ করা
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",rangeHigh,High,সর্বোচ্চ
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",rangeLow,Low,সর্বনিম্ন
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",rangeNow,Now,এখন
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory), Device › category pages",secCores,Cores,কোর
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",thermalCritical,Critical,সংকটজনক
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",thermalEmergency,Emergency,জরুরি
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory), Home › live pages",thermalHeadroom,Headroom before slowdown,গতি কমার আগে অবশিষ্ট তাপসীমা
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",thermalHint,"When the phone gets hot, Android slows the processor to cool down. Headroom shows how close it is to that point.",ফোন গরম হলে অ্যান্ড্রয়েড প্রসেসরের গতি কমিয়ে তাপ নিয়ন্ত্রণ করে। অবশিষ্ট তাপসীমা দেখায় ফোনটি সেই অবস্থা থেকে কত দূরে।
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",thermalLight,Light,হালকা
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",thermalModerate,Moderate,মাঝারি
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",thermalNormal,Normal,স্বাভাবিক
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",thermalSevere,Severe,তীব্র
+"Home › live pages (CPU, Battery, Network, Thermal, Memory)","Home › live pages (CPU, Battery, Network, Thermal, Memory)",thermalShutdown,Shutting down,বন্ধ হয়ে যাচ্ছে
+Permission explanation sheet,"Permission explanation sheet, Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",permAllow,Allow,অনুমতি দিন
+Permission explanation sheet,Permission explanation sheet,permNotNow,Not now,এখন নয়
+Permission requests,Permission requests,permBlocked,"You turned this off earlier, so Android won't ask again. Open Settings › Permissions to allow it.","আপনি আগে এটি বন্ধ করেছেন, তাই অ্যান্ড্রয়েড আর জানতে চাইবে না। অনুমতি দিতে সেটিংস › অনুমতি খুলুন।"
+Permission requests,Permission requests,permCameraReason,SystemX opens the camera only during the camera test. Photos stay on screen and are never saved or uploaded.,SystemX শুধু ক্যামেরা পরীক্ষার সময় ক্যামেরা চালু করে। ছবি কেবল স্ক্রিনে দেখানো হয়; কখনো সংরক্ষণ বা আপলোড করা হয় না।
+Permission requests,Permission requests,permCameraTitle,Test the cameras,ক্যামেরা পরীক্ষা করুন
+Permission requests,Permission requests,permLocationReason,"Android only shares the Wi-Fi network name with apps that have Location permission. SystemX uses it for this value and the GPS test, and never tracks where you are.",লোকেশনের অনুমতি থাকা অ্যাপকেই শুধু অ্যান্ড্রয়েড ওয়াই-ফাই নেটওয়ার্কের নাম জানায়। SystemX এটি কেবল এই তথ্য ও জিপিএস পরীক্ষার জন্য ব্যবহার করে; আপনার অবস্থান কখনো অনুসরণ করে না।
+Permission requests,Permission requests,permLocationTitle,Show the Wi-Fi name,ওয়াই-ফাইয়ের নাম দেখান
+Permission requests,Permission requests,permMicReason,"SystemX records a few seconds only during the microphone test, plays it back once, then discards it. Nothing is saved or uploaded.","SystemX শুধু মাইক্রোফোন পরীক্ষার সময় কয়েক সেকেন্ড রেকর্ড করে, একবার শুনিয়ে মুছে ফেলে। কিছুই সংরক্ষণ বা আপলোড করা হয় না।"
+Permission requests,Permission requests,permMicTitle,Test the microphone,মাইক্রোফোন পরীক্ষা করুন
+Permission requests,Permission requests,permNotifReason,"SystemX only notifies you about the alerts you turn on here, and shows live status if you start it.","এখানে আপনি যে সতর্কবার্তাগুলো চালু করবেন, SystemX শুধু সেগুলোই জানাবে এবং আপনি চালু করলে তাৎক্ষণিক অবস্থা দেখাবে।"
+Permission requests,Permission requests,permNotifTitle,Allow notifications,বিজ্ঞপ্তির অনুমতি দিন
+Permission requests,Permission requests,permOpenSettings,Open settings,সেটিংস খুলুন
+Permission requests,Permission requests,permOverlayReason,"The floating monitor needs Android's ""Display over other apps"" setting. SystemX only draws its small box; it can't see or read other apps' screens.","ভাসমান মনিটরের জন্য অ্যান্ড্রয়েডের ""অন্য অ্যাপের ওপর দেখান"" সেটিং প্রয়োজন। SystemX শুধু নিজের ছোট বাক্সটি আঁকে; অন্য অ্যাপের স্ক্রিন দেখতে বা পড়তে পারে না।"
+Permission requests,Permission requests,permOverlayTitle,Allow display over other apps,অন্য অ্যাপের ওপর দেখানোর অনুমতি দিন
+Permission requests,Permission requests,permPhoneReason,"Phone permission lets SystemX read your SIM slots, carrier names and mobile network type. It can't make calls or read your phone number.","ফোনের অনুমতি দিলে SystemX আপনার সিম স্লট, অপারেটরের নাম ও মোবাইল নেটওয়ার্কের ধরন জানতে পারে। এটি দিয়ে কল করা বা আপনার ফোন নম্বর জানা সম্ভব নয়।"
+Permission requests,Permission requests,permPhoneTitle,Show SIM details,সিমের তথ্য দেখান
+Related tools (Home & Device pages),Related tools (Home & Device pages),appsEntryBody,Size and cache of each app,প্রতিটি অ্যাপের আকার ও ক্যাশ
+Related tools (Home & Device pages),"Related tools (Home & Device pages), Data usage",duEntryBody,Wi-Fi and mobile data used by each app,প্রতিটি অ্যাপের ওয়াই-ফাই ও মোবাইল ডেটা ব্যবহার
+Related tools (Home & Device pages),Related tools (Home & Device pages),netToolIp,Your public IP address and internet provider,আপনার পাবলিক IP ঠিকানা ও ইন্টারনেট প্রোভাইডার
+Related tools (Home & Device pages),Related tools (Home & Device pages),netToolWifi,Wi-Fi signal strength as you move around,চলাফেরার সময় Wi-Fi সিগন্যালের শক্তি
+Related tools (Home & Device pages),Related tools (Home & Device pages),relAlerts,"Charge alarm, alerts and speed meter","চার্জ অ্যালার্ম, সতর্কতা ও স্পিড মিটার"
+Related tools (Home & Device pages),Related tools (Home & Device pages),relCompass,Direction from the magnetic sensor,ম্যাগনেটিক সেন্সর থেকে দিক
+Related tools (Home & Device pages),Related tools (Home & Device pages),relDeadPixels,Full-screen colors to spot dead or stuck pixels,ডেড বা আটকে থাকা পিক্সেল খুঁজতে পূর্ণ স্ক্রিন রং
+Related tools (Home & Device pages),Related tools (Home & Device pages),relFloating,A small live box over other apps,অন্য অ্যাপের ওপরে ছোট একটি লাইভ বক্স
+Related tools (Home & Device pages),Related tools (Home & Device pages),relLevel,Check whether a surface is flat,কোনো তল সমান কিনা দেখুন
+Related tools (Home & Device pages),Related tools (Home & Device pages),relLight,How bright it is around you,চারপাশে কতটা আলো
+Related tools (Home & Device pages),Related tools (Home & Device pages),relMagnet,Magnetic field strength nearby,কাছাকাছি চৌম্বক ক্ষেত্রের শক্তি
+Related tools (Home & Device pages),Related tools (Home & Device pages),relMonitor,"Live charts for processor, memory, battery and network","প্রসেসর, মেমরি, ব্যাটারি ও নেটওয়ার্কের লাইভ চার্ট"
+Related tools (Home & Device pages),Related tools (Home & Device pages),relSound,Approximate loudness around you,চারপাশের শব্দের আনুমানিক মাত্রা
+Related tools (Home & Device pages),Related tools (Home & Device pages),relStorageTest,How fast storage reads and writes,স্টোরেজ কত দ্রুত পড়ে ও লেখে
+Related tools (Home & Device pages),Related tools (Home & Device pages),relTools,Related tools,সম্পর্কিত টুল
+Related tools (Home & Device pages),Related tools (Home & Device pages),rrEntryBody,How smoothly the screen really redraws,স্ক্রিন প্রকৃতপক্ষে কতটা মসৃণভাবে রিফ্রেশ হয়
+Related tools (Home & Device pages),Related tools (Home & Device pages),stEntryBody,Does it slow down when hot?,গরম হলে কি গতি কমে যায়?
+Related tools (Home & Device pages),"Related tools (Home & Device pages), Screen time",stmEntryBody,"Daily screen time, and time and battery by app",দৈনিক স্ক্রিন টাইম এবং অ্যাপভিত্তিক সময় ও ব্যাটারি খরচ
+Related tools (Home & Device pages),Related tools (Home & Device pages),trEntryBody,How often touch positions reach apps,স্পর্শের অবস্থান কত ঘন ঘন অ্যাপে পৌঁছায়
+Related tools (Home & Device pages),Related tools (Home & Device pages),upEntryBody,Check a phone before you buy it,কেনার আগে ফোন যাচাই করুন
+Screen time,"Screen time, Device › Apps",appsUsageButton,Allow usage access,ব্যবহারের তথ্যে প্রবেশাধিকার দিন
+Screen time,Screen time,stmAccessBody,"Screen time is read from Android's usage records, which need Usage access. The data stays on this phone.","স্ক্রিন টাইম অ্যান্ড্রয়েডের ব্যবহারের রেকর্ড থেকে নেওয়া হয়, যার জন্য ব্যবহারের তথ্যে প্রবেশাধিকার (Usage access) প্রয়োজন। তথ্য এই ফোনেই থাকে।"
+Screen time,Screen time,stmAccessTitle,Allow usage access,ব্যবহারের তথ্যে প্রবেশাধিকার দিন
+Screen time,Screen time,stmAppBattery,≈{pct}% battery,≈{pct}% ব্যাটারি
+Screen time,Screen time,stmAppBatteryLow,< 1% battery,১%-এর কম ব্যাটারি
+Screen time,Screen time,stmApps,Apps used,ব্যবহৃত অ্যাপ
+Screen time,"Screen time, Data usage",stmAverage,Daily average {time},দৈনিক গড় {time}
+Screen time,Screen time,stmBatteryNote,Battery per app is an estimate. SystemX splits each battery drop it measures between the apps on screen at the time; background use isn't included. Android doesn't share exact per-app battery figures with apps.,অ্যাপভিত্তিক ব্যাটারি খরচ একটি অনুমান। SystemX প্রতিবার পরিমাপকৃত ব্যাটারি হ্রাস সেই সময়ে স্ক্রিনে থাকা অ্যাপগুলোর মধ্যে ভাগ করে; ব্যাকগ্রাউন্ডের ব্যবহার এতে অন্তর্ভুক্ত নয়। অ্যান্ড্রয়েড অ্যাপভিত্তিক সুনির্দিষ্ট ব্যাটারি তথ্য অন্য অ্যাপকে দেয় না।
+Screen time,Screen time,stmH,{h} h,{h} ঘণ্টা
+Screen time,"Screen time, Units & number formats (everywhere)",stmHm,{h} h {m} min,{h} ঘণ্টা {m} মিনিট
+Screen time,"Screen time, Units & number formats (everywhere)",stmM,{m} min,{m} মিনিট
+Screen time,Screen time,stmNoBattery,Battery estimates need SystemX's battery history. Turn on live status or any battery alert to start recording it.,ব্যাটারি খরচের অনুমানের জন্য SystemX-এর ব্যাটারি ইতিহাস প্রয়োজন। রেকর্ড শুরু করতে তাৎক্ষণিক অবস্থা অথবা যেকোনো ব্যাটারি সতর্কবার্তা চালু করুন।
+Screen time,Screen time,stmNoUse,No screen time recorded for this day.,এই দিনের কোনো স্ক্রিন টাইম রেকর্ড করা হয়নি।
+Screen time,Screen time,stmOpens,"{count, plural, =0{Not opened} =1{Opened once} other{Opened {count} times}}","{count, plural, =0{খোলা হয়নি} other{{count} বার খোলা হয়েছে}}"
+Screen time,Screen time,stmScreenBattery,Battery used with screen on,স্ক্রিন চালু অবস্থায় ব্যাটারি খরচ
+Screen time,"Screen time, Data usage",stmShowAll,Show all ({count}),সব দেখুন ({count})
+Screen time,"Screen time, Data usage",stmShowLess,Show less,কম দেখুন
+Screen time,Screen time,stmTimeNote,Times come from Android's usage records. The home screen and lock screen count toward screen time but aren't listed as apps.,"সময়ের হিসাব অ্যান্ড্রয়েডের ব্যবহারের রেকর্ড থেকে নেওয়া। হোম স্ক্রিন ও লক স্ক্রিনের সময় স্ক্রিন টাইমে গণনা হয়, তবে অ্যাপ হিসেবে দেখানো হয় না।"
+Screen time,Screen time,stmUnderMin,< 1 min,১ মিনিটের কম
+Screen time,Screen time,stmUnlocksLabel,Unlocks,আনলকের সংখ্যা
+Screen time,"Screen time, Data usage",stmWeek,Last 7 days,গত ৭ দিন
+Settings tab,"Settings tab, Tests › results, Tools › Refresh rate & Touch response, Tools › CPU stress test, Device › Search, Device › category pages",clear,Clear,মুছুন
+Settings tab,Settings tab,clearHistory,Clear all history,সব ইতিহাস মুছুন
+Settings tab,Settings tab,clearHistoryConfirm,"This deletes battery history, charging sessions and all test results from this phone. Settings are kept.","এতে এই ফোন থেকে ব্যাটারির ইতিহাস, চার্জিংয়ের রেকর্ড ও সকল পরীক্ষার ফলাফল মুছে যাবে। সেটিংস অপরিবর্তিত থাকবে।"
+Settings tab,Settings tab,clearHistorySub,"Battery history, charging sessions and test results","ব্যাটারির ইতিহাস, চার্জিংয়ের রেকর্ড ও পরীক্ষার ফলাফল"
+Settings tab,Settings tab,historyCleared,History cleared,ইতিহাস মোছা হয়েছে
+Settings tab,"Settings tab, Welcome screens (first launch)",langBangla,বাংলা,বাংলা
+Settings tab,"Settings tab, Welcome screens (first launch)",langEnglish,English,English
+Settings tab,Settings tab,langSystem,Phone language,ফোনের ভাষা
+Settings tab,Settings tab,licenses,Open-source licenses,ওপেন-সোর্স লাইসেন্স
+Settings tab,Settings tab,privacyPermissionsSub,See what SystemX can access and why,SystemX কোন তথ্যে প্রবেশ করতে পারে এবং কেন
+Settings tab,Settings tab,pureBlackSub,Saves power on AMOLED screens,AMOLED স্ক্রিনে বিদ্যুৎ সাশ্রয় করে
+Settings tab,"Settings tab, Tools tab, Tools › Refresh rate & Touch response, Related tools (Home & Device pages), Home › live pages, Device › category pages, Navigation, Settings",refreshRate,Update interval,হালনাগাদের ব্যবধান
+Settings tab,Settings tab,replayIntro,Show intro again,পরিচিতি আবার দেখুন
+Settings tab,Settings tab,secAbout,About,সম্পর্কে
+Settings tab,Settings tab,secAppearance,Appearance,থিম ও রং
+Settings tab,Settings tab,secLanguage,Language,ভাষা
+Settings tab,"Settings tab, Tools › CPU stress test, Device › category pages",seconds,{value} s,{value} সে.
+Settings tab,Settings tab,secPrivacy,Privacy,গোপনীয়তা
+Settings tab,Settings tab,secUnits,Units,একক
+Settings tab,Settings tab,sendFeedback,Send feedback,মতামত পাঠান
+Settings tab,"Settings tab, Home tab",settingsTitle,Settings,সেটিংস
+Settings tab,"Settings tab, Alerts & live status, Home tab, Tools › Floating monitor, Home › Health score & tips",temperature,Temperature,তাপমাত্রা
+Settings tab,Settings tab,theme,Theme,থিম
+Settings tab,"Settings tab, Welcome screens (first launch)",themeDark,Dark,গাঢ়
+Settings tab,"Settings tab, Welcome screens (first launch)",themeLight,Light,হালকা
+Settings tab,"Settings tab, Welcome screens (first launch)",themeSystem,System,সিস্টেম অনুযায়ী
+Settings tab,"Settings tab, Device › Sensors (live sheet)",version,Version,সংস্করণ
+Settings tab,Settings tab,wallpaperColors,Wallpaper colors,ওয়ালপেপারের রং
+Settings tab,Settings tab,wallpaperColorsSub,Match the accent to your wallpaper (Android 12+),ওয়ালপেপারের সাথে মিল রেখে প্রধান রং নির্ধারণ করুন (অ্যান্ড্রয়েড ১২+)
+Settings › Privacy,Settings › Privacy,permCamera,Camera,ক্যামেরা
+Settings › Privacy,Settings › Privacy,permCameraSub,Only during the camera test,শুধু ক্যামেরা পরীক্ষার সময়
+Settings › Privacy,Settings › Privacy,permLocation,Location,লোকেশন
+Settings › Privacy,Settings › Privacy,permLocationSub,Wi-Fi name and GPS test,ওয়াই-ফাইয়ের নাম ও জিপিএস পরীক্ষা
+Settings › Privacy,Settings › Privacy,permMicrophone,Microphone,মাইক্রোফোন
+Settings › Privacy,Settings › Privacy,permMicrophoneSub,Only during the microphone test,শুধু মাইক্রোফোন পরীক্ষার সময়
+Settings › Privacy,Settings › Privacy,permNotifications,Notifications,বিজ্ঞপ্তি
+Settings › Privacy,Settings › Privacy,permNotificationsSub,Live status and battery alerts,তাৎক্ষণিক অবস্থা ও ব্যাটারির সতর্কবার্তা
+Settings › Privacy,Settings › Privacy,permPhone,Phone,ফোন
+Settings › Privacy,Settings › Privacy,permPhoneSub,SIM slots and signal details,সিম স্লট ও সিগন্যালের তথ্য
+Settings › Privacy,Settings › Privacy,privacyBanner,"Your data stays on this phone. No account, no ads tracking, nothing uploaded.","আপনার তথ্য এই ফোনেই থাকে। কোনো অ্যাকাউন্ট নেই, বিজ্ঞাপনী নজরদারি নেই, কিছুই আপলোড হয় না।"
+Settings › Privacy,Settings › Privacy,privacyIntro,SystemX works without any of these. Turn on only what you need.,এগুলোর কোনোটি ছাড়াই SystemX চলে। শুধু প্রয়োজনীয়গুলো চালু করুন।
+Settings › Privacy,"Settings › Privacy, Settings tab",privacyPermissions,Privacy & permissions,গোপনীয়তা ও অনুমতি
+Settings › Privacy,Settings › Privacy,statusAllowed,Allowed,অনুমতি আছে
+Settings › Privacy,Settings › Privacy,statusBlocked,Off in settings,সেটিংসে বন্ধ
+Settings › Privacy,Settings › Privacy,statusNotAllowed,Not allowed,অনুমতি নেই
+Settings › Privacy policy,"Settings › Privacy policy, Settings tab",privacyPolicy,Privacy policy,গোপনীয়তা নীতি
+"Shared (cards, copy)","Shared (cards, copy)",copied,Copied {label},{label} কপি করা হয়েছে
+"Shared (cards, copy)","Shared (cards, copy), Permission explanation sheet, Settings › Privacy, Settings › Privacy policy, Settings tab, Battery health, Alerts & live status, Charging sessions, History charts (Monitor), Tests tab, Tests › Report, Tests › PDF report, Tests › System tests (buttons, vibration, Wi-Fi, GPS…), Tests › Sensor tests, Tests › Display tests, Home tab, Tools › Monitor, Tools › Refresh rate & Touch response, Tools › IP lookup, Tools › Level, Compass, Sound, Light, Magnet, Tools › Used phone check, Tools › CPU stress test, Tools › Floating monitor, Tools › Widgets & shortcuts, Screen time, Data usage, Device › Apps, Home › live pages (CPU, Battery, Network, Thermal, Memory), Device › category pages, Device › Sensors (live sheet), Device tab, Device › Search",start,Start,শুরু করুন
+Tests (test tiles),"Tests (test tiles), Shared (cards, copy), Tests › System tests (buttons, vibration, Wi-Fi, GPS…), Welcome screens (first launch), Device › Search, Device › category pages, core/theme/app_theme.dart",none,None,নেই
+Tests tab,Tests tab,checkupBody,Automatic tests run on their own. We'll ask you about the rest.,স্বয়ংক্রিয় পরীক্ষাগুলো নিজে থেকেই চলবে। বাকিগুলোর ফলাফল আপনাকে জানাতে বলা হবে।
+Tests tab,"Tests tab, Tests › Full checkup",checkupMeta,"{count} tests, about {minutes} minutes","{count}টি পরীক্ষা, প্রায় {minutes} মিনিট"
+Tests tab,"Tests tab, Tests › Full checkup",checkupTitle,Full checkup,পূর্ণাঙ্গ পরীক্ষা
+Tests tab,"Tests tab, Tools › Used phone check",passedOf,{passed} of {total} passed,{total}টির মধ্যে {passed}টি উত্তীর্ণ
+Tests tab,Tests tab,pastCheckups,Past checkups,আগের পরীক্ষাসমূহ
+Tests tab,"Tests tab, Tests › Full checkup",startCheckup,Start checkup,পরীক্ষা শুরু করুন
+Tests tab,Tests tab,testsTitle,Tests,পরীক্ষা
+Tests tab (test names),Tests tab (test names),gAudio,Audio,অডিও
+Tests tab (test names),Tests tab (test names),gBiometrics,Biometrics,বায়োমেট্রিক্স
+Tests tab (test names),Tests tab (test names),gConnectivity,Connectivity,সংযোগ
+Tests tab (test names),Tests tab (test names),gHaptics,Haptics & buttons,কম্পন ও বোতাম
+Tests tab (test names),Tests tab (test names),gPower,Charging & storage,চার্জিং ও স্টোরেজ
+Tests tab (test names),Tests tab (test names),tAccelerometer,Accelerometer,অ্যাক্সেলেরোমিটার
+Tests tab (test names),Tests tab (test names),tBarometer,Barometer,ব্যারোমিটার
+Tests tab (test names),Tests tab (test names),tBrightness,Brightness range,উজ্জ্বলতার পরিসর
+Tests tab (test names),Tests tab (test names),tBurnIn,Burn-in,স্ক্রিনে স্থায়ী ছাপ (বার্ন-ইন)
+Tests tab (test names),Tests tab (test names),tColorBanding,Color banding,রঙের স্তরভেদ (ব্যান্ডিং)
+Tests tab (test names),Tests tab (test names),tCompass,Compass,কম্পাস
+Tests tab (test names),Tests tab (test names),tDeadPixels,Dead pixels,অকেজো পিক্সেল
+Tests tab (test names),"Tests tab (test names), Device › category pages",testBluetooth,Bluetooth,ব্লুটুথ
+Tests tab (test names),Tests tab (test names),testCameras,Cameras,ক্যামেরা
+Tests tab (test names),Tests tab (test names),testCharging,Charging,চার্জিং
+Tests tab (test names),Tests tab (test names),testDisplay,Display,ডিসপ্লে
+Tests tab (test names),Tests tab (test names),testEarpiece,Earpiece,ইয়ারপিস
+Tests tab (test names),Tests tab (test names),testFingerprint,Fingerprint,ফিঙ্গারপ্রিন্ট
+Tests tab (test names),Tests tab (test names),testFlashlight,Flashlight,ফ্ল্যাশলাইট
+Tests tab (test names),Tests tab (test names),testGps,GPS,জিপিএস
+Tests tab (test names),Tests tab (test names),testMicrophone,Microphone,মাইক্রোফোন
+Tests tab (test names),Tests tab (test names),testSensors,Sensors,সেন্সর
+Tests tab (test names),Tests tab (test names),testSpeaker,Speaker,স্পিকার
+Tests tab (test names),Tests tab (test names),testStorage,Storage speed,স্টোরেজের গতি
+Tests tab (test names),Tests tab (test names),testTouch,Touch,স্পর্শ
+Tests tab (test names),Tests tab (test names),testVibration,Vibration,কম্পন
+Tests tab (test names),Tests tab (test names),testWifi,Wi-Fi,ওয়াই-ফাই
+Tests tab (test names),Tests tab (test names),tFrontCamera,Front camera,সামনের ক্যামেরা
+Tests tab (test names),Tests tab (test names),tGyroscope,Gyroscope,জাইরোস্কোপ
+Tests tab (test names),Tests tab (test names),tHeadphones,Wired headphones,তারযুক্ত হেডফোন
+Tests tab (test names),Tests tab (test names),tLight,Light sensor,আলোক সেন্সর
+Tests tab (test names),Tests tab (test names),tMobileSignal,Mobile signal,মোবাইল সিগন্যাল
+Tests tab (test names),Tests tab (test names),tMultiTouch,Multi-touch,একাধিক স্পর্শ
+Tests tab (test names),Tests tab (test names),tProximity,Proximity sensor,প্রক্সিমিটি সেন্সর
+Tests tab (test names),Tests tab (test names),tRearCamera,Rear camera,পেছনের ক্যামেরা
+Tests tab (test names),Tests tab (test names),tSpeakerMic,Speaker to microphone,স্পিকার থেকে মাইক্রোফোন
+Tests tab (test names),Tests tab (test names),tUsbAudio,USB audio,USB অডিও
+Tests tab (test names),Tests tab (test names),tVolumeDown,Volume down button,ভলিউম কমানোর বোতাম
+Tests tab (test names),Tests tab (test names),tVolumeUp,Volume up button,ভলিউম বাড়ানোর বোতাম
+Tests › Audio tests,Tests › Audio tests,buttonDoesNothing,The button does nothing,বোতাম চাপলে কোনো সাড়া নেই
+Tests › Audio tests,Tests › Audio tests,holdPhone,Hold the phone in your hand,ফোনটি হাতে ধরে রাখুন
+Tests › Audio tests,Tests › Audio tests,holdToEar,"Hold the phone to your ear, then tap Play tone","ফোন কানে ধরুন, তারপর ‘শব্দ বাজান’ চাপুন"
+Tests › Audio tests,Tests › Audio tests,iEarpiece,This tone plays through the small speaker you hold to your ear on calls.,কলের সময় কানে ধরা ছোট স্পিকারে এই শব্দটি বাজবে।
+Tests › Audio tests,Tests › Audio tests,iHeadphones,"Connect wired headphones: through the 3.5 mm jack, as USB-C headphones, or with a USB-C adapter.","তারযুক্ত হেডফোন সংযুক্ত করুন: ৩.৫ মিমি জ্যাকে, USB-C হেডফোন হিসেবে, অথবা USB-C অ্যাডাপ্টারের মাধ্যমে।"
+Tests › Audio tests,Tests › Audio tests,iMicrophone,Tap Record and say a few words. SystemX plays it back right away.,রেকর্ড চেপে কয়েকটি কথা বলুন। SystemX সঙ্গে সঙ্গে তা শুনিয়ে দেবে।
+Tests › Audio tests,Tests › Audio tests,iSpeaker,A tone plays through the loudspeaker.,লাউডস্পিকারে একটি শব্দ বাজবে।
+Tests › Audio tests,Tests › Audio tests,iUsbAudio,Connect USB-C headphones or a USB audio adapter.,USB-C হেডফোন অথবা USB অডিও অ্যাডাপ্টার সংযুক্ত করুন।
+Tests › Audio tests,Tests › Audio tests,iVibration,The phone vibrates in a short pattern.,ফোনটি একটি নির্দিষ্ট ছন্দে অল্প সময় কাঁপবে।
+Tests › Audio tests,Tests › Audio tests,iVolumeDown,Press the volume down button.,ভলিউম কমানোর বোতাম চাপুন।
+Tests › Audio tests,Tests › Audio tests,iVolumeUp,Press the volume up button.,ভলিউম বাড়ানোর বোতাম চাপুন।
+Tests › Audio tests,Tests › Audio tests,nButtonNoResponse,No response,সাড়া নেই
+Tests › Audio tests,Tests › Audio tests,nButtonWorks,Button works,বোতাম কাজ করে
+Tests › Audio tests,Tests › Audio tests,nDetected,Detected,পাওয়া গেছে
+Tests › Audio tests,Tests › Audio tests,nLoopFail,The microphone didn't pick up the speaker tone,মাইক্রোফোন স্পিকারের শব্দ ধরতে পারেনি
+Tests › Audio tests,Tests › Audio tests,nLoopOk,Tone heard (+{db} dB),শব্দ শোনা গেছে (+{db} dB)
+Tests › Audio tests,Tests › Audio tests,nMicError,The microphone is busy or unavailable,মাইক্রোফোন ব্যস্ত বা পাওয়া যাচ্ছে না
+Tests › Audio tests,Tests › Audio tests,nNoHeadphones,No headphones at hand,হাতের কাছে হেডফোন নেই
+Tests › Audio tests,Tests › Audio tests,nNoUsbAudio,No USB audio device at hand,হাতের কাছে USB অডিও ডিভাইস নেই
+Tests › Audio tests,Tests › Audio tests,nNoVibrator,No vibration motor,কম্পন মোটর নেই
+Tests › Audio tests,Tests › Audio tests,noHeadphonesAtHand,No headphones at hand,হাতের কাছে হেডফোন নেই
+Tests › Audio tests,Tests › Audio tests,noUsbAudioAtHand,No USB audio at hand,হাতের কাছে USB অডিও নেই
+Tests › Audio tests,Tests › Audio tests,nPeakLevel,Peak {db} dBFS,সর্বোচ্চ {db} dBFS
+Tests › Audio tests,Tests › Audio tests,nToneHeard,Tone heard,শব্দ শোনা গেছে
+Tests › Audio tests,Tests › Audio tests,nToneNotHeard,Tone not heard,শব্দ শোনা যায়নি
+Tests › Audio tests,Tests › Audio tests,nVeryQuiet,Very quiet,শব্দ খুবই ক্ষীণ
+Tests › Audio tests,Tests › Audio tests,nVibrationBad,No vibration felt,কোনো কম্পন অনুভূত হয়নি
+Tests › Audio tests,Tests › Audio tests,nVibrationOk,Vibration felt,কম্পন অনুভূত হয়েছে
+Tests › Audio tests,Tests › Audio tests,playAgain,Play again,আবার বাজান
+Tests › Audio tests,Tests › Audio tests,playing,Playing…,বাজছে…
+Tests › Audio tests,Tests › Audio tests,playingBack,Playing it back…,শোনানো হচ্ছে…
+Tests › Audio tests,Tests › Audio tests,playTone,Play tone,শব্দ বাজান
+Tests › Audio tests,Tests › Audio tests,pressTheButton,Press the button,বোতামটি চাপুন
+Tests › Audio tests,Tests › Audio tests,qFeltVibration,Did you feel the vibration?,কম্পন কি অনুভব করেছেন?
+Tests › Audio tests,Tests › Audio tests,qHeardTone,Did you hear the tone clearly?,শব্দটি কি পরিষ্কার শুনেছেন?
+Tests › Audio tests,Tests › Audio tests,qHeardVoice,Did you hear your voice clearly?,নিজের কণ্ঠ কি পরিষ্কার শুনেছেন?
+Tests › Audio tests,Tests › Audio tests,record3s,Record 3 seconds,৩ সেকেন্ড রেকর্ড করুন
+Tests › Audio tests,Tests › Audio tests,recordAgain,Record again,আবার রেকর্ড করুন
+Tests › Audio tests,Tests › Audio tests,recording,Recording… speak now,রেকর্ড হচ্ছে… এখন কথা বলুন
+Tests › Audio tests,Tests › Audio tests,speakAfterTap,"Tap Record 3 seconds, then speak","‘৩ সেকেন্ড রেকর্ড করুন’ চাপুন, তারপর কথা বলুন"
+Tests › Audio tests,Tests › Audio tests,vibrateAgain,Vibrate again,আবার কম্পন দিন
+Tests › Audio tests,Tests › Audio tests,waitingToConnect,Waiting for it to connect,সংযোগের জন্য অপেক্ষা করা হচ্ছে
+Tests › Camera tests,Tests › Camera tests,flashOn,Flashlight is on,ফ্ল্যাশলাইট জ্বলছে
+Tests › Camera tests,Tests › Camera tests,flashTurningOn,Turning on the flashlight…,ফ্ল্যাশলাইট চালু হচ্ছে…
+Tests › Camera tests,Tests › Camera tests,iFlashlight,Look at the back of the phone.,ফোনের পেছনে তাকান।
+Tests › Camera tests,Tests › Camera tests,iFrontCamera,"Point the front camera at your face, tap to focus, then take a photo.","সামনের ক্যামেরা মুখের দিকে ধরুন, ফোকাস করতে ট্যাপ করুন, তারপর ছবি তুলুন।"
+Tests › Camera tests,Tests › Camera tests,iRearCamera,"Point the rear camera at something with detail, tap to focus, then take a photo.","পেছনের ক্যামেরা সূক্ষ্ম বিবরণযুক্ত কোনো বস্তুর দিকে ধরুন, ফোকাস করতে ট্যাপ করুন, তারপর ছবি তুলুন।"
+Tests › Camera tests,Tests › Camera tests,nCameraError,The camera couldn't start,ক্যামেরা চালু হয়নি
+Tests › Camera tests,Tests › Camera tests,nFlashBad,Didn't light up,জ্বলেনি
+Tests › Camera tests,Tests › Camera tests,nFlashOk,Lights up,জ্বলে
+Tests › Camera tests,Tests › Camera tests,nNoFlash,No flashlight on this phone,এই ফোনে ফ্ল্যাশলাইট নেই
+Tests › Camera tests,Tests › Camera tests,nNoFrontCamera,No front camera,সামনের ক্যামেরা নেই
+Tests › Camera tests,Tests › Camera tests,nNoRearCamera,No rear camera,পেছনের ক্যামেরা নেই
+Tests › Camera tests,Tests › Camera tests,nPhotoBad,Blurry or broken photo,ঝাপসা বা ত্রুটিপূর্ণ ছবি
+Tests › Camera tests,Tests › Camera tests,nPhotoOk,Preview and photo work,প্রিভিউ ও ছবি সঠিকভাবে কাজ করে
+Tests › Camera tests,Tests › Camera tests,qFlashOn,Is the flashlight shining?,ফ্ল্যাশলাইট কি জ্বলছে?
+Tests › Camera tests,Tests › Camera tests,qPhotoClear,Is the photo clear and in focus?,ছবিটি কি স্পষ্ট ও সঠিকভাবে ফোকাস করা?
+Tests › Camera tests,Tests › Camera tests,retake,Retake,আবার তুলুন
+Tests › Camera tests,Tests › Camera tests,takePhoto,Take photo,ছবি তুলুন
+Tests › Display tests,Tests › Display tests,iBrightness,Watch the screen dim and brighten.,স্ক্রিনের উজ্জ্বলতা কমা ও বাড়া লক্ষ করুন।
+Tests › Display tests,Tests › Display tests,iMultiTouch,Put as many fingers on the screen as you can.,যত বেশি সম্ভব আঙুল স্ক্রিনে রাখুন।
+Tests › Display tests,Tests › Display tests,maxTouches,Most at once: {count},একসাথে সর্বোচ্চ: {count}
+Tests › Display tests,Tests › Display tests,nAllZones,All {total} zones respond,{total}টি ঘরই সাড়া দেয়
+Tests › Display tests,Tests › Display tests,nBanding,Visible color bands,রঙের স্তর বা ডোরা দেখা যায়
+Tests › Display tests,Tests › Display tests,nBrightnessBad,Brightness didn't change smoothly,উজ্জ্বলতা মসৃণভাবে বদলায়নি
+Tests › Display tests,Tests › Display tests,nBrightnessOk,Full range works,পুরো পরিসর কাজ করে
+Tests › Display tests,Tests › Display tests,nBurnIn,Ghost images visible,ছায়ার মতো ছাপ দেখা যায়
+Tests › Display tests,Tests › Display tests,nDeadPixels,Dots that don't change color,কিছু বিন্দুর রং বদলায় না
+Tests › Display tests,Tests › Display tests,nNoBurnIn,No ghost images,ছায়ার মতো কোনো ছাপ নেই
+Tests › Display tests,Tests › Display tests,nNoDeadPixels,No dead pixels,কোনো অকেজো পিক্সেল নেই
+Tests › Display tests,Tests › Display tests,nSmooth,Smooth gradients,রঙের পরিবর্তন মসৃণ
+Tests › Display tests,Tests › Display tests,nSomeZones,{hit} of {total} zones responded,{total}টির মধ্যে {hit}টি ঘর সাড়া দিয়েছে
+Tests › Display tests,Tests › Display tests,nTouches,Up to {count} touches at once,একসাথে সর্বোচ্চ {count}টি স্পর্শ
+Tests › Display tests,Tests › Display tests,qBanding,"Do the colors fade smoothly, without stripes?",রংগুলো কি ডোরা ছাড়াই মসৃণভাবে পরিবর্তিত হচ্ছে?
+Tests › Display tests,Tests › Display tests,qBrightness,Did the screen get dimmer and brighter?,স্ক্রিনের উজ্জ্বলতা কি কমেছে ও বেড়েছে?
+Tests › Display tests,Tests › Display tests,qBurnIn,"Did you see faint shapes that stay, like a status bar or keyboard?",স্ট্যাটাস বার বা কিবোর্ডের মতো কোনো হালকা আকৃতি কি স্থায়ীভাবে দেখা যাচ্ছে?
+Tests › Display tests,Tests › Display tests,qDeadPixels,"Did you see any dots that stayed black, white or a different color?","কোনো বিন্দু কি কালো, সাদা বা ভিন্ন রঙে স্থির ছিল?"
+Tests › Display tests,Tests › Display tests,showAgain,Show again,আবার দেখান
+Tests › Display tests,Tests › Display tests,tapToContinue,Tap to continue,চালিয়ে যেতে ট্যাপ করুন
+Tests › Display tests,Tests › Display tests,touchEveryZone,Touch every square,প্রতিটি ঘর স্পর্শ করুন
+Tests › Full checkup,Tests › Full checkup,automaticTests,Automatic tests,স্বয়ংক্রিয় পরীক্ষা
+Tests › Full checkup,Tests › Full checkup,automaticTestsBody,These run on their own. Keep the phone still and the room quiet for the speaker test.,এগুলো নিজে থেকেই চলে। স্পিকার পরীক্ষার সময় ফোন স্থির ও পরিবেশ নীরব রাখুন।
+Tests › Full checkup,Tests › Full checkup,checkupIntro,"Automatic tests run first. Then each test tells you what to do, and you can skip any of them.",প্রথমে স্বয়ংক্রিয় পরীক্ষাগুলো চলবে। এরপর প্রতিটি পরীক্ষায় করণীয় জানিয়ে দেওয়া হবে; যেকোনো পরীক্ষা বাদ দিতে পারবেন।
+Tests › Full checkup,Tests › Full checkup,checkupPrep,"Have wired headphones, a USB audio device and a charger nearby if you can. Location helps the GPS test.","সম্ভব হলে তারযুক্ত হেডফোন, একটি USB অডিও ডিভাইস ও চার্জার কাছে রাখুন। লোকেশন চালু থাকলে জিপিএস পরীক্ষা সহজ হয়।"
+Tests › Full checkup,Tests › Full checkup,keepGoing,Keep going,চালিয়ে যান
+Tests › Full checkup,Tests › Full checkup,progressOf,{done} of {total},{total}টির মধ্যে {done}টি
+Tests › Full checkup,"Tests › Full checkup, Tests › System tests (buttons, vibration, Wi-Fi, GPS…), Tools › Refresh rate & Touch response",stop,Stop,থামান
+Tests › Full checkup,Tests › Full checkup,stopCheckupBody,Results so far are saved in a report.,এ পর্যন্ত পাওয়া ফলাফল একটি প্রতিবেদনে সংরক্ষিত থাকবে।
+Tests › Full checkup,Tests › Full checkup,stopCheckupTitle,Stop the checkup?,পরীক্ষা বন্ধ করবেন?
+Tests › PDF report,"Tests › PDF report, Device › category pages",cyclesCount,"{count, plural, =1{1 cycle} other{{count} cycles}}","{count, plural, other{{count}টি চক্র}}"
+Tests › PDF report,"Tests › PDF report, Home tab",factorBattery,Battery health,ব্যাটারির স্বাস্থ্য
+Tests › PDF report,Tests › PDF report,reportDisclaimer,Made on this phone by SystemX. Interactive results reflect the answers given during the checkup.,"এই ফোনে SystemX দ্বারা প্রস্তুত। যেসব পরীক্ষায় আপনার উত্তর প্রয়োজন, সেগুলোর ফলাফল পরীক্ষার সময় দেওয়া উত্তরের ওপর ভিত্তি করে।"
+Tests › PDF report,Tests › PDF report,reportGreat,Your phone is in great shape,আপনার ফোন চমৎকার অবস্থায় আছে
+Tests › PDF report,Tests › PDF report,reportNeedsWork,Some parts need attention,কিছু অংশে মনোযোগ প্রয়োজন
+Tests › PDF report,Tests › PDF report,reportOk,"Mostly good, with a few issues","সামগ্রিকভাবে ভালো, তবে কিছু সমস্যা আছে"
+Tests › PDF report,Tests › PDF report,reportPhone,Phone,ফোন
+Tests › PDF report,Tests › PDF report,reportResults,Results,ফলাফল
+Tests › PDF report,"Tests › PDF report, Tools › Used phone check, Device › category pages",specAndroidVersion,Android version,অ্যান্ড্রয়েড সংস্করণ
+Tests › PDF report,"Tests › PDF report, Device › category pages",specChip,Chip,চিপ
+Tests › PDF report,"Tests › PDF report, Device › category pages",specInstalled,Installed RAM,ইনস্টল করা র‍্যাম
+Tests › PDF report,"Tests › PDF report, Tools › Used phone check, Device › category pages",specModelName,Model name,মডেলের নাম
+Tests › PDF report,"Tests › PDF report, Tools › Used phone check, Device › category pages",specSecurityPatch,Security patch,নিরাপত্তা প্যাচ
+Tests › PDF report,"Tests › PDF report, Tools › Used phone check, Device › Share spec sheet",specSheetFooter,Made with SystemX,SystemX দিয়ে তৈরি
+Tests › PDF report,"Tests › PDF report, Data usage, Device › category pages",specTotal,Total,মোট
+Tests › Report,Tests › Report,ofHundred,of 100,১০০-এর মধ্যে
+Tests › Report,"Tests › Report, Tests › PDF report",reportCounts,"{passed} passed, {failed} failed, {skipped} skipped","{passed}টি উত্তীর্ণ, {failed}টি ব্যর্থ, {skipped}টি বাদ"
+Tests › Report,"Tests › Report, Tests › PDF report",reportNoScore,No test was completed,কোনো পরীক্ষা সম্পন্ন হয়নি
+Tests › Report,Tests › Report,reportNotSaved,Not saved,সংরক্ষিত হয়নি
+Tests › Report,Tests › Report,reportSaved,Report saved,প্রতিবেদন সংরক্ষিত হয়েছে
+Tests › Report,Tests › Report,reportShareSubject,SystemX checkup report,SystemX পরীক্ষার প্রতিবেদন
+Tests › Report,"Tests › Report, Tests › PDF report",reportTitle,Checkup report,পরীক্ষার প্রতিবেদন
+Tests › Report,Tests › Report,savePdf,Save PDF,PDF সংরক্ষণ করুন
+Tests › Report,Tests › Report,shareReport,Share report,প্রতিবেদন শেয়ার করুন
+Tests › Sensor tests,Tests › Sensor tests,iAccelerometer,Tilt the phone to roll the ball into all four corners.,ফোন কাত করে বলটিকে চারটি কোণে নিয়ে যান।
+Tests › Sensor tests,Tests › Sensor tests,iCompass,Turn around slowly in a full circle while holding the phone flat.,ফোন সমতলভাবে ধরে ধীরে ধীরে সম্পূর্ণ এক পাক ঘুরুন।
+Tests › Sensor tests,Tests › Sensor tests,iGyroscope,"Rotate the phone in any direction, like turning a steering wheel.",স্টিয়ারিং ঘোরানোর মতো করে ফোনটি যেকোনো দিকে ঘোরান।
+Tests › Sensor tests,Tests › Sensor tests,iLight,"Cover the top of the screen with your hand, then uncover it or hold it under a light.","হাত দিয়ে স্ক্রিনের ওপরের অংশ ঢেকে দিন, তারপর হাত সরিয়ে নিন অথবা আলোর নিচে ধরুন।"
+Tests › Sensor tests,Tests › Sensor tests,iProximity,"Cover the top of the screen near the earpiece with your hand, then move it away.","ইয়ারপিসের কাছে স্ক্রিনের ওপরের অংশ হাত দিয়ে ঢাকুন, তারপর সরিয়ে নিন।"
+Tests › Sensor tests,Tests › Sensor tests,nImplausible,Implausible reading: {value},অস্বাভাবিক মান: {value}
+Tests › Sensor tests,Tests › Sensor tests,nLuxRange,{min}–{max} lx,{min}–{max} lx
+Tests › Sensor tests,Tests › Sensor tests,nNoSensor,This phone doesn't have this sensor,এই ফোনে এই সেন্সর নেই
+Tests › Sensor tests,Tests › Sensor tests,nSensorNoResponse,The sensor didn't respond,সেন্সর সাড়া দেয়নি
+Tests › Sensor tests,Tests › Sensor tests,nSensorResponds,Responds to movement,নড়াচড়ায় সাড়া দেয়
+Tests › Sensor tests,Tests › Sensor tests,sensorNotResponding,The sensor doesn't respond,সেন্সর সাড়া দিচ্ছে না
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",bioNoDataNote,Android checks your fingerprint or face. SystemX only learns whether it matched.,অ্যান্ড্রয়েড আপনার ফিঙ্গারপ্রিন্ট বা মুখ যাচাই করে। SystemX শুধু জানতে পারে মিলেছে কি না।
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",bioPromptSubtitle,Touch the sensor or look at the screen,সেন্সর স্পর্শ করুন অথবা স্ক্রিনের দিকে তাকান
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",bioPromptTitle,Biometrics test,বায়োমেট্রিক্স পরীক্ষা
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",gpsLocationOffTitle,Location is turned off,লোকেশন বন্ধ আছে
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",gpsNeedsLocation,"Turn on Location, then come back. The test starts again on its own.",লোকেশন চালু করে ফিরে আসুন। পরীক্ষাটি স্বয়ংক্রিয়ভাবে আবার শুরু হবে।
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",gpsNeedsPermission,The GPS test needs precise location to listen to satellites. SystemX doesn't record or store your location.,স্যাটেলাইটের সংকেত গ্রহণ করতে জিপিএস পরীক্ষার জন্য সুনির্দিষ্ট লোকেশনের অনুমতি প্রয়োজন। SystemX আপনার অবস্থান রেকর্ড বা সংরক্ষণ করে না।
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",gpsPermissionTitle,Location permission needed,লোকেশনের অনুমতি প্রয়োজন
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",gpsSatellites,"{seen} satellites seen, {used} in use","{seen}টি স্যাটেলাইট শনাক্ত, {used}টি ব্যবহৃত"
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",gpsStarting,Looking for satellites…,স্যাটেলাইট খোঁজা হচ্ছে…
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",gpsTurnOn,Turn on Location,লোকেশন চালু করুন
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",iBiometrics,Tap Start and use your fingerprint or face as you do to unlock.,শুরু চাপুন এবং আনলক করার মতো করে ফিঙ্গারপ্রিন্ট বা মুখ ব্যবহার করুন।
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",iCharging,Plug in a charger. SystemX measures the charging current for a few seconds.,চার্জার সংযুক্ত করুন। SystemX কয়েক সেকেন্ড চার্জিং বিদ্যুৎপ্রবাহ পরিমাপ করবে।
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",iGps,Stand near a window or go outside. Finding satellites can take a minute.,জানালার কাছে দাঁড়ান অথবা বাইরে যান। স্যাটেলাইট খুঁজে পেতে এক মিনিট পর্যন্ত লাগতে পারে।
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",itDoesntWork,It doesn't recognize me,শনাক্ত করতে পারছে না
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",measuring,Measuring…,পরিমাপ করা হচ্ছে…
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nBluetoothOff,Bluetooth is off,ব্লুটুথ বন্ধ
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nBluetoothOn,Bluetooth is on and responding,ব্লুটুথ চালু আছে এবং সাড়া দিচ্ছে
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nChargingDetected,Detected ({source}),পাওয়া গেছে ({source})
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nChargingPeak,"Detected ({source}), peak {peak} mA","পাওয়া গেছে ({source}), সর্বোচ্চ {peak} mA"
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nConnected,Connected,সংযুক্ত
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nCouldNotRead,Couldn't read the hardware state,হার্ডওয়্যারের অবস্থা পড়া যায়নি
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nGpsFix,"Location found, {used} satellites, ±{accuracy} m","অবস্থান পাওয়া গেছে, {used}টি স্যাটেলাইট, ±{accuracy} মি"
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nGpsNoFix,"{seen} satellites seen, no fix yet. Try outdoors.","{seen}টি স্যাটেলাইট শনাক্ত হয়েছে, তবে এখনো অবস্থান নির্ণয় হয়নি। খোলা জায়গায় চেষ্টা করুন।"
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nGpsNone,No satellites found,কোনো স্যাটেলাইট পাওয়া যায়নি
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nLocationOff,Skipped because Location is off,লোকেশন বন্ধ থাকায় বাদ দেওয়া হয়েছে
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNfcOff,NFC is off,NFC বন্ধ
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNoBiometrics,No fingerprint or face hardware,ফিঙ্গারপ্রিন্ট বা ফেস আনলক হার্ডওয়্যার নেই
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNoBluetooth,No Bluetooth on this phone,এই ফোনে ব্লুটুথ নেই
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNoCharger,No charger at hand,হাতের কাছে চার্জার নেই
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNoneEnrolled,No fingerprint or face is set up,কোনো ফিঙ্গারপ্রিন্ট বা মুখ নিবন্ধিত নেই
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNoNfc,No NFC on this phone,এই ফোনে NFC নেই
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNoSignal,No mobile signal,মোবাইল সিগন্যাল নেই
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNoSignalInfo,The phone doesn't report signal strength,ফোনটি সিগন্যালের শক্তি জানায় না
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNoSim,No SIM card,সিম কার্ড নেই
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNotRecognised,Not recognized,শনাক্ত হয়নি
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",noChargerAtHand,No charger at hand,হাতের কাছে চার্জার নেই
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nOnNotConnected,"On, not connected","চালু, সংযুক্ত নয়"
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nRecognised,Recognized,শনাক্ত হয়েছে
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nStorageError,Couldn't write a test file,পরীক্ষামূলক ফাইল লেখা যায়নি
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nStorageMismatch,Data read back didn't match,পড়া ডেটা লেখা ডেটার সাথে মেলেনি
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nStorageSpeed,"Write {write} MB/s, read {read} MB/s","লেখার গতি {write} MB/s, পড়ার গতি {read} MB/s"
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nWifiOff,Wi-Fi is off,ওয়াই-ফাই বন্ধ
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…), Device › category pages",on,On,চালু
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",secondsElapsed,{seconds} s,{seconds} সে.
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…), Device › category pages",signalBars,{level} of 4 bars,৪টির মধ্যে {level}টি বার
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",tryAgain,Try again,আবার চেষ্টা করুন
+"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",waitingForCharger,Waiting for a charger,চার্জারের জন্য অপেক্ষা করা হচ্ছে
+Tests › running a test,"Tests › running a test, Tests › test screen frame, Tests › System tests (buttons, vibration, Wi-Fi, GPS…), Tests › Sensor tests, Tests › Camera tests, Tests › Display tests, Tests › Audio tests",done,Done,সম্পন্ন
+Tests › running a test,Tests › running a test,fixAudio,"Clean the grille with a soft dry brush, remove any case or screen protector covering it, and test again.","নরম ও শুকনো ব্রাশ দিয়ে গ্রিল পরিষ্কার করুন, একে ঢেকে রাখা কভার বা স্ক্রিন প্রটেক্টর সরিয়ে আবার পরীক্ষা করুন।"
+Tests › running a test,Tests › running a test,fixBiometrics,"Clean the sensor and your finger, re-enroll in Settings › Security, and test again.","সেন্সর ও আঙুল পরিষ্কার করুন, সেটিংস › নিরাপত্তা থেকে পুনরায় নিবন্ধন করে আবার পরীক্ষা করুন।"
+Tests › running a test,Tests › running a test,fixCamera,"Clean the lens and check nothing covers it. If the image stays blurry, the camera may need service.",লেন্স পরিষ্কার করুন এবং কিছু ঢেকে রেখেছে কি না দেখুন। এরপরও ছবি ঝাপসা থাকলে ক্যামেরা মেরামতের প্রয়োজন হতে পারে।
+Tests › running a test,Tests › running a test,fixCharging,"Try another cable and charger, and clean the port gently with a wooden toothpick.",অন্য কেবল ও চার্জার দিয়ে চেষ্টা করুন এবং কাঠের খিলাল দিয়ে আলতোভাবে পোর্ট পরিষ্কার করুন।
+Tests › running a test,Tests › running a test,fixConnectivity,"Turn it off and on in Quick Settings, restart the phone, and test again.","কুইক সেটিংস থেকে বন্ধ করে আবার চালু করুন, ফোন রিস্টার্ট করে আবার পরীক্ষা করুন।"
+Tests › running a test,Tests › running a test,fixConnector,Clean the port and try another device.,পোর্ট পরিষ্কার করে অন্য ডিভাইস দিয়ে চেষ্টা করুন।
+Tests › running a test,Tests › running a test,fixDisplay,Restart the phone and test again. Marks that stay usually mean the screen needs service.,ফোন রিস্টার্ট করে আবার পরীক্ষা করুন। দাগ থেকে গেলে সাধারণত স্ক্রিন মেরামতের প্রয়োজন হয়।
+Tests › running a test,Tests › running a test,fixHaptics,"Restart the phone and test again. If it still fails, the part may need service.",ফোন রিস্টার্ট করে আবার পরীক্ষা করুন। তবুও ব্যর্থ হলে যন্ত্রাংশটি মেরামতের প্রয়োজন হতে পারে।
+Tests › running a test,Tests › running a test,fixSensor,"Remove the case, restart the phone and test again.","কভার খুলে ফোন রিস্টার্ট করুন, তারপর আবার পরীক্ষা করুন।"
+Tests › running a test,Tests › running a test,fixStorage,Free up some space and test again.,কিছু জায়গা খালি করে আবার পরীক্ষা করুন।
+Tests › running a test,"Tests › running a test, Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nPermissionDenied,Permission not allowed,অনুমতি দেওয়া হয়নি
+Tests › running a test,"Tests › running a test, Tests › PDF report, Tools › Used phone check",statusFailed,Failed,ব্যর্থ
+Tests › running a test,"Tests › running a test, Tests › PDF report",statusNotRun,Not run,চালানো হয়নি
+Tests › running a test,"Tests › running a test, Tests › PDF report",statusPassed,Passed,উত্তীর্ণ
+Tests › running a test,"Tests › running a test, Tests › PDF report",statusSkipped,Skipped,বাদ দেওয়া হয়েছে
+Tests › running a test,Tests › running a test,testAgain,Test again,আবার পরীক্ষা করুন
+Tests › running a test,Tests › running a test,testingAutomatically,Testing…,পরীক্ষা চলছে…
+Tests › test screen frame,"Tests › test screen frame, Device › Sensors (live sheet), Device › category pages",no,No,না
+Tests › test screen frame,"Tests › test screen frame, Tests › System tests (buttons, vibration, Wi-Fi, GPS…), Tests › Display tests, Data usage",skip,Skip,এড়িয়ে যান
+Tests › test screen frame,"Tests › test screen frame, Tests › Display tests",skippedByYou,Skipped,বাদ দেওয়া হয়েছে
+Tests › test screen frame,"Tests › test screen frame, Device › Sensors (live sheet), Device › category pages",yes,Yes,হ্যাঁ
+Tools tab,"Tools tab, Device › Apps",appsTitle,Apps,অ্যাপ
+Tools tab,"Tools tab, Data usage",duTitle,Data usage,ডেটা ব্যবহার
+Tools tab,"Tools tab, Tools › Floating monitor",fmTitle,Floating monitor,ভাসমান মনিটর
+Tools tab,"Tools tab, Tools › IP lookup",ipTitle,IP lookup,আইপি অনুসন্ধান
+Tools tab,"Tools tab, Tools › Level, Compass, Sound, Light, Magnet",mtCompass,Compass,কম্পাস
+Tools tab,"Tools tab, Tools › Level, Compass, Sound, Light, Magnet",mtLevel,Bubble level,বাবল লেভেল
+Tools tab,"Tools tab, Tools › Level, Compass, Sound, Light, Magnet",mtLight,Light meter,আলো মিটার
+Tools tab,"Tools tab, Tools › Level, Compass, Sound, Light, Magnet",mtMagnet,Magnetic field,চৌম্বক ক্ষেত্র
+Tools tab,"Tools tab, Tools › Level, Compass, Sound, Light, Magnet",mtSound,Sound meter,শব্দ মিটার
+Tools tab,"Tools tab, Tools › Refresh rate & Touch response",rrTitle,Refresh rate test,রিফ্রেশ রেট পরীক্ষা
+Tools tab,"Tools tab, Screen time",stmTitle,Screen time,স্ক্রিন টাইম
+Tools tab,"Tools tab, Tools › CPU stress test",stTitle,CPU stress test,সিপিইউ চাপ পরীক্ষা
+Tools tab,Tools tab,toolsTitle,Tools,সরঞ্জাম
+Tools tab,"Tools tab, Tools › Refresh rate & Touch response",trTitle,Touch response test,স্পর্শ সাড়ার পরীক্ষা
+Tools tab,Tools tab,tsCheck,Phone check,ফোন যাচাই
+Tools tab,Tools tab,tsLiveStatus,Alerts & Live status,সতর্কবার্তা ও তাৎক্ষণিক অবস্থা
+Tools tab,Tools tab,tsMeasure,Measurement tools,পরিমাপের সরঞ্জাম
+Tools tab,Tools tab,tsMonitor,Live monitoring,তাৎক্ষণিক পর্যবেক্ষণ
+Tools tab,Tools tab,tsNetwork,Network,নেটওয়ার্ক
+Tools tab,Tools tab,tsUsage,Usage and battery,ব্যবহার ও ব্যাটারি
+Tools tab,Tools tab,tsWidgets,Widgets,উইজেট
+Tools tab,"Tools tab, Tools › Used phone check",upTitle,Used phone check,ব্যবহৃত ফোন যাচাই
+Tools tab,"Tools tab, Related tools (Home & Device pages), Home › Network › Wi-Fi meter, Navigation",wifiMeter,Wi-Fi signal meter,ওয়াই-ফাই সিগন্যাল মিটার
+Tools › CPU stress test,Tools › CPU stress test,stBatteryTemp,Battery temperature,ব্যাটারির তাপমাত্রা
+Tools › CPU stress test,Tools › CPU stress test,stCpuPeak,Highest processor temperature,প্রসেসরের সর্বোচ্চ তাপমাত্রা
+Tools › CPU stress test,Tools › CPU stress test,stDuration,Duration,সময়কাল
+Tools › CPU stress test,Tools › CPU stress test,stIntro,Runs every processor core at full speed and watches whether performance holds as the phone warms up.,"প্রসেসরের সব কোর পূর্ণ গতিতে চালিয়ে দেখা হয়, ফোন গরম হওয়ার সাথে সাথে কার্যক্ষমতা বজায় থাকে কি না।"
+Tools › CPU stress test,Tools › CPU stress test,stMinutes,"{count, plural, =1{1 minute} other{{count} minutes}}","{count, plural, other{{count} মিনিট}}"
+Tools › CPU stress test,Tools › CPU stress test,stPerfAxis,Performance (start = 100%),কার্যক্ষমতা (শুরু = ১০০%)
+Tools › CPU stress test,Tools › CPU stress test,stPerformance,Performance,কার্যক্ষমতা
+Tools › CPU stress test,Tools › CPU stress test,stRefusedBattery,"Battery is below 20%. Charge it first, or plug in the charger.",ব্যাটারি ২০%-এর নিচে। আগে চার্জ দিন অথবা চার্জার সংযুক্ত করুন।
+Tools › CPU stress test,Tools › CPU stress test,stRefusedHot,"The phone is already warm. Let it cool down for a few minutes, then try again.","ফোনটি ইতোমধ্যে গরম। কয়েক মিনিট ঠান্ডা হতে দিন, তারপর আবার চেষ্টা করুন।"
+Tools › CPU stress test,Tools › CPU stress test,stRetained,Performance at the end,শেষে কার্যক্ষমতা
+Tools › CPU stress test,Tools › CPU stress test,stRunning,"Running, {seconds} s left","চলছে, আর {seconds} সেকেন্ড বাকি"
+Tools › CPU stress test,Tools › CPU stress test,stSafety,"The phone will get warm. The test stops on its own if the battery reaches 45 °C, Android reports severe heat, the battery drops below 15%, or you leave this screen. Stop it any time.","ফোনটি গরম হবে। ব্যাটারি ৪৫ °C-এ পৌঁছালে, অ্যান্ড্রয়েড তীব্র তাপ শনাক্ত করলে, ব্যাটারি ১৫%-এর নিচে নামলে অথবা আপনি এই স্ক্রিন ছেড়ে গেলে পরীক্ষাটি স্বয়ংক্রিয়ভাবে বন্ধ হবে। যেকোনো সময় আপনি নিজেও বন্ধ করতে পারবেন।"
+Tools › CPU stress test,Tools › CPU stress test,stSeconds,{seconds} s,{seconds} সেকেন্ড
+Tools › CPU stress test,Tools › CPU stress test,stSlight,Slows down a little when hot,গরম হলে গতি সামান্য কমে
+Tools › CPU stress test,Tools › CPU stress test,stSlightBody,The phone eased off to stay cool. This is normal for most phones.,তাপ নিয়ন্ত্রণে রাখতে ফোনটি গতি কিছুটা কমিয়েছে। অধিকাংশ ফোনে এটি স্বাভাবিক।
+Tools › CPU stress test,Tools › CPU stress test,stStart,Start test,পরীক্ষা শুরু করুন
+Tools › CPU stress test,Tools › CPU stress test,stSteady,Stays fast under load,চাপের মধ্যেও গতি বজায় থাকে
+Tools › CPU stress test,Tools › CPU stress test,stSteadyBody,Performance held steady as the phone warmed up.,ফোন গরম হওয়ার সময়ও কার্যক্ষমতা স্থির ছিল।
+Tools › CPU stress test,Tools › CPU stress test,stStop,Stop,থামান
+Tools › CPU stress test,Tools › CPU stress test,stStoppedBattery,Stopped early: the battery is low.,আগেই বন্ধ করা হয়েছে: ব্যাটারি কম।
+Tools › CPU stress test,Tools › CPU stress test,stStoppedError,Stopped: readings weren't available.,বন্ধ হয়েছে: পরিমাপ পাওয়া যায়নি।
+Tools › CPU stress test,Tools › CPU stress test,stStoppedHot,Stopped early to protect the phone: it got too warm.,ফোনের সুরক্ষায় আগেই বন্ধ করা হয়েছে: অতিরিক্ত গরম হয়ে গিয়েছিল।
+Tools › CPU stress test,Tools › CPU stress test,stStoppedLeft,Stopped because the app went to the background.,অ্যাপটি ব্যাকগ্রাউন্ডে যাওয়ায় বন্ধ হয়েছে।
+Tools › CPU stress test,Tools › CPU stress test,stTempAxis,Battery temperature,ব্যাটারির তাপমাত্রা
+Tools › CPU stress test,Tools › CPU stress test,stThrottles,Slows down a lot when hot,গরম হলে গতি অনেক কমে যায়
+Tools › CPU stress test,Tools › CPU stress test,stThrottlesBody,"Performance dropped noticeably as it warmed up. Long games or video calls may stutter, especially in a case or while charging.","গরম হওয়ার সাথে সাথে কার্যক্ষমতা উল্লেখযোগ্যভাবে কমে গেছে। দীর্ঘ সময় গেম খেলা বা ভিডিও কলে ধীরগতি দেখা দিতে পারে, বিশেষত কভার লাগানো থাকলে বা চার্জের সময়।"
+Tools › CPU stress test,Tools › CPU stress test,stTooShort,Not enough data,যথেষ্ট তথ্য নেই
+Tools › CPU stress test,Tools › CPU stress test,stTooShortBody,The test needs at least 30 seconds to give a result.,ফলাফল দিতে পরীক্ষাটি অন্তত ৩০ সেকেন্ড চলা প্রয়োজন।
+Tools › Floating monitor,Tools › Floating monitor,fmBody,A small box over other apps with the values you choose. Drag it anywhere on the screen.,অন্য অ্যাপের ওপর একটি ছোট বাক্সে আপনার বেছে নেওয়া মানগুলো দেখায়। স্ক্রিনের যেকোনো জায়গায় টেনে সরাতে পারবেন।
+Tools › Floating monitor,Tools › Floating monitor,fmCurrent,Battery current,ব্যাটারির বিদ্যুৎপ্রবাহ
+Tools › Floating monitor,Tools › Floating monitor,fmDark,Dark box,গাঢ় বাক্স
+Tools › Floating monitor,Tools › Floating monitor,fmFps,FPS,FPS
+Tools › Floating monitor,Tools › Floating monitor,fmFpsNote,"FPS is how many frames the screen draws each second. Android doesn't let apps read another app's own frame rate, so a game can run slower than the number shown.","FPS হলো স্ক্রিন প্রতি সেকেন্ডে কতটি ফ্রেম আঁকে। অ্যান্ড্রয়েড অন্য অ্যাপের নিজস্ব ফ্রেম রেট জানতে দেয় না, তাই কোনো গেম দেখানো সংখ্যার চেয়ে কম গতিতে চলতে পারে।"
+Tools › Floating monitor,Tools › Floating monitor,fmItems,Values to show,যে মানগুলো দেখাবে
+Tools › Floating monitor,Tools › Floating monitor,fmNotifNote,"While the box shows, the live status notification stays in the notification panel: Android requires it for apps that keep running.",বাক্সটি দেখানোর সময় তাৎক্ষণিক অবস্থার বিজ্ঞপ্তিও প্যানেলে থাকবে: চালু থাকা অ্যাপের জন্য অ্যান্ড্রয়েড এটি বাধ্যতামূলক করে।
+Tools › Floating monitor,Tools › Floating monitor,fmOpacity,Background opacity,পটভূমির অস্বচ্ছতা
+Tools › Floating monitor,Tools › Floating monitor,fmOpacityValue,{percent}%,{percent}%
+Tools › Floating monitor,Tools › Floating monitor,fmRamFree,Free RAM,খালি র‍্যাম
+Tools › Floating monitor,Tools › Floating monitor,fmShow,Show over other apps,অন্য অ্যাপের ওপর দেখান
+Tools › IP lookup,"Tools › IP lookup, Home › live pages (CPU, Battery, Network, Thermal, Memory)",details,Details,বিস্তারিত
+Tools › IP lookup,Tools › IP lookup,ipAgain,Look up again,আবার অনুসন্ধান করুন
+Tools › IP lookup,Tools › IP lookup,ipFailed,Couldn't reach the lookup service. Check the internet connection and try again.,অনুসন্ধান সেবায় সংযোগ করা যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।
+Tools › IP lookup,Tools › IP lookup,ipIsp,Internet provider,ইন্টারনেট সেবাদাতা
+Tools › IP lookup,Tools › IP lookup,ipLocal,This phone on the network,নেটওয়ার্কে এই ফোন
+Tools › IP lookup,Tools › IP lookup,ipLookUp,Look up,অনুসন্ধান করুন
+Tools › IP lookup,Tools › IP lookup,ipNote,"Look up asks a lookup service where your public IP address is registered: {host}, trying the next only if one doesn't answer. That service sees your IP address, as every website you visit does; SystemX sends nothing else and connects nowhere until you tap. The location is the internet provider's, not your exact position.","অনুসন্ধান করলে একটি সেবাকে জিজ্ঞেস করা হয় আপনার পাবলিক আইপি ঠিকানা কোথায় নিবন্ধিত: {host}; একটি উত্তর না দিলে পরেরটি চেষ্টা করা হয়। যেকোনো ওয়েবসাইটের মতোই সেই সেবা আপনার আইপি ঠিকানা দেখতে পায়; SystemX এর বাইরে কিছু পাঠায় না এবং আপনি ট্যাপ না করা পর্যন্ত কোথাও সংযোগ করে না। অবস্থানটি ইন্টারনেট সেবাদাতার, আপনার সুনির্দিষ্ট অবস্থান নয়।"
+Tools › IP lookup,Tools › IP lookup,ipPublic,Public IP address,পাবলিক আইপি ঠিকানা
+Tools › IP lookup,Tools › IP lookup,ipRateLimited,The lookup service is busy right now. Try again in a few minutes.,অনুসন্ধান সেবাটি এখন ব্যস্ত। কয়েক মিনিট পর আবার চেষ্টা করুন।
+Tools › IP lookup,Tools › IP lookup,ipSource,Answered by,উত্তর দিয়েছে
+Tools › IP lookup,"Tools › IP lookup, Device › category pages",specDns,DNS servers,DNS সার্ভার
+Tools › IP lookup,"Tools › IP lookup, Device › category pages",specGateway,Gateway,গেটওয়ে
+Tools › IP lookup,"Tools › IP lookup, Device › category pages",specIpv4,IPv4 address,IPv4 ঠিকানা
+Tools › IP lookup,"Tools › IP lookup, Device › category pages",specIpv6,IPv6 address,IPv6 ঠিকানা
+Tools › IP lookup,"Tools › IP lookup, Device › category pages",specTimezone,Time zone,টাইম জোন
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",lightBright,Bright,উজ্জ্বল
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",lightDark,Dark,অন্ধকার
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",lightDim,Dim,স্বল্প আলো
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",lightIndoor,Indoor light,ঘরের আলো
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",lightSun,Direct sunlight,সরাসরি সূর্যালোক
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtCompassCalibrate,"If the heading jumps, move the phone in a figure 8 a few times.",দিক লাফালাফি করলে ফোনটি কয়েকবার ইংরেজি ৮-এর মতো করে ঘোরান।
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtCompassHint,"Hold the phone flat, away from magnets and metal. Shows magnetic north.","ফোন সমতলভাবে ধরুন, চুম্বক ও ধাতব বস্তু থেকে দূরে। চৌম্বক উত্তর দিক দেখায়।"
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtLevelHint,Lay the phone on the surface. Centered and green means level.,ফোনটি তলের ওপর রাখুন। মাঝখানে ও সবুজ হলে তলটি সমতল।
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtLevelOk,Level,সমতল
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtLightHint,The light sensor is near the top of the screen; point that edge at the light.,আলোক সেন্সর স্ক্রিনের ওপরের দিকে থাকে; সেই প্রান্তটি আলোর দিকে ধরুন।
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtMagnetHigh,Magnet or metal nearby,কাছে চুম্বক বা ধাতু আছে
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtMagnetHint,Earth's field reads about 25 to 65 µT. Much higher means a magnet or metal is close; move the top of the phone over it to find it.,পৃথিবীর চৌম্বক ক্ষেত্র সাধারণত ২৫ থেকে ৬৫ µT। এর চেয়ে অনেক বেশি হলে কাছে চুম্বক বা ধাতু আছে; খুঁজতে ফোনের ওপরের অংশ সেটির ওপর দিয়ে সরান।
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtMagnetNormal,Normal (Earth's field),স্বাভাবিক (পৃথিবীর চৌম্বক ক্ষেত্র)
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtNoMic,The sound meter needs the microphone. Allow it to start.,শব্দ মিটারের জন্য মাইক্রোফোনের অনুমতি প্রয়োজন। শুরু করতে অনুমতি দিন।
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtNoSensor,This phone doesn't have the sensor this tool needs.,এই ফোনে এই সরঞ্জামের জন্য প্রয়োজনীয় সেন্সর নেই।
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtReset,Reset,রিসেট
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtSoundAvg,Average {db} dB,গড় {db} dB
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtSoundHint,"Approximate level from the microphone. Phone microphones aren't calibrated, so treat it as a guide, not a measurement.","মাইক্রোফোন থেকে আনুমানিক শব্দের মাত্রা। ফোনের মাইক্রোফোন ক্যালিব্রেট করা নয়, তাই এটিকে নির্দেশিকা হিসেবে নিন, নির্ভুল পরিমাপ হিসেবে নয়।"
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtSoundMax,Highest {db} dB,সর্বোচ্চ {db} dB
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",mtStart,Start,শুরু করুন
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",soundLoud,Loud,উচ্চ
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",soundModerate,Conversation,কথোপকথন
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",soundQuiet,Quiet,নীরব
+"Tools › Level, Compass, Sound, Light, Magnet","Tools › Level, Compass, Sound, Light, Magnet",soundVeryLoud,Very loud,অত্যন্ত উচ্চ
+Tools › Monitor,Tools › Monitor,monitorBattery,Battery current,ব্যাটারির বিদ্যুৎপ্রবাহ
+Tools › Monitor,Tools › Monitor,monitorBody,Live charts for every part of your phone. Drag across a chart to read earlier values.,ফোনের প্রতিটি অংশের তাৎক্ষণিক চার্ট। আগের মান দেখতে চার্টের ওপর আঙুল টেনে নিন।
+Tools › Monitor,Tools › Monitor,monitorCpu,Processor clock,প্রসেসর ক্লক
+Tools › Monitor,Tools › Monitor,monitorNet,Network speed,নেটওয়ার্কের গতি
+Tools › Monitor,Tools › Monitor,monitorTemp,Temperature,তাপমাত্রা
+Tools › Monitor,"Tools › Monitor, Tools tab",monitorTitle,Monitor,পর্যবেক্ষণ
+Tools › Monitor,"Tools › Monitor, Home › live pages (CPU, Battery, Network, Thermal, Memory)",pause,Pause,বিরতি দিন
+Tools › Monitor,"Tools › Monitor, Home › live pages (CPU, Battery, Network, Thermal, Memory), Home › live pages",paused,Paused,বিরতিতে
+Tools › Monitor,"Tools › Monitor, Home › live pages (CPU, Battery, Network, Thermal, Memory)",resume,Resume,আবার চালু করুন
+Tools › Refresh rate & Touch response,Tools › Refresh rate & Touch response,rrIntro,Counts how many times per second the screen redraws while the bar moves. SystemX asks for the display's fastest mode first.,বারটি চলার সময় স্ক্রিন প্রতি সেকেন্ডে কতবার রিফ্রেশ হয় তা গণনা করে। SystemX প্রথমে ডিসপ্লের সর্বোচ্চ গতির মোড চালু করার অনুরোধ করে।
+Tools › Refresh rate & Touch response,Tools › Refresh rate & Touch response,rrLower,"Lower than the {max} Hz the display supports. Battery saver, adaptive refresh or the phone's settings may be limiting it.","ডিসপ্লের সমর্থিত {max} Hz-এর চেয়ে কম। ব্যাটারি সেভার, অ্যাডাপ্টিভ রিফ্রেশ বা ফোনের সেটিংস এটি সীমিত করে থাকতে পারে।"
+Tools › Refresh rate & Touch response,Tools › Refresh rate & Touch response,rrMatches,Matches what the display supports.,ডিসপ্লের সমর্থিত মানের সাথে মিলেছে।
+Tools › Refresh rate & Touch response,Tools › Refresh rate & Touch response,rrMeasured,Measured refresh rate,পরিমাপকৃত রিফ্রেশ রেট
+Tools › Refresh rate & Touch response,Tools › Refresh rate & Touch response,rrMeasuring,Measuring…,পরিমাপ করা হচ্ছে…
+Tools › Refresh rate & Touch response,Tools › Refresh rate & Touch response,rrReported,Highest rate the display reports,ডিসপ্লের জানানো সর্বোচ্চ রেট
+Tools › Refresh rate & Touch response,Tools › Refresh rate & Touch response,rrStart,Measure,পরিমাপ করুন
+Tools › Refresh rate & Touch response,"Tools › Refresh rate & Touch response, Tools › CPU stress test",stAgain,Run again,আবার চালান
+Tools › Refresh rate & Touch response,Tools › Refresh rate & Touch response,trBest,Highest,সর্বোচ্চ
+Tools › Refresh rate & Touch response,Tools › Refresh rate & Touch response,trDraw,Draw here,এখানে আঁকুন
+Tools › Refresh rate & Touch response,Tools › Refresh rate & Touch response,trIntro,Move a finger around the box below without lifting it.,আঙুল না তুলে নিচের ঘরের মধ্যে আঙুল ঘোরান।
+Tools › Refresh rate & Touch response,Tools › Refresh rate & Touch response,trNote,"This is the rate apps receive touch positions. The ""touch sampling rate"" in phone ads can be higher, as some of it is used inside Android.","এটি সেই হার, যে হারে অ্যাপ স্পর্শের অবস্থান পায়। ফোনের বিজ্ঞাপনে উল্লিখিত ""টাচ স্যাম্পলিং রেট"" এর চেয়ে বেশি হতে পারে, কারণ এর একটি অংশ অ্যান্ড্রয়েডের ভেতরেই ব্যবহৃত হয়।"
+Tools › Refresh rate & Touch response,Tools › Refresh rate & Touch response,trNow,Touch rate,স্পর্শের হার
+Tools › Refresh rate & Touch response,Tools › Refresh rate & Touch response,trScreenHz,This phone's screen refreshes up to {hz} Hz. That's a separate number: the touch rate can be higher or lower.,এই ফোনের স্ক্রিন সর্বোচ্চ {hz} Hz-এ রিফ্রেশ হয়। এটি আলাদা সংখ্যা: টাচ রেট এর চেয়ে বেশি বা কম হতে পারে।
+Tools › Used phone check,"Tools › Used phone check, Device › category pages",ageDays,"{count, plural, =1{1 day} other{{count} days}}","{count, plural, other{{count} দিন}}"
+Tools › Used phone check,"Tools › Used phone check, Device › category pages",ageMonths,"{count, plural, =1{1 month} other{{count} months}}","{count, plural, other{{count} মাস}}"
+Tools › Used phone check,"Tools › Used phone check, Device › category pages",ageYears,"{count, plural, =1{1 year} other{{count} years}}","{count, plural, other{{count} বছর}}"
+Tools › Used phone check,Tools › Used phone check,bcAccounts,Seller's accounts removed,বিক্রেতার অ্যাকাউন্ট সরানো হয়েছে
+Tools › Used phone check,Tools › Used phone check,bcAccountsBody,Google and Samsung accounts are signed out and Find My Device is turned off; otherwise the phone may lock after a reset.,Google ও Samsung অ্যাকাউন্ট থেকে সাইন আউট করা হয়েছে এবং Find My Device বন্ধ আছে; অন্যথায় রিসেটের পর ফোনটি লক হয়ে যেতে পারে।
+Tools › Used phone check,Tools › Used phone check,bcActionAccounts,Open accounts,অ্যাকাউন্ট খুলুন
+Tools › Used phone check,Tools › Used phone check,bcActionImei,Show IMEI,IMEI দেখুন
+Tools › Used phone check,Tools › Used phone check,bcBody,No physical damage,কোনো বাহ্যিক ক্ষতি নেই
+Tools › Used phone check,Tools › Used phone check,bcBodyBody,"Inspect the frame, screen, back glass, camera lenses, buttons, ports and SIM tray for cracks, dents or signs of opening.","ফ্রেম, স্ক্রিন, পেছনের কাচ, ক্যামেরার লেন্স, বোতাম, পোর্ট ও সিম ট্রেতে ফাটল, টোল বা খোলার চিহ্ন আছে কি না দেখুন।"
+Tools › Used phone check,Tools › Used phone check,bcCharger,Charges with your charger,আপনার চার্জারে চার্জ হয়
+Tools › Used phone check,Tools › Used phone check,bcChargerBody,Connect your own charger and cable; the phone should show it is charging within a few seconds.,নিজের চার্জার ও কেবল সংযুক্ত করুন; কয়েক সেকেন্ডের মধ্যে ফোনে চার্জ হচ্ছে দেখানোর কথা।
+Tools › Used phone check,Tools › Used phone check,bcImei,IMEI matches the box,IMEI বাক্সের সাথে মেলে
+Tools › Used phone check,Tools › Used phone check,bcImeiBody,Dial *#06# and compare the number with the box and the receipt.,*#06# ডায়াল করে নম্বরটি বাক্স ও রসিদের সাথে মিলিয়ে দেখুন।
+Tools › Used phone check,Tools › Used phone check,bcPaperwork,Box and receipt provided,বাক্স ও রসিদ প্রদান করা হয়েছে
+Tools › Used phone check,Tools › Used phone check,bcPaperworkBody,The original box and receipt help show the phone is legitimately owned and may be needed for warranty repairs.,আসল বাক্স ও রসিদ ফোনটির বৈধ মালিকানা প্রমাণে সহায়তা করে এবং ওয়ারেন্টির আওতায় মেরামতের জন্য প্রয়োজন হতে পারে।
+Tools › Used phone check,Tools › Used phone check,bcReset,Factory reset after purchase,কেনার পর ফ্যাক্টরি রিসেট
+Tools › Used phone check,Tools › Used phone check,bcResetBody,"After paying, reset the phone yourself so that no previous data or accounts remain.","মূল্য পরিশোধের পর নিজে ফোনটি রিসেট করুন, যাতে আগের কোনো তথ্য বা অ্যাকাউন্ট না থাকে।"
+Tools › Used phone check,Tools › Used phone check,bcSim,Works with your SIM,আপনার সিমে কাজ করে
+Tools › Used phone check,Tools › Used phone check,bcSimBody,"Insert your SIM card, make a short call and check that mobile data connects.",আপনার সিম কার্ড প্রবেশ করিয়ে একটি সংক্ষিপ্ত কল করুন এবং মোবাইল ডেটা সংযুক্ত হয় কি না দেখুন।
+Tools › Used phone check,"Tools › Used phone check, Device › category pages",monthsOld,"{months, plural, =0{This month} =1{1 month old} other{{months} months old}}","{months, plural, =0{চলতি মাসের} other{{months} মাস পুরোনো}}"
+Tools › Used phone check,"Tools › Used phone check, Device › category pages",specHealth,Health,স্বাস্থ্য
+Tools › Used phone check,"Tools › Used phone check, Device › category pages",specManufactured,Manufactured date,তৈরির তারিখ
+Tools › Used phone check,"Tools › Used phone check, Device › category pages",specModel,Model number,মডেল নম্বর
+Tools › Used phone check,"Tools › Used phone check, Device › category pages",specSetupDate,First set up,প্রথম সেটআপ
+Tools › Used phone check,"Tools › Used phone check, Device › category pages",specWarranty,Knox warranty,Knox ওয়ারেন্টি
+Tools › Used phone check,"Tools › Used phone check, Home › live pages (CPU, Battery, Network, Thermal, Memory), Device › category pages",unknown,Unknown,অজানা
+Tools › Used phone check,Tools › Used phone check,upAllClear,All clear,সব ঠিক আছে
+Tools › Used phone check,Tools › Used phone check,upBeenUsed,Has been used,ব্যবহৃত হয়েছে
+Tools › Used phone check,Tools › Used phone check,upBootloader,Bootloader,বুটলোডার
+Tools › Used phone check,Tools › Used phone check,upBootloaderBad,Unlocked: unofficial software can be installed. Ask why.,আনলক করা: অনানুষ্ঠানিক সফটওয়্যার ইনস্টল করা সম্ভব। কারণ জানতে চান।
+Tools › Used phone check,Tools › Used phone check,upBootloaderOk,Locked (as shipped),লক করা (কারখানা থেকে যেমন এসেছে)
+Tools › Used phone check,Tools › Used phone check,upCantTell,Can't tell for sure,নিশ্চিতভাবে বলা যাচ্ছে না
+Tools › Used phone check,Tools › Used phone check,upCapacity,About {pct}% of the original capacity,মূল ধারণক্ষমতার প্রায় {pct}%
+Tools › Used phone check,Tools › Used phone check,upCertChecklist,Buyer's checklist,Buyer's checklist
+Tools › Used phone check,Tools › Used phone check,upCertConfirmed,Confirmed by buyer,Confirmed by buyer
+Tools › Used phone check,Tools › Used phone check,upCertificate,Create report (PDF),প্রতিবেদন তৈরি করুন (PDF)
+Tools › Used phone check,Tools › Used phone check,upCertNotConfirmed,Not confirmed,Not confirmed
+Tools › Used phone check,Tools › Used phone check,upCertNote,"This report was generated on the device by SystemX and reflects its condition at the time shown. Results are based on information reported by the phone's software and on tests performed by the user. SystemX cannot detect every fault or verify ownership, network lock, IMEI blacklist status, water damage, internal repairs or replaced parts, and accepts no responsibility for purchase decisions.","This report was generated on the device by SystemX and reflects its condition at the time shown. Results are based on information reported by the phone's software and on tests performed by the user. SystemX cannot detect every fault or verify ownership, network lock, IMEI blacklist status, water damage, internal repairs or replaced parts, and accepts no responsibility for purchase decisions."
+Tools › Used phone check,Tools › Used phone check,upCertTitle,Used phone report,Used phone report
+Tools › Used phone check,Tools › Used phone check,upCheckFirst,Check these before buying,কেনার আগে এগুলো যাচাই করুন
+Tools › Used phone check,Tools › Used phone check,upCheckFirstBody,"No faults were found, but some items deserve a closer look before you buy.","কোনো ত্রুটি পাওয়া যায়নি, তবে কেনার আগে কয়েকটি বিষয় আরও ভালোভাবে দেখে নেওয়া উচিত।"
+Tools › Used phone check,Tools › Used phone check,upChecklistBody,Confirm these points in person before you pay. Ticked items are included in the report.,মূল্য পরিশোধের আগে এই বিষয়গুলো সরাসরি নিশ্চিত করুন। টিক দেওয়া বিষয়গুলো প্রতিবেদনে অন্তর্ভুক্ত হবে।
+Tools › Used phone check,Tools › Used phone check,upChecklistProgress,{done} of {total} confirmed,{total}টির মধ্যে {done}টি নিশ্চিত
+Tools › Used phone check,Tools › Used phone check,upChecklistTitle,Buyer's checklist,ক্রেতার যাচাই-তালিকা
+Tools › Used phone check,Tools › Used phone check,upChecksPassed,{passed} of {total} checks passed,{total}টির মধ্যে {passed}টি যাচাইয়ে উত্তীর্ণ
+Tools › Used phone check,Tools › Used phone check,upClean,No problems found,কোনো সমস্যা পাওয়া যায়নি
+Tools › Used phone check,Tools › Used phone check,upCleanBody,All checks passed. Complete the buyer's checklist before you pay.,ফোনটি সকল যাচাইয়ে উত্তীর্ণ হয়েছে। মূল্য পরিশোধের আগে ক্রেতার যাচাই-তালিকা সম্পূর্ণ করুন।
+Tools › Used phone check,Tools › Used phone check,upCyclesDetail,{count} full charges so far. A new phone shows close to 0.,এখন পর্যন্ত {count} বার পূর্ণ চার্জ হয়েছে। নতুন ফোনে এটি প্রায় ০ থাকে।
+Tools › Used phone check,Tools › Used phone check,upDisclaimer,"Results are based on information reported by the phone's software and on the tests you perform. SystemX cannot detect every fault or verify ownership, network lock, IMEI blacklist status, water damage, internal repairs or replaced parts. Use it together with a physical inspection. SystemX is not responsible for purchase decisions.","ফলাফল ফোনের সফটওয়্যার থেকে প্রাপ্ত তথ্য এবং আপনার সম্পন্ন করা পরীক্ষার ওপর ভিত্তি করে তৈরি। SystemX সকল ত্রুটি শনাক্ত করতে পারে না এবং মালিকানা, নেটওয়ার্ক লক, IMEI কালো তালিকাভুক্তি, পানিতে ক্ষতি, অভ্যন্তরীণ মেরামত বা পরিবর্তিত যন্ত্রাংশ যাচাই করতে পারে না। সরাসরি পরিদর্শনের পাশাপাশি এটি ব্যবহার করুন। ক্রয়ের সিদ্ধান্তের জন্য SystemX দায়ী নয়।"
+Tools › Used phone check,Tools › Used phone check,upDisclaimerTitle,About this assessment,এই মূল্যায়ন সম্পর্কে
+Tools › Used phone check,Tools › Used phone check,upGroupBattery,Battery,ব্যাটারি
+Tools › Used phone check,Tools › Used phone check,upGroupHardware,Hardware,হার্ডওয়্যার
+Tools › Used phone check,Tools › Used phone check,upGroupSoftware,Software,সফটওয়্যার
+Tools › Used phone check,Tools › Used phone check,upGroupUsage,New or used?,নতুন না ব্যবহৃত?
+Tools › Used phone check,Tools › Used phone check,upHardwareDoneAt,"Completed at {time}, {passed} of {total} passed","{time}-এ সম্পন্ন, {total}টির মধ্যে {passed}টি উত্তীর্ণ"
+Tools › Used phone check,Tools › Used phone check,upHardwareNone,"Tests the screen, touch, speakers, microphone, cameras, sensors, connectivity and charging. Takes about 6 minutes; each step is explained.","স্ক্রিন, স্পর্শ, স্পিকার, মাইক্রোফোন, ক্যামেরা, সেন্সর, সংযোগ ও চার্জিং পরীক্ষা করে। প্রায় ৬ মিনিট সময় লাগে; প্রতিটি ধাপ ব্যাখ্যা করা হয়।"
+Tools › Used phone check,Tools › Used phone check,upHardwareTitle,Hardware checkup,হার্ডওয়্যার পরীক্ষা
+Tools › Used phone check,Tools › Used phone check,upHealthBad,Android reports a battery fault,অ্যান্ড্রয়েড ব্যাটারিতে ত্রুটি জানাচ্ছে
+Tools › Used phone check,Tools › Used phone check,upHealthOk,Good,ভালো
+Tools › Used phone check,Tools › Used phone check,upIdentityBody,Compare these details with the listing and the box. They are read from the phone itself.,এই তথ্যগুলো বিজ্ঞাপন ও বাক্সের তথ্যের সাথে মিলিয়ে নিন। এগুলো সরাসরি ফোন থেকে নেওয়া।
+Tools › Used phone check,Tools › Used phone check,upIdentityTitle,Device identity,ডিভাইসের পরিচয়
+Tools › Used phone check,Tools › Used phone check,upIncomplete,Run the hardware checkup to finish,সম্পূর্ণ করতে হার্ডওয়্যার পরীক্ষা চালান
+Tools › Used phone check,Tools › Used phone check,upIncompleteBody,"Software and battery checks are complete. Run the hardware checkup to test the screen, speakers, cameras, sensors and more.","সফটওয়্যার ও ব্যাটারি যাচাই সম্পন্ন হয়েছে। স্ক্রিন, স্পিকার, ক্যামেরা, সেন্সরসহ অন্যান্য অংশ পরীক্ষা করতে হার্ডওয়্যার পরীক্ষা চালান।"
+Tools › Used phone check,Tools › Used phone check,upIntro,"This assessment helps you evaluate a pre-owned phone before purchase. It reviews software integrity and battery condition, guides you through a hardware checkup, and lists the points to confirm with the seller.","কেনার আগে ব্যবহৃত ফোন মূল্যায়নে এই যাচাই সহায়তা করে। এটি সফটওয়্যারের অখণ্ডতা ও ব্যাটারির অবস্থা পর্যালোচনা করে, হার্ডওয়্যার পরীক্ষায় ধাপে ধাপে নির্দেশনা দেয় এবং বিক্রেতার সাথে যে বিষয়গুলো নিশ্চিত করা প্রয়োজন তার তালিকা দেয়।"
+Tools › Used phone check,Tools › Used phone check,upIssues,"{count, plural, =1{1 issue} other{{count} issues}}","{count, plural, other{{count}টি সমস্যা}}"
+Tools › Used phone check,Tools › Used phone check,upKnoxBad,Void (0x1): unofficial software was installed at some point. Samsung Pay and Secure Folder won't work.,বাতিল (0x1): কোনো এক সময় অনানুষ্ঠানিক সফটওয়্যার ইনস্টল করা হয়েছিল। Samsung Pay ও Secure Folder কাজ করবে না।
+Tools › Used phone check,Tools › Used phone check,upKnoxOk,Intact (0x0),অক্ষত (0x0)
+Tools › Used phone check,Tools › Used phone check,upLooksNew,Looks new,নতুন মনে হচ্ছে
+Tools › Used phone check,Tools › Used phone check,upMadeDetail,"{date} ({ago} ago). The date the phone was built, not sold.","{date} ({ago} আগে)। এটি ফোন তৈরির তারিখ, বিক্রির নয়।"
+Tools › Used phone check,Tools › Used phone check,upNewNote,"A factory reset clears the setup date, so no app can be 100% sure a phone is new. The real activation date is kept by the maker: check it with the phone's IMEI (on Samsung, in Samsung Members).","ফ্যাক্টরি রিসেট করলে সেটআপের তারিখ মুছে যায়, তাই কোনো অ্যাপই শতভাগ নিশ্চিত হতে পারে না যে ফোনটি নতুন। প্রকৃত অ্যাক্টিভেশনের তারিখ নির্মাতার কাছে থাকে: ফোনের IMEI দিয়ে তা যাচাই করুন (Samsung-এ Samsung Members অ্যাপে)।"
+Tools › Used phone check,Tools › Used phone check,upNotRun,Not run yet,এখনো চালানো হয়নি
+Tools › Used phone check,Tools › Used phone check,upProblems,Problems found,সমস্যা পাওয়া গেছে
+Tools › Used phone check,Tools › Used phone check,upProblemsBody,One or more checks found a fault. Review each item below and discuss it with the seller.,এক বা একাধিক যাচাইয়ে ত্রুটি পাওয়া গেছে। নিচের প্রতিটি বিষয় পর্যালোচনা করুন এবং বিক্রেতার সাথে আলোচনা করুন।
+Tools › Used phone check,Tools › Used phone check,upRam,RAM,র‍্যাম
+Tools › Used phone check,Tools › Used phone check,upRegion,Sales region,বিক্রয় অঞ্চল
+Tools › Used phone check,Tools › Used phone check,upResults,Results,ফলাফল
+Tools › Used phone check,Tools › Used phone check,upRoot,Root access,রুট অ্যাক্সেস
+Tools › Used phone check,Tools › Used phone check,upRootBad,Detected: the system has been modified. Banking apps may refuse to work and updates may fail.,শনাক্ত হয়েছে: সিস্টেম পরিবর্তন করা হয়েছে। ব্যাংকিং অ্যাপ কাজ না-ও করতে পারে এবং আপডেট ব্যর্থ হতে পারে।
+Tools › Used phone check,Tools › Used phone check,upRootOk,Not detected,শনাক্ত হয়নি
+Tools › Used phone check,Tools › Used phone check,upRunAgain,Run again,আবার চালান
+Tools › Used phone check,Tools › Used phone check,upRunCheckup,Run hardware checkup,হার্ডওয়্যার পরীক্ষা শুরু করুন
+Tools › Used phone check,Tools › Used phone check,upSetupDetail,{date} ({ago} ago). A new phone shows today's date once it's set up.,{date} ({ago} আগে)। নতুন ফোন সেটআপ করার পর আজকের তারিখ দেখায়।
+Tools › Used phone check,Tools › Used phone check,upStepChecklist,Buyer's checklist,ক্রেতার যাচাই-তালিকা
+Tools › Used phone check,Tools › Used phone check,upStepDevice,Device checks,ডিভাইস যাচাই
+Tools › Used phone check,Tools › Used phone check,upStepHardware,Hardware checkup,হার্ডওয়্যার পরীক্ষা
+Tools › Used phone check,Tools › Used phone check,upStorage,Storage,স্টোরেজ
+Tools › Used phone check,Tools › Used phone check,upTests,Hardware tests,হার্ডওয়্যার পরীক্ষা
+Tools › Used phone check,Tools › Used phone check,upToReview,"{count, plural, =1{1 to review} other{{count} to review}}","{count, plural, other{{count}টি বিষয় পর্যালোচনা প্রয়োজন}}"
+Tools › Used phone check,Tools › Used phone check,upVerifiedBoot,Verified boot,যাচাইকৃত বুট (Verified boot)
+Tools › Used phone check,Tools › Used phone check,upVerifiedBootBad,{state}: the software isn't fully the maker's own,{state}: সফটওয়্যার পুরোপুরি নির্মাতার নিজস্ব নয়
+Tools › Used phone check,Tools › Used phone check,upVerifiedBootOk,Green: the software is the maker's own,সবুজ: সফটওয়্যারটি নির্মাতার নিজস্ব
+Tools › Used phone check,"Tools › Used phone check, Device › category pages",warrantyVoid,Void (0x1),বাতিল (0x1)
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgAdd,Add,যোগ করুন
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgBody,"See battery and temperature, or jump straight to a tool, without opening the app first.","অ্যাপ না খুলেই ব্যাটারি ও তাপমাত্রা দেখুন, বা সরাসরি কোনো টুলে যান।"
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgManualShortcut,Your launcher can't add shortcuts from here. Touch and hold the SystemX icon instead to see its shortcuts.,আপনার লঞ্চার এখান থেকে শর্টকাট যোগ করতে পারে না। এর বদলে SystemX আইকনটি চেপে ধরে শর্টকাটগুলো দেখুন।
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgManualTile,"Swipe down twice from the top, tap the pencil (edit) icon, then drag the SystemX tile into place.","ওপর থেকে দুবার নিচে সোয়াইপ করুন, পেনসিল (সম্পাদনা) আইকনে ট্যাপ করুন, তারপর SystemX টাইলটি টেনে জায়গামতো রাখুন।"
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgManualWidget,"Your launcher can't add it from here. Touch and hold an empty spot on the home screen, tap Widgets, then find SystemX.","আপনার লঞ্চার এখান থেকে যোগ করতে পারে না। হোম স্ক্রিনের ফাঁকা জায়গায় চেপে ধরুন, উইজেট ট্যাপ করুন, তারপর SystemX খুঁজুন।"
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgMedium,Dashboard widget,ড্যাশবোর্ড উইজেট
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgMediumBody,"Battery, temperature, memory and free storage, 2 × 1.","ব্যাটারি, তাপমাত্রা, মেমরি ও খালি স্টোরেজ, ২ × ১।"
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgScCompass,Compass,কম্পাস
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgScCompassBody,Opens the compass.,কম্পাস খোলে।
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgScDataUsage,Data usage,ডেটা ব্যবহার
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgScDataUsageBody,Opens today's Wi-Fi and mobile data by app.,অ্যাপ অনুযায়ী আজকের Wi-Fi ও মোবাইল ডেটা খোলে।
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgScSpeed,Speed meter,স্পিড মিটার
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgScSpeedBody,Opens live download and upload speed.,লাইভ ডাউনলোড ও আপলোড গতি খোলে।
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgSecShortcuts,Home-screen shortcuts,হোম স্ক্রিন শর্টকাট
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgSecWidgets,Widgets,উইজেট
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgSmall,Battery widget,ব্যাটারি উইজেট
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgSmallBody,"Battery level and temperature, 1 × 1.","ব্যাটারির চার্জের মাত্রা ও তাপমাত্রা, ১ × ১।"
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgTile,Quick Settings tile,কুইক সেটিংস টাইল
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgTileBody,Battery level and temperature when you swipe down; tap it to open Monitor.,নিচে সোয়াইপ করলেই ব্যাটারির মাত্রা ও তাপমাত্রা; ট্যাপ করলে পর্যবেক্ষণ খোলে।
+Tools › Widgets & shortcuts,Tools › Widgets & shortcuts,wgTitle,Widgets and shortcuts,উইজেট ও শর্টকাট
+Units & number formats (everywhere),Units & number formats (everywhere),durDhm,{d} d {h} h {m} min,{d} দিন {h} ঘণ্টা {m} মিনিট
+Welcome screens (first launch),Welcome screens (first launch),onb1Body,"Live stats and every spec your phone exposes, in one clear place.","তাৎক্ষণিক তথ্য এবং ফোনের প্রতিটি স্পেসিফিকেশন, এক জায়গায় সুস্পষ্টভাবে।"
+Welcome screens (first launch),Welcome screens (first launch),onb1Title,"Know your phone, inside out",আপনার ফোনকে ভেতর থেকে জানুন
+Welcome screens (first launch),Welcome screens (first launch),onb2Body,"A guided checkup tests the screen, speakers, cameras, sensors and more, then gives you a report.","নির্দেশিত পরীক্ষায় স্ক্রিন, স্পিকার, ক্যামেরা, সেন্সরসহ আরও অনেক কিছু যাচাই করা হয়, শেষে একটি প্রতিবেদন দেওয়া হয়।"
+Welcome screens (first launch),Welcome screens (first launch),onb2Title,Test every part,প্রতিটি অংশ পরীক্ষা করুন
+Welcome screens (first launch),Welcome screens (first launch),onb3Body,"No account, no tracking. Your data never leaves this phone.","কোনো অ্যাকাউন্টের প্রয়োজন নেই, কোনো নজরদারি নেই। আপনার তথ্য এই ফোনের বাইরে যায় না।"
+Welcome screens (first launch),Welcome screens (first launch),onb3Title,Private by design,গোপনীয়তা সুরক্ষিত
+Welcome screens (first launch),Welcome screens (first launch),onbAlertsBody,"Get alerts for charge limits, heat and low battery, and keep live stats in your notification bar. Both are optional.","চার্জের সীমা, অতিরিক্ত তাপ ও স্বল্প ব্যাটারির সতর্কবার্তা পান এবং বিজ্ঞপ্তি প্যানেলে তাৎক্ষণিক তথ্য দেখুন। দুটোই ঐচ্ছিক।"
+Welcome screens (first launch),Welcome screens (first launch),onbAlertsTitle,Stay ahead of your battery,ব্যাটারির প্রতি সজাগ থাকুন
+Welcome screens (first launch),Welcome screens (first launch),onbAppearance,Appearance,থিম ও রং
+Welcome screens (first launch),Welcome screens (first launch),onbArtCharged,Charged to 80%. Unplug to protect your battery.,৮০% চার্জ হয়েছে। ব্যাটারির সুরক্ষায় চার্জার খুলে ফেলুন।
+Welcome screens (first launch),Welcome screens (first launch),onbArtWarm,Phone is warm (42 °C). Close heavy apps for a while.,ফোন গরম (৪২ °C)। কিছুক্ষণ ভারী অ্যাপ বন্ধ রাখুন।
+Welcome screens (first launch),Welcome screens (first launch),onbChargeAlarm,Charge alarm at 80%,৮০%-এ চার্জ অ্যালার্ম
+Welcome screens (first launch),Welcome screens (first launch),onbLanguage,Language,ভাষা
+Welcome screens (first launch),Welcome screens (first launch),onbLiveStatus,Live status in the notification bar,বিজ্ঞপ্তি প্যানেলে তাৎক্ষণিক অবস্থা
+Welcome screens (first launch),Welcome screens (first launch),onbNext,Next,পরবর্তী
+Welcome screens (first launch),Welcome screens (first launch),onbSkip,Skip,এড়িয়ে যান
+Welcome screens (first launch),Welcome screens (first launch),onbStart,Get started,শুরু করুন
+Welcome screens (first launch),Welcome screens (first launch),onbUsedBody,"Check any second-hand phone before you pay: hardware, battery health and signs of modification, with a report you can share. Know exactly what you're buying.","মূল্য পরিশোধের আগে যেকোনো ব্যবহৃত ফোন যাচাই করুন: হার্ডওয়্যার, ব্যাটারির স্বাস্থ্য ও সফটওয়্যার পরিবর্তনের চিহ্ন, সঙ্গে শেয়ারযোগ্য প্রতিবেদন। আপনি ঠিক কী কিনছেন, তা নিশ্চিতভাবে জানুন।"
+Welcome screens (first launch),Welcome screens (first launch),onbUsedTitle,Buy a used phone with confidence,আত্মবিশ্বাসের সাথে ব্যবহৃত ফোন কিনুন
+Welcome screens (first launch),Welcome screens (first launch),onbWelcomeBody,Choose your language and appearance. You can change both any time in Settings.,আপনার পছন্দের ভাষা ও থিম নির্বাচন করুন। দুটোই পরে যেকোনো সময় সেটিংস থেকে পরিবর্তন করতে পারবেন।
+Welcome screens (first launch),Welcome screens (first launch),onbWelcomeTitle,Welcome to SystemX,SystemX-এ স্বাগতম

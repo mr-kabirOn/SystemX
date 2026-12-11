@@ -9,9 +9,6 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appName => 'SystemX';
-
-  @override
   String get navHome => 'Home';
 
   @override
@@ -19,9 +16,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get navTests => 'Tests';
-
-  @override
-  String get navMonitor => 'Monitor';
 
   @override
   String get onb1Title => 'Know your phone, inside out';
@@ -111,12 +105,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get tipChargeLimit => 'Unplug at 80% to slow battery wear.';
-
-  @override
-  String get tipSetAlarm => 'Set alarm';
-
-  @override
-  String get sample => 'Sample';
 
   @override
   String get deviceTitle => 'Device';
@@ -243,9 +231,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get startCheckup => 'Start checkup';
 
   @override
-  String get singleTests => 'Single tests';
-
-  @override
   String get testDisplay => 'Display';
 
   @override
@@ -271,9 +256,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get testSensors => 'Sensors';
-
-  @override
-  String get testButtons => 'Buttons';
 
   @override
   String get testWifi => 'Wi-Fi';
@@ -360,9 +342,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get langBangla => 'বাংলা';
-
-  @override
-  String get secLive => 'Live data';
 
   @override
   String get refreshRate => 'Update interval';
@@ -2481,10 +2460,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get alertsTitle => 'Alerts & Live status';
 
   @override
-  String get alertsRowSub =>
-      'Charge alarm, battery and storage alerts, live notification';
-
-  @override
   String get alertsUnavailable => 'Alerts are not available on this phone.';
 
   @override
@@ -2502,9 +2477,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get secSummaries => 'Summaries and reminders';
-
-  @override
-  String get secAlerts => 'Alerts';
 
   @override
   String get liveStatus => 'Live status notification';
@@ -2584,10 +2556,6 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get chargingSessionsSub =>
       'Each charge with its speed and temperature';
-
-  @override
-  String get sessionsEmpty =>
-      'No charges recorded yet. Plug in your phone to start.';
 
   @override
   String get clearHistory => 'Clear all history';
@@ -2798,25 +2766,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get appsTitle => 'Apps';
 
   @override
-  String get appsEntry => 'Installed apps';
-
-  @override
   String get appsEntryBody => 'Size and cache of each app';
-
-  @override
-  String appsCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
-    final String countString = countNumberFormat.format(count);
-
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$countString apps',
-      one: '1 app',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get appsTotalSize => 'Total size';
@@ -4499,9 +4449,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get netToolWifi => 'Wi-Fi signal strength as you move around';
-
-  @override
-  String get netToolData => 'Wi-Fi and mobile data used by each app';
 
   @override
   String get netToolIp => 'Your public IP address and internet provider';
