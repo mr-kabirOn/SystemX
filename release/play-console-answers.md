@@ -89,17 +89,19 @@ Play Console › App content › Foreground service permissions.
   (battery, temperature, charging power, network speed, memory) that the
   user turns on in Settings and can stop from the notification."
 - Description for the form:
-  "SystemX offers an optional ongoing notification that shows live battery
-  level, temperature, charging power, network speed and memory use, with a
-  number in the status bar. It is off by default. The user turns it on in
-  Settings › Alerts and live status, and can stop it from the notification
-  or in Settings. While it runs, the same process records the battery
-  history and sends the battery alerts the user turned on; charging power
-  and network speed are rates measured between readings a few seconds
-  apart, which a periodic job can't provide. With the screen off it reads
-  only once a minute. It restarts after a reboot only if the user left it
-  on. None of the other foreground service types fit: this is not media,
-  location, data sync, health or a connected device."
+  "SystemX offers an optional ongoing notification that shows live device
+  status: battery level, temperature, charging power, network speed and
+  memory use, with an internet speed number in the status bar. The optional
+  floating monitor (screen FPS, RAM, battery and download speed shown over
+  other apps) runs in the same service. Both are off by default. The user
+  turns them on in the app and can stop them from the notification or in
+  the app. While it runs, the same process records the battery history and
+  sends the battery alerts the user turned on. Charging power and network
+  speed are rates measured between readings a few seconds apart, which a
+  periodic job cannot provide. With the screen off it reads only once a
+  minute. It restarts after a reboot only if the user left it on. No other
+  foreground service type fits: this is not media, location, data sync,
+  health, phone call or a connected device."
 - User impact if deferred: "The live readings in the notification would
   stop updating, which is the feature the user asked for."
 - Video: record 30 s on your phone: open Settings › Alerts and live status,
