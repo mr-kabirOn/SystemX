@@ -46,3 +46,6 @@ app.*.map.json
 
 # On-device test runs (screenshots, logs, report)
 test-run/
+
+# Gradle output
+/android/build/
