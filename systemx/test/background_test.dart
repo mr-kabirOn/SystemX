@@ -86,6 +86,51 @@ void main() {
         isTrue);
   });
 
+  Future<FakeBackgroundApi> liveOn(WidgetTester tester) async {
+    final bg = FakeBackgroundApi()
+      ..config = copyConfigForTest(FakeBackgroundApi().config, liveStatus: true, overlay: true);
+    final api = FakeDeviceApi();
+    final perms = FakePermissionApi(api)..statuses['notifications'] = 'granted';
+    await pumpApp(tester, api: api, permissions: perms, background: bg);
+    await go(tester, Routes.alerts);
+    return bg;
+  }
+
+  bool liveSwitch(WidgetTester tester) =>
+      tester.widget<SwitchListTile>(find.widgetWithText(SwitchListTile, 'Live status notification')).value;
+
+  testWidgets('Stop in the notification stays stopped when another setting changes', (tester) async {
+    final bg = await liveOn(tester);
+    expect(liveSwitch(tester), isTrue);
+
+    // Stop in the notification: Android saves both off; the app still holds on.
+    bg.config = copyConfigForTest(bg.config, liveStatus: false, overlay: false);
+    await tester.scrollUntilVisible(find.text('Charge alarm'), 300,
+        scrollable: find.byType(Scrollable).first);
+    await tester.tap(find.text('Charge alarm'));
+    await tester.pumpAndSettle();
+
+    expect(bg.config.chargeAlarm, isTrue);
+    expect(bg.config.liveStatus, isFalse);
+    expect(bg.config.overlay, isFalse);
+    await tester.scrollUntilVisible(find.text('Live status notification'), -300,
+        scrollable: find.byType(Scrollable).first);
+    expect(liveSwitch(tester), isFalse);
+  });
+
+  testWidgets('returning to the app shows live status stopped from the notification', (tester) async {
+    final bg = await liveOn(tester);
+    bg.config = copyConfigForTest(bg.config, liveStatus: false, overlay: false);
+    final saves = bg.saved.length;
+
+    tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.inactive);
+    tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+    await tester.pumpAndSettle();
+
+    expect(liveSwitch(tester), isFalse);
+    expect(bg.saved.length, saves); // only read, nothing saved back
+  });
+
   testWidgets('refusing notifications keeps the alert off', (tester) async {
     final bg = FakeBackgroundApi();
     final api = FakeDeviceApi();
@@ -139,5 +184,5 @@ void main() {
   });
 }
 
-BackgroundConfig copyConfigForTest(BackgroundConfig c, {bool? liveStatus, List<String>? liveItems}) =>
-    copyConfig(c, liveStatus: liveStatus, liveItems: liveItems);
+BackgroundConfig copyConfigForTest(BackgroundConfig c, {bool? liveStatus, List<String>? liveItems, bool? overlay}) =>
+    copyConfig(c, liveStatus: liveStatus, liveItems: liveItems, overlay: overlay);

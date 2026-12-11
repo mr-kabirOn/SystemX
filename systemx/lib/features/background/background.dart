@@ -1,3 +1,4 @@
+import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/log.dart';
@@ -90,6 +91,10 @@ class BackgroundConfigNotifier extends AsyncNotifier<BackgroundConfig> {
   @override
   Future<BackgroundConfig> build() async {
     final c = await ref.watch(backgroundApiProvider).getConfig();
+    // Android can change the config while the app is away: Stop in the live
+    // status notification turns live status and the floating monitor off.
+    final lifecycle = AppLifecycleListener(onResume: _reload);
+    ref.onDispose(lifecycle.dispose);
     ref.listen(settingsProvider.select((s) => s.tempUnit), (_, u) {
       change((c) => copyConfig(c, fahrenheit: u == TempUnit.fahrenheit));
     });
@@ -105,6 +110,23 @@ class BackgroundConfigNotifier extends AsyncNotifier<BackgroundConfig> {
     return c;
   }
 
+  /// The config as Android has it now, or the one held here if that fails.
+  Future<BackgroundConfig> _saved(BackgroundConfig held) async {
+    try {
+      return await _api.getConfig();
+    } catch (e) {
+      logDebug('could not read background config: $e');
+      return held;
+    }
+  }
+
+  Future<void> _reload() async {
+    final held = state.value;
+    if (held == null) return;
+    final saved = await _saved(held);
+    if (saved != state.value) state = AsyncData(saved);
+  }
+
   Future<void> _safeSet(BackgroundConfig c) async {
     try {
       await _api.setConfig(c);
@@ -116,7 +138,9 @@ class BackgroundConfigNotifier extends AsyncNotifier<BackgroundConfig> {
   /// Applies [edit] and saves it natively (which starts or stops work).
   Future<BackgroundConfig> change(
       BackgroundConfig Function(BackgroundConfig c) edit) async {
-    final current = await future;
+    // Edit what Android has saved, not the copy held here: an older copy
+    // would turn back on what the notification's Stop turned off.
+    final current = await _saved(await future);
     final next = edit(current);
     state = AsyncData(next);
     await _safeSet(next);
