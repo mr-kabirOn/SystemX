@@ -7255,6 +7255,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Allow'**
   String get notifAllow;
+
+  /// No description provided for @btOffTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Bluetooth is turned off'**
+  String get btOffTitle;
+
+  /// No description provided for @btNeedsOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on Bluetooth, then come back. The test starts again on its own.'**
+  String get btNeedsOn;
+
+  /// No description provided for @btTurnOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on Bluetooth'**
+  String get btTurnOn;
+
+  /// No description provided for @nfcOffTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'NFC is turned off'**
+  String get nfcOffTitle;
+
+  /// No description provided for @nfcNeedsOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on NFC, then come back. The test starts again on its own.'**
+  String get nfcNeedsOn;
+
+  /// No description provided for @nfcTurnOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on NFC'**
+  String get nfcTurnOn;
 }
 
 class _AppLocalizationsDelegate

@@ -4496,4 +4496,24 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get notifAllow => 'Allow';
+
+  @override
+  String get btOffTitle => 'Bluetooth is turned off';
+
+  @override
+  String get btNeedsOn =>
+      'Turn on Bluetooth, then come back. The test starts again on its own.';
+
+  @override
+  String get btTurnOn => 'Turn on Bluetooth';
+
+  @override
+  String get nfcOffTitle => 'NFC is turned off';
+
+  @override
+  String get nfcNeedsOn =>
+      'Turn on NFC, then come back. The test starts again on its own.';
+
+  @override
+  String get nfcTurnOn => 'Turn on NFC';
 }

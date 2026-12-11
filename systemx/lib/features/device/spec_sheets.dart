@@ -15,6 +15,11 @@ abstract final class SettingsActions {
   static const systemUpdate = 'android.settings.SYSTEM_UPDATE_SETTINGS';
   static const developer = 'android.settings.APPLICATION_DEVELOPMENT_SETTINGS';
   static const location = 'android.settings.LOCATION_SOURCE_SETTINGS';
+  static const bluetooth = 'android.settings.BLUETOOTH_SETTINGS';
+  // Android 10+ shows NFC as a small panel over the app; older phones get
+  // the full NFC settings page.
+  static const nfcPanel = 'android.settings.panel.action.NFC';
+  static const nfc = 'android.settings.NFC_SETTINGS';
   static const storage = 'android.settings.INTERNAL_STORAGE_SETTINGS';
   static const appDetails = 'app_details';
 }

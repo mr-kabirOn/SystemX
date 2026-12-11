@@ -165,6 +165,26 @@ void main() {
     expect(api.opened, [SettingsActions.location]);
   });
 
+  testWidgets('Bluetooth off offers to turn it on, then passes on return',
+      (tester) async {
+    final api = FakeDeviceApi();
+    final hw = FakeHardwareTestApi()..bluetooth = 'off';
+    await pumpApp(tester, api: api, hardware: hw);
+    await push(tester, Routes.runTest(HwTest.bluetooth));
+    await tester.pumpAndSettle();
+    expect(find.text('Bluetooth is turned off'), findsOneWidget);
+    await tester.tap(find.text('Turn on Bluetooth'));
+    await tester.pump();
+    expect(api.opened, [SettingsActions.bluetooth]);
+
+    // The user turns it on in Settings and comes back.
+    hw.bluetooth = 'on';
+    tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.inactive);
+    tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+    await tester.pumpAndSettle();
+    expect(find.text('Passed'), findsOneWidget);
+  });
+
   testWidgets('a refused permission skips the test', (tester) async {
     final api = FakeDeviceApi();
     final perms = FakePermissionApi(api, answer: 'denied');

@@ -1307,5 +1307,11 @@
   "relAlerts": "Charge alarm, alerts and speed meter",
   "notifBlockedTitle": "Notifications are off",
   "notifBlockedBody": "SystemX can't show the speed meter, live status or alerts until notifications are allowed. Your choices are kept and start as soon as you allow them.",
-  "notifAllow": "Allow"
+  "notifAllow": "Allow",
+  "btOffTitle": "Bluetooth is turned off",
+  "btNeedsOn": "Turn on Bluetooth, then come back. The test starts again on its own.",
+  "btTurnOn": "Turn on Bluetooth",
+  "nfcOffTitle": "NFC is turned off",
+  "nfcNeedsOn": "Turn on NFC, then come back. The test starts again on its own.",
+  "nfcTurnOn": "Turn on NFC"
 }

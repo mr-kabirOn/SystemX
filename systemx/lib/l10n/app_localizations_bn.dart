@@ -4471,4 +4471,24 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get notifAllow => 'চালু করুন';
+
+  @override
+  String get btOffTitle => 'ব্লুটুথ বন্ধ আছে';
+
+  @override
+  String get btNeedsOn =>
+      'ব্লুটুথ চালু করে ফিরে আসুন। পরীক্ষাটি স্বয়ংক্রিয়ভাবে আবার শুরু হবে।';
+
+  @override
+  String get btTurnOn => 'ব্লুটুথ চালু করুন';
+
+  @override
+  String get nfcOffTitle => 'NFC বন্ধ আছে';
+
+  @override
+  String get nfcNeedsOn =>
+      'NFC চালু করে ফিরে আসুন। পরীক্ষাটি স্বয়ংক্রিয়ভাবে আবার শুরু হবে।';
+
+  @override
+  String get nfcTurnOn => 'NFC চালু করুন';
 }

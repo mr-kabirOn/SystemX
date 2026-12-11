@@ -76,8 +76,12 @@ class _CheckupScreenState extends ConsumerState<CheckupScreen> {
   HwTest? _running;
   bool _saving = false;
 
+  // Bluetooth or NFC found switched off; asked about with the interactive
+  // tests, where the user can turn it on.
+  final _turnedOff = <HwTest>[];
+
   List<HwTest> get _auto => _order.where((t) => t.automatic).toList();
-  List<HwTest> get _manual => _order.where((t) => !t.automatic).toList();
+  List<HwTest> get _manual => [..._turnedOff, ..._order.where((t) => !t.automatic)];
 
   Future<void> _runAutomatic() async {
     setState(() => _phase = _Phase.automatic);
@@ -91,8 +95,12 @@ class _CheckupScreenState extends ConsumerState<CheckupScreen> {
         _results[t] = skipped;
         continue;
       }
-      final (s, note) = await runAutomaticTest(t, ref, l);
-      _results[t] = TestResult(t, s, note: note, at: DateTime.now());
+      final r = await runAutomaticTest(t, ref, l);
+      if (isTurnedOff(t, r, l)) {
+        _turnedOff.add(t);
+        continue;
+      }
+      _results[t] = TestResult(t, r.$1, note: r.$2, at: DateTime.now());
     }
     if (!mounted) return;
     setState(() {

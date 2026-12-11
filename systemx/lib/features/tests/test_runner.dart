@@ -7,6 +7,7 @@ import '../../l10n/app_localizations.dart';
 import '../../platform/platform.dart';
 import '../../ui/sx_icons.dart';
 import '../../ui/widgets/cards.dart';
+import '../device/spec_sheets.dart';
 import 'impl/audio_tests.dart';
 import 'impl/camera_tests.dart';
 import 'impl/display_tests.dart';
@@ -59,6 +60,13 @@ Future<AutoResult> runAutomaticTest(HwTest t, WidgetRef ref, AppLocalizations l)
   };
 }
 
+/// True when Bluetooth or NFC is simply switched off, so the user can be
+/// asked to turn it on instead of the test being skipped.
+bool isTurnedOff(HwTest t, AutoResult r, AppLocalizations l) =>
+    r.$1 == TestStatus.skipped &&
+    ((t == HwTest.bluetooth && r.$2 == l.nBluetoothOff) ||
+        (t == HwTest.nfc && r.$2 == l.nNfcOff));
+
 /// Asks for the test's permission (with an explanation) if it needs one.
 /// Returns a skipped result when the user declines.
 Future<TestResult?> ensureTestPermission(
@@ -85,23 +93,57 @@ class TestRunner extends ConsumerStatefulWidget {
 class _TestRunnerState extends ConsumerState<TestRunner> {
   bool _ready = false;
   bool _reported = false;
+  // Bluetooth or NFC is off: ask the user to turn it on, like the GPS test,
+  // instead of skipping straight away.
+  bool _off = false;
+  bool _running = false;
+  late final AppLifecycleListener _lifecycle;
 
   @override
   void initState() {
     super.initState();
+    // Back from Bluetooth or NFC settings: test again.
+    _lifecycle = AppLifecycleListener(onResume: () {
+      if (_off && !_reported) _runAutomatic();
+    });
     WidgetsBinding.instance.addPostFrameCallback((_) => _prepare());
+  }
+
+  @override
+  void dispose() {
+    _lifecycle.dispose();
+    super.dispose();
+  }
+
+  Future<void> _runAutomatic() async {
+    if (_running) return;
+    _running = true;
+    if (_off) setState(() => _off = false);
+    final l = AppLocalizations.of(context);
+    final (s, note) = await runAutomaticTest(widget.test, ref, l);
+    _running = false;
+    if (!mounted) return;
+    if (isTurnedOff(widget.test, (s, note), l)) {
+      setState(() => _off = true);
+      return;
+    }
+    _done(s, note);
+  }
+
+  Future<void> _turnOn() async {
+    final api = ref.read(deviceApiProvider);
+    if (widget.test == HwTest.bluetooth) {
+      await api.openSettings(SettingsActions.bluetooth);
+    } else if (!await api.openSettings(SettingsActions.nfcPanel)) {
+      await api.openSettings(SettingsActions.nfc);
+    }
   }
 
   Future<void> _prepare() async {
     final skipped = await ensureTestPermission(context, ref, widget.test);
     if (!mounted) return;
     if (skipped != null) return _report(skipped);
-    if (widget.test.automatic) {
-      final l = AppLocalizations.of(context);
-      final (s, note) = await runAutomaticTest(widget.test, ref, l);
-      if (mounted) _done(s, note);
-      return;
-    }
+    if (widget.test.automatic) return _runAutomatic();
     setState(() => _ready = true);
   }
 
@@ -118,6 +160,34 @@ class _TestRunnerState extends ConsumerState<TestRunner> {
   Widget build(BuildContext context) {
     if (_ready) return buildInteractiveTest(widget.test, _done);
     final l = AppLocalizations.of(context);
+    if (_off) {
+      final bt = widget.test == HwTest.bluetooth;
+      return TestFrame(
+        test: widget.test,
+        done: _done,
+        instructions: bt ? l.btNeedsOn : l.nfcNeedsOn,
+        bottom: Row(children: [
+          Expanded(
+            child: OutlinedButton(
+              onPressed: () => _done(TestStatus.skipped, bt ? l.nBluetoothOff : l.nNfcOff),
+              child: Text(l.skip),
+            ),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: FilledButton(
+              onPressed: _turnOn,
+              child: Text(bt ? l.btTurnOn : l.nfcTurnOn),
+            ),
+          ),
+        ]),
+        child: WaitingFor(
+          icon: widget.test.icon,
+          color: widget.test.color(context.sx),
+          text: bt ? l.btOffTitle : l.nfcOffTitle,
+        ),
+      );
+    }
     return Scaffold(
       appBar: AppBar(title: Text(widget.test.title(l))),
       body: WaitingFor(
