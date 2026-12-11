@@ -55,12 +55,14 @@ Check the release build before uploading (PowerShell, from `systemx`):
 
 ```powershell
 flutter build apk --release
-& "$env:LOCALAPPDATA\Android\Sdk\build-tools\36.0.0\aapt.exe" dump permissions build\app\outputs\flutter-apk\app-release.apk
+& "$env:LOCALAPPDATA\Android\Sdk\build-tools\36.1.0\aapt.exe" dump permissions build\app\outputs\flutter-apk\app-release.apk
 ```
 
 The list contains `android.permission.INTERNET` (IP lookup only) and
 `SYSTEM_ALERT_WINDOW` (floating monitor). It must not contain anything the
-privacy policy and Data safety answers don't mention. Use whichever build-tools
+privacy policy and Data safety answers don't mention, and no
+`READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE` or `QUERY_ALL_PACKAGES`.
+(Newer build-tools folders such as 37.0.0 no longer include aapt.) Use whichever build-tools
 version folder you have. Then install that APK on your phone
 (`flutter install --release`) and open each tab once: release builds
 shrink code, and this is where a missing keep rule would show up.

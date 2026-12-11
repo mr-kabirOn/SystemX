@@ -35,6 +35,9 @@
     <!-- The camera plugin asks for storage write on Android 9 and older; the
          camera test never saves photos, so it is removed. -->
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="remove" />
+    <!-- The build adds storage read along with it; SystemX never reads shared
+         storage (reports and photos stay in the app's own folders). -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" tools:node="remove" />
     <!-- Used only by IP lookup, when the user taps Look up. Nothing else in
          the app connects anywhere (privacy policy, Data safety). -->
     <uses-permission android:name="android.permission.INTERNET" />
