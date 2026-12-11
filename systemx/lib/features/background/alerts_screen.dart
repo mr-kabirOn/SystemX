@@ -21,6 +21,8 @@ class AlertsScreen extends ConsumerWidget {
     final l = AppLocalizations.of(context);
     final sx = context.sx;
     final config = ref.watch(backgroundConfigProvider);
+    // Without notifications nothing here can show, so switches read off.
+    final allowed = ref.watch(notificationsAllowedProvider).value ?? true;
     final unit = ref.watch(settingsProvider.select((s) => s.tempUnit));
 
     return PageScaffold(
@@ -35,9 +37,10 @@ class AlertsScreen extends ConsumerWidget {
           data: (c) {
             Future<void> set(BackgroundConfig Function(BackgroundConfig) edit) async {
               final next = edit(c);
-              // Turning something on needs the notification permission first.
-              if (needsNotifications(next) && !needsNotifications(c) ||
-                  next.liveStatus && !c.liveStatus) {
+              // Turning anything on checks notifications every time, even
+              // when the config already says on: a switch that was on while
+              // notifications were blocked never showed anything.
+              if (turnsOnNotifying(allowed ? c : _allOff(c), next)) {
                 final ok = await requestPermission(context, ref, AppPermission.notifications);
                 if (!ok) {
                   if (context.mounted) {
@@ -58,6 +61,8 @@ class AlertsScreen extends ConsumerWidget {
                 child: Text(l.alertsIntro,
                     style: context.text.bodyMedium?.copyWith(color: sx.muted)),
               )),
+              if (!allowed && needsNotifications(c))
+                Box(NotificationsBlockedCard(onAllowed: () => set((c) => c))),
               SliverToBoxAdapter(child: SectionLabel(l.secLiveStatus)),
               Box(SxCard(
                 padding: const EdgeInsets.symmetric(vertical: 6),
@@ -66,10 +71,10 @@ class AlertsScreen extends ConsumerWidget {
                     secondary: IconBadge(SxIcons.notifications, color: sx.accent, size: 36),
                     title: Text(l.liveStatus),
                     subtitle: Text(l.liveStatusSub),
-                    value: c.liveStatus,
+                    value: allowed && c.liveStatus,
                     onChanged: (v) => set((c) => copyConfig(c, liveStatus: v)),
                   ),
-                  if (c.liveStatus)
+                  if (allowed && c.liveStatus)
                     ItemPicker(
                       title: l.liveShows,
                       note: l.liveShowsNote,
@@ -86,7 +91,7 @@ class AlertsScreen extends ConsumerWidget {
                       selected: liveChoices(c.liveItems),
                       onChanged: (v) => set((c) => copyConfig(c, liveItems: liveItemsFrom(v))),
                     ),
-                  if (c.liveStatus)
+                  if (allowed && c.liveStatus)
                     _Chips<String>(
                       title: l.statusBarShows,
                       note: l.statusBarShowsNote,
@@ -107,10 +112,10 @@ class AlertsScreen extends ConsumerWidget {
                   SwitchListTile(
                     title: Text(l.chargeAlarm),
                     subtitle: Text(l.chargeAlarmSub(c.chargeLimit)),
-                    value: c.chargeAlarm,
+                    value: allowed && c.chargeAlarm,
                     onChanged: (v) => set((c) => copyConfig(c, chargeAlarm: v)),
                   ),
-                  if (c.chargeAlarm)
+                  if (allowed && c.chargeAlarm)
                     _Chips<int>(
                       title: l.notifyAt,
                       value: c.chargeLimit,
@@ -121,17 +126,17 @@ class AlertsScreen extends ConsumerWidget {
                   SwitchListTile(
                     title: Text(l.chargingDone),
                     subtitle: Text(l.chargingDoneSub),
-                    value: c.chargingDone,
+                    value: allowed && c.chargingDone,
                     onChanged: (v) => set((c) => copyConfig(c, chargingDone: v)),
                   ),
                   const Divider(indent: 16, endIndent: 16),
                   SwitchListTile(
                     title: Text(l.batteryLowAlert),
                     subtitle: Text(l.batteryLowSub(c.lowLevel)),
-                    value: c.batteryLow,
+                    value: allowed && c.batteryLow,
                     onChanged: (v) => set((c) => copyConfig(c, batteryLow: v)),
                   ),
-                  if (c.batteryLow)
+                  if (allowed && c.batteryLow)
                     _Chips<int>(
                       title: l.notifyAt,
                       value: c.lowLevel,
@@ -142,10 +147,10 @@ class AlertsScreen extends ConsumerWidget {
                   SwitchListTile(
                     title: Text(l.batteryHotAlert),
                     subtitle: Text(l.batteryHotSub(deg(c.hotC))),
-                    value: c.batteryHot,
+                    value: allowed && c.batteryHot,
                     onChanged: (v) => set((c) => copyConfig(c, batteryHot: v)),
                   ),
-                  if (c.batteryHot)
+                  if (allowed && c.batteryHot)
                     _Chips<int>(
                       title: l.notifyAt,
                       value: c.hotC,
@@ -161,10 +166,10 @@ class AlertsScreen extends ConsumerWidget {
                   SwitchListTile(
                     title: Text(l.storageAlert),
                     subtitle: Text(l.storageAlertSub(c.storagePercent)),
-                    value: c.storageFull,
+                    value: allowed && c.storageFull,
                     onChanged: (v) => set((c) => copyConfig(c, storageFull: v)),
                   ),
-                  if (c.storageFull)
+                  if (allowed && c.storageFull)
                     _Chips<int>(
                       title: l.notifyAt,
                       value: c.storagePercent,
@@ -181,14 +186,14 @@ class AlertsScreen extends ConsumerWidget {
                     SwitchListTile(
                       title: Text(l.weeklySummary),
                       subtitle: Text(l.weeklySummarySub),
-                      value: c.weeklySummary,
+                      value: allowed && c.weeklySummary,
                       onChanged: (v) => set((c) => copyConfig(c, weeklySummary: v)),
                     ),
                     const Divider(indent: 16, endIndent: 16),
                     SwitchListTile(
                       title: Text(l.checkupReminder),
                       subtitle: Text(l.checkupReminderSub),
-                      value: c.checkupReminder,
+                      value: allowed && c.checkupReminder,
                       onChanged: (v) => set((c) => copyConfig(c, checkupReminder: v)),
                     ),
                   ]),
@@ -339,7 +344,9 @@ Future<void> setSpeedMeter(BuildContext context, WidgetRef ref, bool on) async {
   final l = AppLocalizations.of(context);
   final c = await ref.read(backgroundConfigProvider.future);
   if (!context.mounted) return;
-  if (on && !c.liveStatus) {
+  if (on) {
+    // Asked every time: the notification may be saved as on while Android
+    // blocks it, and then nothing would show.
     final ok = await requestPermission(context, ref, AppPermission.notifications);
     if (!ok) {
       if (context.mounted) {
@@ -366,4 +373,55 @@ Future<void> setSpeedMeter(BuildContext context, WidgetRef ref, bool on) async {
           liveStatus: others.isNotEmpty && c.liveStatus,
           liveItems: others.isEmpty ? const ['battery'] : others,
           statusIcon: c.statusIcon == 'net_speed' ? 'battery_level' : c.statusIcon));
+}
+
+/// [c] with every switch off, so asking about [turnsOnNotifying] treats
+/// switches that are saved on, but blocked, as being turned on now.
+BackgroundConfig _allOff(BackgroundConfig c) => copyConfig(c,
+    liveStatus: false,
+    overlay: false,
+    chargeAlarm: false,
+    batteryLow: false,
+    batteryHot: false,
+    chargingDone: false,
+    storageFull: false,
+    weeklySummary: false,
+    checkupReminder: false);
+
+/// Shown when notifications are blocked but something is set to show:
+/// explains why nothing appears and asks again.
+class NotificationsBlockedCard extends ConsumerWidget {
+  const NotificationsBlockedCard({super.key, required this.onAllowed});
+
+  /// Re-applies the saved settings once allowed, so they start right away.
+  final VoidCallback onAllowed;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l = AppLocalizations.of(context);
+    final sx = context.sx;
+    return SxCard(
+      color: sx.warn.withValues(alpha: 0.12),
+      child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Icon(Icons.notifications_off_rounded, color: sx.warn),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(l.notifBlockedTitle, style: context.text.titleSmall),
+            const SizedBox(height: 4),
+            Text(l.notifBlockedBody, style: context.text.bodySmall),
+            const SizedBox(height: 10),
+            FilledButton(
+              onPressed: () async {
+                if (await requestPermission(context, ref, AppPermission.notifications)) {
+                  onAllowed();
+                }
+              },
+              child: Text(l.notifAllow),
+            ),
+          ]),
+        ),
+      ]),
+    );
+  }
 }

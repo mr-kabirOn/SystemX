@@ -78,6 +78,9 @@ class _FloatingMonitorScreenState extends ConsumerState<FloatingMonitorScreen> {
     final l = AppLocalizations.of(context);
     final sx = context.sx;
     final config = ref.watch(backgroundConfigProvider);
+    // The box needs both permissions; without them the switch reads off.
+    final allowed = (ref.watch(notificationsAllowedProvider).value ?? true) &&
+        (ref.watch(permissionStatusProvider(AppPermission.overlay)).value ?? 'granted') == 'granted';
 
     return PageScaffold(
       title: l.fmTitle,
@@ -97,7 +100,7 @@ class _FloatingMonitorScreenState extends ConsumerState<FloatingMonitorScreen> {
                 SwitchListTile(
                   secondary: IconBadge(SxIcons.floating, color: sx.accent, size: 36),
                   title: Text(l.fmShow),
-                  value: c.overlay,
+                  value: allowed && c.overlay,
                   onChanged: (on) => on ? _turnOn() : _set((c) => copyConfig(c, overlay: false)),
                 ),
                 ItemPicker(

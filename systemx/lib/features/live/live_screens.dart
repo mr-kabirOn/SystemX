@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/format.dart';
+import '../../core/permissions.dart';
 import '../../core/settings/settings.dart';
 import '../../core/theme/sx_colors.dart';
 import '../../core/theme/sx_type.dart';
@@ -228,11 +229,13 @@ class LiveDetailScreen extends ConsumerWidget {
         padding: const EdgeInsets.symmetric(vertical: 6),
         child: Consumer(builder: (context, ref, _) {
           final config = ref.watch(backgroundConfigProvider).value;
+          // Off while notifications are blocked: nothing could show.
+          final allowed = ref.watch(notificationsAllowedProvider).value ?? true;
           return SwitchListTile(
             secondary: IconBadge(SxIcons.speed, color: sx.network, size: 36),
             title: Text(l.liSpeedMeter),
             subtitle: Text(l.netSpeedMeterSub),
-            value: config != null && speedMeterOn(config),
+            value: allowed && config != null && speedMeterOn(config),
             onChanged: config == null ? null : (v) => setSpeedMeter(context, ref, v),
           );
         }),

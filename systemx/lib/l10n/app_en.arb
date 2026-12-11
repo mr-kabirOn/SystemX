@@ -1318,5 +1318,8 @@
   "relMagnet": "Magnetic field strength nearby",
   "relStorageTest": "How fast storage reads and writes",
   "relDeadPixels": "Full-screen colors to spot dead or stuck pixels",
-  "relAlerts": "Charge alarm, alerts and speed meter"
+  "relAlerts": "Charge alarm, alerts and speed meter",
+  "notifBlockedTitle": "Notifications are off",
+  "notifBlockedBody": "SystemX can't show the speed meter, live status or alerts until notifications are allowed. Your choices are kept and start as soon as you allow them.",
+  "notifAllow": "Allow"
 }

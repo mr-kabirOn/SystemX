@@ -54,6 +54,22 @@ BackgroundConfig copyConfig(
       overlayDark: overlayDark ?? c.overlayDark,
     );
 
+/// Whether [next] turns on something that [prev] had off (a switch, or a
+/// live value), so notifications must be checked before saving it.
+bool turnsOnNotifying(BackgroundConfig prev, BackgroundConfig next) {
+  bool on(bool Function(BackgroundConfig) f) => f(next) && !f(prev);
+  return on((c) => c.liveStatus) ||
+      on((c) => c.overlay) ||
+      on((c) => c.chargeAlarm) ||
+      on((c) => c.batteryLow) ||
+      on((c) => c.batteryHot) ||
+      on((c) => c.chargingDone) ||
+      on((c) => c.storageFull) ||
+      on((c) => c.weeklySummary) ||
+      on((c) => c.checkupReminder) ||
+      next.liveStatus && next.liveItems.any((i) => !prev.liveItems.contains(i));
+}
+
 /// Whether any alert or live status needs notifications.
 bool needsNotifications(BackgroundConfig c) =>
     c.liveStatus ||

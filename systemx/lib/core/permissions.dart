@@ -67,6 +67,12 @@ final permissionStatusProvider =
   return ref.watch(permissionApiProvider).status(p.name);
 });
 
+/// Whether SystemX may post notifications right now. Everything that runs
+/// in the background (speed meter, live status, alerts) shows nothing
+/// without it, so switches read off while this is false.
+final notificationsAllowedProvider = FutureProvider.autoDispose<bool>((ref) async =>
+    await ref.watch(permissionStatusProvider(AppPermission.notifications).future) == 'granted');
+
 /// Explains why [permission] is needed, then shows Android's dialog. If the
 /// user blocked it earlier, offers the app's settings screen instead.
 /// Returns true when the permission is granted.

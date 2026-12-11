@@ -40,7 +40,9 @@ void main() {
   testWidgets('live status values can be chosen; one always stays', (tester) async {
     final bg = FakeBackgroundApi()
       ..config = copyConfigForTest(FakeBackgroundApi().config, liveStatus: true, liveItems: ['battery', 'ram']);
-    await pumpApp(tester, background: bg);
+    final api = FakeDeviceApi();
+    final perms = FakePermissionApi(api)..statuses['notifications'] = 'granted';
+    await pumpApp(tester, api: api, permissions: perms, background: bg);
     await go(tester, Routes.alerts);
 
     // One switch turns on both download and upload, shown apart.
@@ -56,6 +58,32 @@ void main() {
     await tester.tap(find.widgetWithText(SwitchListTile, 'RAM in use'));
     await tester.pumpAndSettle();
     expect(bg.config.liveItems, ['ram']); // the last one can't be turned off
+  });
+
+  testWidgets('saved on but blocked: switches read off and Allow restarts them', (tester) async {
+    final bg = FakeBackgroundApi()
+      ..config = copyConfigForTest(FakeBackgroundApi().config, liveStatus: true, liveItems: ['down', 'up']);
+    final api = FakeDeviceApi();
+    final perms = FakePermissionApi(api); // notifications not allowed yet
+    await pumpApp(tester, api: api, permissions: perms, background: bg);
+    await go(tester, Routes.alerts);
+
+    expect(find.text('Notifications are off'), findsOneWidget);
+    final live = tester.widget<SwitchListTile>(
+        find.widgetWithText(SwitchListTile, 'Live status notification'));
+    expect(live.value, isFalse);
+
+    bg.saved.clear();
+    await tester.tap(find.widgetWithText(FilledButton, 'Allow'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Allow').last); // the explanation sheet
+    await tester.pumpAndSettle();
+    expect(perms.requested, ['notifications']);
+    expect(bg.saved, isNotEmpty); // saved again, so Android starts it
+    expect(find.text('Notifications are off'), findsNothing);
+    expect(
+        tester.widget<SwitchListTile>(find.widgetWithText(SwitchListTile, 'Live status notification')).value,
+        isTrue);
   });
 
   testWidgets('refusing notifications keeps the alert off', (tester) async {

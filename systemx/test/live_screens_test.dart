@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:systemx/core/router.dart';
+import 'package:systemx/features/background/background.dart' show copyConfig;
 import 'package:systemx/features/live/live_data.dart';
 import 'package:systemx/features/live/live_screens.dart';
 import 'package:systemx/platform/platform.dart';
@@ -140,6 +141,28 @@ void main() {
     await tester.pumpAndSettle();
     expect(bg.config.liveStatus, isFalse);
     expect(find.text('Wi-Fi and mobile data used by each app'), findsOneWidget);
+  });
+
+  testWidgets('speed meter saved on while notifications are blocked asks again',
+      (tester) async {
+    final api = FakeDeviceApi();
+    final bg = FakeBackgroundApi()
+      ..config = copyConfig(FakeBackgroundApi().config, liveStatus: true, liveItems: ['down', 'up']);
+    final perms = FakePermissionApi(api); // not allowed
+    final c = await pumpApp(tester, api: api, permissions: perms, background: bg);
+    await ticks(tester, c);
+    await go(tester, Routes.live(LiveMetric.network));
+    final meter = find.widgetWithText(SwitchListTile, 'Internet speed meter');
+    await tester.scrollUntilVisible(meter, 200, scrollable: find.byType(Scrollable).last);
+    expect(tester.widget<SwitchListTile>(meter).value, isFalse); // nothing can show
+
+    await tester.tap(meter);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Allow'));
+    await tester.pumpAndSettle();
+    expect(perms.requested, ['notifications']);
+    expect(tester.widget<SwitchListTile>(meter).value, isTrue);
+    expect(bg.saved, isNotEmpty);
   });
 
   testWidgets('thermal page shows the phone temperature with readable charts',

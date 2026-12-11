@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/permissions.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/sx_icons.dart';
 import '../background/background.dart';
@@ -45,6 +46,10 @@ class _AppShellState extends ConsumerState<AppShell> {
   }
 
   void _refresh() {
+    // A permission changed in Android's settings shows at once.
+    ref
+      ..invalidate(permissionStatusProvider(AppPermission.notifications))
+      ..invalidate(permissionStatusProvider(AppPermission.overlay));
     final now = DateTime.now();
     if (now.difference(_refreshed) < _refreshEvery) return;
     _refreshed = now;

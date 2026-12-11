@@ -4513,4 +4513,14 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get relAlerts => 'চার্জ অ্যালার্ম, সতর্কতা ও স্পিড মিটার';
+
+  @override
+  String get notifBlockedTitle => 'নোটিফিকেশন বন্ধ';
+
+  @override
+  String get notifBlockedBody =>
+      'নোটিফিকেশন চালু না করা পর্যন্ত SystemX স্পিড মিটার, লাইভ স্ট্যাটাস বা সতর্কতা দেখাতে পারবে না। আপনার পছন্দগুলো রাখা আছে, চালু করলেই শুরু হবে।';
+
+  @override
+  String get notifAllow => 'চালু করুন';
 }

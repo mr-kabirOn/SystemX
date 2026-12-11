@@ -4539,4 +4539,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get relAlerts => 'Charge alarm, alerts and speed meter';
+
+  @override
+  String get notifBlockedTitle => 'Notifications are off';
+
+  @override
+  String get notifBlockedBody =>
+      'SystemX can\'t show the speed meter, live status or alerts until notifications are allowed. Your choices are kept and start as soon as you allow them.';
+
+  @override
+  String get notifAllow => 'Allow';
 }

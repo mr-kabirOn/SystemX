@@ -7315,6 +7315,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Charge alarm, alerts and speed meter'**
   String get relAlerts;
+
+  /// No description provided for @notifBlockedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications are off'**
+  String get notifBlockedTitle;
+
+  /// No description provided for @notifBlockedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'SystemX can\'t show the speed meter, live status or alerts until notifications are allowed. Your choices are kept and start as soon as you allow them.'**
+  String get notifBlockedBody;
+
+  /// No description provided for @notifAllow.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow'**
+  String get notifAllow;
 }
 
 class _AppLocalizationsDelegate
