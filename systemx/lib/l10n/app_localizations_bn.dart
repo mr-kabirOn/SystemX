@@ -4472,9 +4472,6 @@ class AppLocalizationsBn extends AppLocalizations {
       'স্ট্যাটাস বার ও নোটিফিকেশনে ডাউনলোড ও আপলোড গতি দেখায়';
 
   @override
-  String get netTools => 'আরও নেটওয়ার্ক টুল';
-
-  @override
   String get netToolWifi => 'চলাফেরার সময় Wi-Fi সিগন্যালের শক্তি';
 
   @override
@@ -4482,4 +4479,38 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get netToolIp => 'আপনার পাবলিক IP ঠিকানা ও ইন্টারনেট প্রোভাইডার';
+
+  @override
+  String get relTools => 'সম্পর্কিত টুল';
+
+  @override
+  String get relMonitor => 'প্রসেসর, মেমরি, ব্যাটারি ও নেটওয়ার্কের লাইভ চার্ট';
+
+  @override
+  String get relFloating => 'অন্য অ্যাপের ওপরে ছোট একটি লাইভ বক্স';
+
+  @override
+  String get relLevel => 'কোনো তল সমান কিনা দেখুন';
+
+  @override
+  String get relCompass => 'ম্যাগনেটিক সেন্সর থেকে দিক';
+
+  @override
+  String get relSound => 'চারপাশের শব্দের আনুমানিক মাত্রা';
+
+  @override
+  String get relLight => 'চারপাশে কতটা আলো';
+
+  @override
+  String get relMagnet => 'কাছাকাছি চৌম্বক ক্ষেত্রের শক্তি';
+
+  @override
+  String get relStorageTest => 'স্টোরেজ কত দ্রুত পড়ে ও লেখে';
+
+  @override
+  String get relDeadPixels =>
+      'ডেড বা আটকে থাকা পিক্সেল খুঁজতে পূর্ণ স্ক্রিন রং';
+
+  @override
+  String get relAlerts => 'চার্জ অ্যালার্ম, সতর্কতা ও স্পিড মিটার';
 }

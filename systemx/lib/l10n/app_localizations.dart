@@ -7232,12 +7232,6 @@ abstract class AppLocalizations {
   /// **'Shows download and upload speed in the status bar and notification'**
   String get netSpeedMeterSub;
 
-  /// No description provided for @netTools.
-  ///
-  /// In en, this message translates to:
-  /// **'More network tools'**
-  String get netTools;
-
   /// No description provided for @netToolWifi.
   ///
   /// In en, this message translates to:
@@ -7255,6 +7249,72 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Your public IP address and internet provider'**
   String get netToolIp;
+
+  /// No description provided for @relTools.
+  ///
+  /// In en, this message translates to:
+  /// **'Related tools'**
+  String get relTools;
+
+  /// No description provided for @relMonitor.
+  ///
+  /// In en, this message translates to:
+  /// **'Live charts for processor, memory, battery and network'**
+  String get relMonitor;
+
+  /// No description provided for @relFloating.
+  ///
+  /// In en, this message translates to:
+  /// **'A small live box over other apps'**
+  String get relFloating;
+
+  /// No description provided for @relLevel.
+  ///
+  /// In en, this message translates to:
+  /// **'Check whether a surface is flat'**
+  String get relLevel;
+
+  /// No description provided for @relCompass.
+  ///
+  /// In en, this message translates to:
+  /// **'Direction from the magnetic sensor'**
+  String get relCompass;
+
+  /// No description provided for @relSound.
+  ///
+  /// In en, this message translates to:
+  /// **'Approximate loudness around you'**
+  String get relSound;
+
+  /// No description provided for @relLight.
+  ///
+  /// In en, this message translates to:
+  /// **'How bright it is around you'**
+  String get relLight;
+
+  /// No description provided for @relMagnet.
+  ///
+  /// In en, this message translates to:
+  /// **'Magnetic field strength nearby'**
+  String get relMagnet;
+
+  /// No description provided for @relStorageTest.
+  ///
+  /// In en, this message translates to:
+  /// **'How fast storage reads and writes'**
+  String get relStorageTest;
+
+  /// No description provided for @relDeadPixels.
+  ///
+  /// In en, this message translates to:
+  /// **'Full-screen colors to spot dead or stuck pixels'**
+  String get relDeadPixels;
+
+  /// No description provided for @relAlerts.
+  ///
+  /// In en, this message translates to:
+  /// **'Charge alarm, alerts and speed meter'**
+  String get relAlerts;
 }
 
 class _AppLocalizationsDelegate

@@ -4498,9 +4498,6 @@ class AppLocalizationsEn extends AppLocalizations {
       'Shows download and upload speed in the status bar and notification';
 
   @override
-  String get netTools => 'More network tools';
-
-  @override
   String get netToolWifi => 'Wi-Fi signal strength as you move around';
 
   @override
@@ -4508,4 +4505,38 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get netToolIp => 'Your public IP address and internet provider';
+
+  @override
+  String get relTools => 'Related tools';
+
+  @override
+  String get relMonitor =>
+      'Live charts for processor, memory, battery and network';
+
+  @override
+  String get relFloating => 'A small live box over other apps';
+
+  @override
+  String get relLevel => 'Check whether a surface is flat';
+
+  @override
+  String get relCompass => 'Direction from the magnetic sensor';
+
+  @override
+  String get relSound => 'Approximate loudness around you';
+
+  @override
+  String get relLight => 'How bright it is around you';
+
+  @override
+  String get relMagnet => 'Magnetic field strength nearby';
+
+  @override
+  String get relStorageTest => 'How fast storage reads and writes';
+
+  @override
+  String get relDeadPixels => 'Full-screen colors to spot dead or stuck pixels';
+
+  @override
+  String get relAlerts => 'Charge alarm, alerts and speed meter';
 }

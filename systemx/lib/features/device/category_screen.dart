@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../tools/related_tools.dart';
 import '../../core/links.dart';
 import '../../core/permissions.dart';
 import '../../core/settings/settings.dart';
@@ -129,6 +130,7 @@ class _CategoryScreenState extends ConsumerState<CategoryScreen> {
                 _BalanceCard(sim: snap.sim!),
               if (c == DeviceCategory.battery) const Box(BatteryHealthTile()),
               SpecSections(sections: sections, onAction: _onAction),
+              ...relatedToolSlivers(context, relatedToCategory(c)),
             ];
           },
         ),

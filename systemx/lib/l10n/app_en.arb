@@ -1305,8 +1305,18 @@
   "wgScCompassBody": "Opens the compass.",
   "wgManualShortcut": "Your launcher can't add shortcuts from here. Touch and hold the SystemX icon instead to see its shortcuts.",
   "netSpeedMeterSub": "Shows download and upload speed in the status bar and notification",
-  "netTools": "More network tools",
   "netToolWifi": "Wi-Fi signal strength as you move around",
   "netToolData": "Wi-Fi and mobile data used by each app",
-  "netToolIp": "Your public IP address and internet provider"
+  "netToolIp": "Your public IP address and internet provider",
+  "relTools": "Related tools",
+  "relMonitor": "Live charts for processor, memory, battery and network",
+  "relFloating": "A small live box over other apps",
+  "relLevel": "Check whether a surface is flat",
+  "relCompass": "Direction from the magnetic sensor",
+  "relSound": "Approximate loudness around you",
+  "relLight": "How bright it is around you",
+  "relMagnet": "Magnetic field strength nearby",
+  "relStorageTest": "How fast storage reads and writes",
+  "relDeadPixels": "Full-screen colors to spot dead or stuck pixels",
+  "relAlerts": "Charge alarm, alerts and speed meter"
 }

@@ -2,10 +2,8 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:go_router/go_router.dart';
 
 import '../../core/format.dart';
-import '../../core/router.dart';
 import '../../core/settings/settings.dart';
 import '../../core/theme/sx_colors.dart';
 import '../../core/theme/sx_type.dart';
@@ -21,6 +19,7 @@ import '../device/category_screen.dart' show RefreshOnResume, runSpecAction;
 import '../device/device_data.dart';
 import '../device/spec_sheets.dart';
 import '../device/spec_view.dart';
+import '../tools/related_tools.dart';
 import 'live_data.dart';
 
 /// Live detail screens opened from the dashboard tiles and Monitor charts.
@@ -134,6 +133,7 @@ class LiveDetailScreen extends ConsumerWidget {
           Text(l.loadEstimateHint, style: context.text.bodySmall),
         ]),
       )),
+      ...relatedToolSlivers(context, relatedToLive(LiveMetric.cpu)),
       ..._specs(context, ref, DeviceCategory.processor, skipTitles: {l.secCores}),
     ];
   }
@@ -192,6 +192,7 @@ class LiveDetailScreen extends ConsumerWidget {
           ),
         ]),
       )),
+      ...relatedToolSlivers(context, relatedToLive(LiveMetric.battery)),
       ..._specs(context, ref, DeviceCategory.battery),
     ];
   }
@@ -236,26 +237,7 @@ class LiveDetailScreen extends ConsumerWidget {
           );
         }),
       )),
-      SliverToBoxAdapter(child: SectionLabel(l.netTools)),
-      Box(SxCard(
-        padding: const EdgeInsets.symmetric(vertical: 4),
-        child: Column(children: [
-          for (final (i, (icon, label, sub, route)) in [
-            (SxIcons.network, l.wifiMeter, l.netToolWifi, Routes.wifiMeter),
-            (SxIcons.dataUsage, l.duTitle, l.netToolData, Routes.dataUsage),
-            (SxIcons.globe, l.ipTitle, l.netToolIp, Routes.ipLookup),
-          ].indexed) ...[
-            if (i > 0) const Divider(indent: 66, endIndent: 16),
-            CategoryRow(
-              icon: icon,
-              color: sx.network,
-              title: label,
-              subtitle: sub,
-              onTap: () => context.push(route),
-            ),
-          ],
-        ]),
-      )),
+      ...relatedToolSlivers(context, relatedToLive(LiveMetric.network)),
       ..._specs(context, ref, DeviceCategory.network),
     ];
   }
@@ -351,6 +333,7 @@ class LiveDetailScreen extends ConsumerWidget {
           Text(l.thermalHint, style: context.text.bodySmall),
         ]),
       )),
+      ...relatedToolSlivers(context, relatedToLive(LiveMetric.thermal)),
     ];
   }
 

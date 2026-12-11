@@ -118,26 +118,26 @@ final routerProvider = Provider<GoRouter>((ref) {
             GoRoute(path: Routes.tests, builder: (_, _) => const TestsScreen()),
           ]),
           StatefulShellBranch(routes: [
-            GoRoute(
-              path: Routes.tools,
-              builder: (_, _) => const ToolsScreen(),
-              routes: [
-                GoRoute(path: 'monitor', builder: (_, _) => const MonitorScreen()),
-                GoRoute(path: 'floating', builder: (_, _) => const FloatingMonitorScreen()),
-                GoRoute(path: 'level', builder: (_, _) => const LevelScreen()),
-                GoRoute(path: 'compass', builder: (_, _) => const CompassScreen()),
-                GoRoute(path: 'sound', builder: (_, _) => const SoundMeterScreen()),
-                GoRoute(path: 'light', builder: (_, _) => const LightMeterScreen()),
-                GoRoute(path: 'magnet', builder: (_, _) => const MagnetScreen()),
-                GoRoute(path: 'ip', builder: (_, _) => const IpLookupScreen()),
-                GoRoute(path: 'widgets', builder: (_, _) => const WidgetsScreen()),
-              ],
-            ),
+            // Only the tab itself lives in the shell. Each tool is a
+            // full-screen route below, so it opens the same way from the
+            // Tools tab, Home's live pages, shortcuts and notifications.
+            // (A tool inside this branch, opened from a full-screen page,
+            // would land under that page and break the tab's navigation.)
+            GoRoute(path: Routes.tools, builder: (_, _) => const ToolsScreen()),
           ]),
         ],
       ),
       // Notifications from earlier versions open "/monitor".
       GoRoute(path: '/monitor', redirect: (_, _) => Routes.monitor),
+      GoRoute(path: Routes.monitor, builder: (_, _) => const MonitorScreen()),
+      GoRoute(path: Routes.floating, builder: (_, _) => const FloatingMonitorScreen()),
+      GoRoute(path: Routes.level, builder: (_, _) => const LevelScreen()),
+      GoRoute(path: Routes.compass, builder: (_, _) => const CompassScreen()),
+      GoRoute(path: Routes.soundMeter, builder: (_, _) => const SoundMeterScreen()),
+      GoRoute(path: Routes.lightMeter, builder: (_, _) => const LightMeterScreen()),
+      GoRoute(path: Routes.magnet, builder: (_, _) => const MagnetScreen()),
+      GoRoute(path: Routes.ipLookup, builder: (_, _) => const IpLookupScreen()),
+      GoRoute(path: Routes.widgets, builder: (_, _) => const WidgetsScreen()),
       GoRoute(path: Routes.apps, builder: (_, _) => const AppsScreen()),
       GoRoute(path: Routes.checkup, builder: (_, _) => const CheckupScreen()),
       GoRoute(path: Routes.sessions, builder: (_, _) => const SessionsScreen()),
