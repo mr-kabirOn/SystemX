@@ -10,7 +10,7 @@ or your money. Texts and answers to paste are in
 ```bash
 cd systemx
 flutter pub get
-flutter test                                   # 151 tests
+flutter test                                   # 163 tests
 cd android && ./gradlew :app:testDebugUnitTest && cd ..   # Kotlin tests
 flutter run                                    # on your phone, debug
 ```
@@ -132,6 +132,12 @@ black, wallpaper colors), the four tabs, language switch to Bangla.
 - Turn on Live status for a day; check the notification, the number in the
   status bar, and the battery cost in Android's battery settings.
 - Turn on the charge alarm at 80% and charge from below 80%.
+- Block SystemX notifications in Android settings, then turn on the
+  speed meter from Home › Network: it asks for notifications, and after
+  Allow the speed shows in the status bar. Same for Live status, an alert
+  and the floating monitor.
+- Tools › Widgets: add the Data usage, Speed meter and Compass shortcuts;
+  each opens its page from the home screen.
 - Add both widgets and the Quick Settings tile; long-press the app icon for
   shortcuts.
 - Next day: Monitor › History shows 24 h charts; Charging sessions lists the

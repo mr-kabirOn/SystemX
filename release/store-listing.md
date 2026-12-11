@@ -52,7 +52,8 @@ USED PHONE CHECK
 ALERTS YOU CONTROL
 • Charge alarm at 80, 85, 90 or 100%, battery low, battery hot, charging finished, storage almost full
 • Optional live status notification: battery, health, temperature, power, network speed and RAM at a glance
-• Home screen widgets, a Quick Settings tile and shortcuts
+• Internet speed meter in the status bar
+• Home screen widgets, a Quick Settings tile and home-screen shortcuts to Data usage, Speed meter and Compass
 
 TOOLS
 • Floating monitor over any app: screen FPS, RAM, battery current and power, temperature, download speed
@@ -118,7 +119,8 @@ SystemX দেখায় আপনার অ্যান্ড্রয়ে�
 আপনার নিয়ন্ত্রণে অ্যালার্ট
 • ৮০, ৮৫, ৯০ বা ১০০%-এ চার্জ অ্যালার্ম, ব্যাটারি কম, ব্যাটারি গরম, চার্জ শেষ, স্টোরেজ প্রায় পূর্ণ
 • ঐচ্ছিক লাইভ স্ট্যাটাস নোটিফিকেশন, স্ট্যাটাস বারে সংখ্যাসহ
-• হোম স্ক্রিন উইজেট, কুইক সেটিংস টাইল আর শর্টকাট
+• স্ট্যাটাস বারে ইন্টারনেট স্পিড মিটার
+• হোম স্ক্রিন উইজেট, কুইক সেটিংস টাইল আর ডেটা ব্যবহার, স্পিড মিটার ও কম্পাসের হোম-স্ক্রিন শর্টকাট
 
 সরঞ্জাম
 • যেকোনো অ্যাপের ওপর ভাসমান মনিটর: স্ক্রিনের FPS, র‍্যাম, ব্যাটারির বিদ্যুৎপ্রবাহ ও বিদ্যুৎ, তাপমাত্রা, ডাউনলোডের গতি
