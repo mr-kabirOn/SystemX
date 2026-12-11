@@ -4,7 +4,7 @@ SystemX shows information about your Android phone and tests its hardware. It is
 ## The short version
 - SystemX has no account, no ads, no analytics and no tracking.
 - SystemX connects to the internet only when you tap Look up in IP lookup. Nothing else in the app sends anything anywhere.
-- Everything it reads or records stays on your phone, unless you choose to share a spec sheet or a report yourself.
+- Device information, readings, settings and test results are processed and stored on your phone only. The one exception is IP lookup, which sends your public IP address to a lookup service when you tap Look up. Anything else leaves the phone only when you choose to share a spec sheet or a report yourself.
 ## What SystemX reads
 To show device information and live readings, SystemX reads what Android makes available to apps: model and system version, processor, memory, storage, battery, display, network status, SIM and mobile network details, cameras, sensors, media capabilities and security settings. It does not read your contacts, messages, call logs, photos, files, phone number, IMEI or location history.
 The Apps screen lists the apps that appear on your home screen, with their names, versions and icons, so you can open each one's settings.
@@ -19,7 +19,7 @@ SystemX works without any of these. Each one is asked for only when you open the
 - Usage access: to show how much storage each app and its cache use on the Apps screen, for Screen time: how long each app was on screen, how often it was opened, unlocks and daily screen-on time, and for Data usage: how much Wi-Fi and mobile data each app used, from Android's own network statistics. SystemX reads this on the phone only, never stores a copy and never sends it anywhere.
 Fingerprint and face checks use Android's own prompt. SystemX only learns whether it matched; it never receives biometric data.
 ## IP lookup
-When you tap Look up in Tools › IP lookup, SystemX asks a lookup service where your public IP address is registered: ipinfo.io first, then ipwho.is, ipapi.co or ipify.org only if the one before doesn't answer. Like every website, that service receives your IP address with the request; SystemX sends nothing else (no device details, no identifiers). It returns the approximate city, region, country, internet provider and time zone of your IP address, which SystemX shows and does not store. Each service handles the request under its own privacy policy. Nothing is sent until you tap.
+When you tap Look up in Tools › IP lookup, SystemX asks a lookup service where your public IP address is registered: ipinfo.io first, then ipwho.is or ipapi.co only if the one before doesn't answer. If none of them answers, SystemX asks ipify.org for your public IP address alone, without any location. Like every website, that service receives your IP address with the request; SystemX sends nothing else (no device details, no identifiers). The first three return the approximate city, region, country, internet provider and time zone of your IP address; ipify.org returns only the address. SystemX shows the answer and does not store it. Each service handles the request under its own privacy policy. Nothing is sent until you tap.
 ## What SystemX stores on your phone
 - Your settings.
 - Battery, temperature and memory history for the last 8 days, and a log of recent charging sessions, if the app has run in the background.
@@ -30,7 +30,7 @@ SystemX shares nothing on its own. If you tap Share on a spec sheet or a report,
 ## Google Play
 If you installed SystemX from Google Play, the Play Store app may show a rating request or offer an update. These are handled entirely by Google Play under Google's privacy policy. Crash and performance statistics Google collects for all apps (Android vitals) follow your device settings.
 ## Children
-SystemX is not directed at children under 13 and collects no personal information from anyone.
+SystemX is not directed at children under 13. It needs no account and asks no one for personal information. If someone uses IP lookup, their public IP address is sent to a lookup service as described above.
 ## Changes
 If this policy changes, the new version will be shown here with a new date.
 ## Contact
