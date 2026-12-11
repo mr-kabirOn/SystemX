@@ -9,7 +9,7 @@ SystemX shows information about your Android phone and tests its hardware. It is
 To show device information and live readings, SystemX reads what Android makes available to apps: model and system version, processor, memory, storage, battery, display, network status, SIM and mobile network details, cameras, sensors, media capabilities and security settings. It does not read your contacts, messages, call logs, photos, files, phone number, IMEI or location history.
 The Apps screen lists the apps that appear on your home screen, with their names, versions and icons, so you can open each one's settings.
 ## Permissions, and when they are used
-SystemX works without any of these. Each one is asked for only when you open the feature that needs it, after an explanation, and you can say no.
+SystemX works without any of these. Each permission or special access is asked for only when you open the feature that needs it. SystemX first explains why it is needed, and you can decline, or turn it off later in Android settings. Usage access and Display over other apps are turned on by you in Android settings, not in a pop-up.
 - Location: Android only shows the Wi-Fi network name to apps with this permission; also used during the GPS test. SystemX never records or stores your location.
 - Phone: to show SIM slots, carrier names and the mobile network type. It is not used to make calls or read your phone number.
 - Camera: only during the camera test. The photo is shown on screen and deleted when the test ends.
@@ -24,11 +24,11 @@ When you tap Look up in Tools › IP lookup, SystemX asks a lookup service where
 - Your settings.
 - Battery, temperature and memory history for the last 8 days, and a log of recent charging sessions, if the app has run in the background.
 - Your hardware test results and checkup reports.
-This data is kept in the app's private storage, protected by Android. You can delete it any time in Settings, Clear all history, and uninstalling the app removes everything. Android's own backup may include your SystemX settings in your Google account backup, as it does for other apps; history and test results are excluded.
+This data is kept in the app's private storage, protected by Android. You can delete your history and test results any time in Settings, Clear all history. Uninstalling removes all of the app's data from the phone. If Android backup is on, your SystemX settings (not history or test results) may stay in your Google account backup, as for other apps, and can come back if you reinstall.
 ## Sharing
 SystemX shares nothing on its own. If you tap Share on a spec sheet or a report, Android's share menu opens and you choose where it goes. What happens next is up to the app you pick.
 ## Google Play
-If you installed SystemX from Google Play, the Play Store app may show a rating request or offer an update. These are handled entirely by Google Play under Google's privacy policy. Crash and performance statistics Google collects for all apps (Android vitals) follow your device settings.
+If you installed SystemX from Google Play, the Play Store app may show a rating request or offer an update. These are handled entirely by Google Play under Google's privacy policy. Google Play may also collect app stability and performance information (Android vitals) for all apps, separately from SystemX and under Google's own privacy practices.
 ## Children
 SystemX is not directed at children under 13. It needs no account and asks no one for personal information. If someone uses IP lookup, their public IP address is sent to a lookup service as described above.
 ## Changes
