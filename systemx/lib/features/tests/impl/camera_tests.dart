@@ -29,6 +29,10 @@ class _CameraTestState extends State<CameraTest> {
   XFile? _photo;
   String? _error;
   bool _busy = false;
+  bool _opening = false;
+  // Bumped whenever the camera is released, so an open that was still in
+  // progress knows its result is stale.
+  int _generation = 0;
   AppLifecycleListener? _lifecycle;
 
   bool get _rear => widget.test == HwTest.rearCamera;
@@ -37,8 +41,9 @@ class _CameraTestState extends State<CameraTest> {
   void initState() {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) => _open());
-    // Android takes the camera away while the app is in the background; the
-    // plugin doesn't reopen it, so release it on leaving and reopen on return.
+    // Android takes the camera away while the app is in the background (and
+    // briefly while a permission dialog is closing); the plugin doesn't
+    // reopen it, so release it on leaving and reopen on return.
     _lifecycle = AppLifecycleListener(
       onInactive: _release,
       onResume: () {
@@ -48,15 +53,21 @@ class _CameraTestState extends State<CameraTest> {
   }
 
   void _release() {
+    if (_photo != null) return;
+    _generation++;
     final c = _controller;
-    if (c == null || _photo != null) return;
+    if (c == null) return;
     _controller = null;
     if (mounted) setState(() {});
     c.dispose();
   }
 
   Future<void> _open() async {
-    if (!mounted) return;
+    // One open at a time: resuming while the first open is still running
+    // used to start a second one, which found the camera busy and failed.
+    if (!mounted || _opening) return;
+    _opening = true;
+    var stale = false;
     final l = AppLocalizations.of(context);
     try {
       final cams = await availableCameras();
@@ -66,15 +77,47 @@ class _CameraTestState extends State<CameraTest> {
         widget.done(TestStatus.skipped, _rear ? l.nNoRearCamera : l.nNoFrontCamera);
         return;
       }
-      final c = CameraController(desc, ResolutionPreset.high, enableAudio: false);
-      await c.initialize();
-      if (!mounted) {
-        await c.dispose();
+      // The camera can still be held for a moment after a permission dialog
+      // or another app lets go of it, so a failed start is retried briefly.
+      for (var attempt = 0;; attempt++) {
+        final gen = _generation;
+        final c = CameraController(desc, ResolutionPreset.high, enableAudio: false);
+        try {
+          await c.initialize();
+        } catch (_) {
+          await c.dispose();
+          if (!mounted || gen != _generation) {
+            stale = true;
+            return;
+          }
+          if (attempt >= 2) rethrow;
+          await Future<void>.delayed(const Duration(milliseconds: 600));
+          if (!mounted || gen != _generation) {
+            stale = true;
+            return;
+          }
+          continue;
+        }
+        if (!mounted || gen != _generation) {
+          // Released while opening (app left the screen): resume reopens.
+          await c.dispose();
+          stale = true;
+          return;
+        }
+        setState(() => _controller = c);
         return;
       }
-      setState(() => _controller = c);
     } catch (e) {
       if (mounted) setState(() => _error = l.nCameraError);
+    } finally {
+      _opening = false;
+      // If the app came back while this stale open was finishing, the resume
+      // was skipped; open again now.
+      if (stale &&
+          mounted &&
+          WidgetsBinding.instance.lifecycleState == AppLifecycleState.resumed) {
+        _open();
+      }
     }
   }
 
