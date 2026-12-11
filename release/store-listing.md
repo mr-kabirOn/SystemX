@@ -29,7 +29,7 @@ EVERY SPEC YOUR PHONE EXPOSES
 • Installed apps with their size and cache, one tap from each app's Clear cache page
 • Screen time: daily screen-on time, time and opens per app, and estimated battery use per app
 • Data usage: Wi-Fi and mobile data per app, for each of the last 7 days
-• Bangladeshi carrier codes for balance, internet, minutes and SMS: open the dialer with the right code
+• Carrier codes for balance, internet and minutes in Bangladesh, India, the Gulf countries, Singapore and Malaysia: open the dialer with the right code
 
 BATTERY HEALTH
 • Real capacity measured on every charge with the battery's own counter, and how it changes over weeks
@@ -96,7 +96,7 @@ SystemX দেখায় আপনার অ্যান্ড্রয়ে�
 • সব স্পেকে সার্চ, লম্বা চাপে কপি, পুরো স্পেক শিট শেয়ার
 • সেলস কোড ও অঞ্চল, যে অ্যান্ড্রয়েড ভার্সনে বাজারে এসেছে, One UI / HyperOS ভার্সন, নক্স ওয়ারেন্টি
 • ইনস্টল করা অ্যাপের সাইজ ও ক্যাশ, প্রতিটি অ্যাপের ক্যাশ মোছার পেজে এক ট্যাপে
-• বাংলাদেশি অপারেটরের ব্যালেন্স, ইন্টারনেট, মিনিট ও SMS কোড: সঠিক কোডসহ ডায়ালার খোলে
+• বাংলাদেশ, ভারত, উপসাগরীয় দেশ, সিঙ্গাপুর ও মালয়েশিয়ার অপারেটরের ব্যালেন্স, ইন্টারনেট ও মিনিট কোড: সঠিক কোডসহ ডায়ালার খোলে
 
 ব্যাটারি হেলথ
 • প্রতিটি চার্জে ব্যাটারির নিজস্ব কাউন্টারে মাপা আসল ক্যাপাসিটি, আর সপ্তাহে সপ্তাহে তার পরিবর্তন
