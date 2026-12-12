@@ -9,63 +9,62 @@ Bangla goes in a translation (Add translation › Bengali – bn-BD).
 SystemX: Device Info & Test
 
 **Short description** (80 max)
-Phone specs, battery health, 32 hardware tests and a used phone check. Private.
+Device specifications, battery health, 32 hardware tests and used phone checks.
 
 **Full description** (4000 max)
 
-SystemX shows what is inside your Android phone and checks that every part works. Everything happens on your phone: no account, no ads, no tracking. The app goes online only when you tap Look up in IP lookup.
+SystemX gives you a complete, accurate view of your Android phone and verifies that every component works as it should. All processing takes place on your device: there is no account, no advertising and no tracking. The app connects to the internet only when you request an IP lookup.
 
-LIVE DASHBOARD
-• A health score from battery health, temperature, storage and memory, with an explanation of how it is calculated
-• Live CPU clock speeds per core, memory, battery current and watts, network speed and thermal headroom
-• Live charts you can scrub and pause, plus 24-hour and 7-day history
-• One clear, useful tip at a time, such as when to free up storage or check for a security update
+Live Dashboard
+• A device health score based on battery health, temperature, storage and memory, with a clear explanation of how it is calculated
+• Real-time CPU frequency for each core, memory usage, battery current and power, network speed and thermal headroom
+• Interactive live charts with 24-hour and 7-day history
+• Practical recommendations, such as when to free up storage or install a security update
 
-EVERY SPEC YOUR PHONE EXPOSES
-• 15 categories: device, Android system, processor, graphics, memory, storage, battery, display, network, SIM, cameras, sensors, media, features and a security check
-• Real marketing names (for example "Snapdragon 8 Gen 2" instead of a model code)
-• Search across every spec, long-press to copy, and share the whole spec sheet
-• Sales code and region, Android version it launched with, One UI / HyperOS version, Knox warranty status
-• Installed apps with their size and cache, one tap from each app's Clear cache page
-• Screen time: daily screen-on time, time and opens per app, and estimated battery use per app
-• Data usage: Wi-Fi and mobile data per app, for each of the last 7 days
-• Carrier codes for balance, internet and minutes in Bangladesh, India, the Gulf countries, Singapore and Malaysia: open the dialer with the right code
+Detailed Specifications
+• 15 categories: device, Android system, processor, graphics, memory, storage, battery, display, network, SIM, cameras, sensors, media, features and security
+• Recognisable product names (for example, "Snapdragon 8 Gen 2" instead of an internal model code)
+• Search across all specifications, copy any value and share the complete specification sheet
+• Sales code and region, launch Android version, One UI / HyperOS version and Knox warranty status
+• Installed apps with their size and cache, with direct access to each app's storage settings
+• Screen time: daily screen-on time, usage time and launches per app, and estimated battery use per app
+• Data usage: Wi-Fi and mobile data per app for each of the last 7 days
+• Carrier service codes for balance, internet and minutes in Bangladesh, India, the Gulf countries, Singapore and Malaysia
 
-BATTERY HEALTH
-• Real capacity measured on every charge with the battery's own counter, and how it changes over weeks
-• Drain per hour with the screen on and in standby
-• Charge cycles when the phone reports them, charging speed in mA and W
+Battery Health
+• Actual battery capacity, measured on every charge using the battery's own counter, and how it changes over time
+• Battery drain per hour with the screen on and in standby
+• Charge cycles (where reported by the device) and charging speed in mA and W
 
-USED PHONE CHECK
-• Buying a second-hand phone? Check it before you pay
-• Compares the model, storage, RAM and sales region with what the seller claims
-• Shows whether the software was modified (root, unlocked bootloader, Knox), the battery's condition and every failed hardware test
-• A clear verdict and a PDF report to share
+Used Phone Check
+• Inspect a second-hand phone before you buy it
+• Compares the model, storage, RAM and sales region with the seller's description
+• Detects software modifications (root, unlocked bootloader, Knox status), reports battery condition and lists any failed hardware tests
+• Provides a clear verdict and a shareable PDF report
 
-32 HARDWARE TESTS AND A REPORT
-• Display: dead pixels, color banding, burn-in, touch grid, multi-touch, brightness
-• Audio: loudspeaker, earpiece, microphone, speaker-to-microphone loop, headphone jack, USB audio
+32 Hardware Tests with Reports
+• Display: dead pixels, colour banding, burn-in, touch grid, multi-touch and brightness
+• Audio: loudspeaker, earpiece, microphone, speaker-to-microphone loop, headphone jack and USB audio
 • Vibration, volume buttons, cameras, flashlight, six sensors, Wi-Fi, Bluetooth, GPS, NFC, mobile signal, fingerprint, charging and storage speed
-• A guided checkup with a report you can save as PDF
-• CPU stress test (does the phone slow down when hot?), refresh rate test and touch response test, all with automatic safety limits
+• A guided full checkup with a report you can save as a PDF
+• CPU stress test, refresh rate test and touch response test, each with automatic safety limits
 
-ALERTS YOU CONTROL
-• Charge alarm at 80, 85, 90 or 100%, battery low, battery hot, charging finished, storage almost full
-• Optional live status notification: battery, health, temperature, power, network speed and RAM at a glance
+Alerts and Monitoring
+• Charge alarm at 80, 85, 90 or 100%, plus alerts for low battery, high temperature, charging complete and low storage
+• Optional live status notification showing battery, health, temperature, power, network speed and memory
 • Internet speed meter in the status bar
-• Home screen widgets, a Quick Settings tile and home-screen shortcuts to Data usage, Speed meter and Compass
+• Home screen widgets, a Quick Settings tile and shortcuts to Data usage, Speed meter and Compass
 
-TOOLS
-• Floating monitor over any app: screen FPS, RAM, battery current and power, temperature, download speed
+Tools
+• Floating monitor over any app: screen FPS, memory, battery current and power, temperature and download speed
 • Bubble level, compass, sound meter, light meter and magnetic field meter
-• IP lookup: your public IP, internet provider and approximate location, plus your local network addresses
-• Live status notification with the values you choose
+• IP lookup: your public IP address, internet provider and approximate location, along with local network addresses
 
-HONEST AND PRIVATE
-• Every value comes from the system. Estimates are labelled, and anything Android hides says so instead of showing a guess
-• No fake speed-ups: only real measurements
-• Works without any permissions; each one is asked only when you open the feature that needs it
-• Dark, light and pure-black themes, Material You colors, English and Bangla
+Accurate and Private
+• Every value is read directly from the system. Estimates are clearly labelled, and information Android does not provide is shown as unavailable rather than guessed
+• No artificial "boosters" or exaggerated claims, only genuine measurements
+• No permissions are required to start. Each permission is requested only when you open the feature that needs it
+• Dark, light and pure black themes, Material You colours, and full English and Bangla support
 
 **Category**: Tools
 **Tags**: Device information, System monitor, Diagnostics
