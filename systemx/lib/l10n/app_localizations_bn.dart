@@ -1551,9 +1551,6 @@ class AppLocalizationsBn extends AppLocalizations {
   String get factorStorage => 'খালি স্টোরেজ';
 
   @override
-  String get factorMemory => 'খালি মেমরি';
-
-  @override
   String get factorCheckup => 'সর্বশেষ পরীক্ষা';
 
   @override

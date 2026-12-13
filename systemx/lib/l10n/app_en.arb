@@ -487,7 +487,6 @@
   "factorBattery": "Battery health",
   "factorTemperature": "Temperature",
   "factorStorage": "Free storage",
-  "factorMemory": "Free memory",
   "factorCheckup": "Last checkup",
   "tipNoScreenLock": "No screen lock is set. Anyone who picks up your phone can open it.",
   "tipMemoryLow": "Memory is almost full, so Android is closing background apps.",

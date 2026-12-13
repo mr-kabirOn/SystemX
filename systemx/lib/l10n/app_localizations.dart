@@ -2834,12 +2834,6 @@ abstract class AppLocalizations {
   /// **'Free storage'**
   String get factorStorage;
 
-  /// No description provided for @factorMemory.
-  ///
-  /// In en, this message translates to:
-  /// **'Free memory'**
-  String get factorMemory;
-
   /// No description provided for @factorCheckup.
   ///
   /// In en, this message translates to:

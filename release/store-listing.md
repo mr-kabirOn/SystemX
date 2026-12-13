@@ -16,7 +16,7 @@ Device specifications, battery health, 32 hardware tests and used phone checks.
 SystemX gives you a complete, accurate view of your Android phone and verifies that every component works as it should. All processing takes place on your device: there is no account, no advertising and no tracking. The app connects to the internet only when you request an IP lookup.
 
 Live Dashboard
-• A device health score based on battery health, temperature, storage and memory, with a clear explanation of how it is calculated
+• A device health score based on battery health, temperature, free storage and your latest checkup, with a clear explanation of how it is calculated
 • Real-time CPU frequency for each core, memory usage, battery current and power, network speed and thermal headroom
 • Interactive live charts with 24-hour and 7-day history
 • Practical recommendations, such as when to free up storage or install a security update
@@ -84,7 +84,7 @@ SystemX: ডিভাইস তথ্য ও টেস্ট
 SystemX দেখায় আপনার অ্যান্ড্রয়েড ফোনের ভেতরে কী আছে, আর পরীক্ষা করে প্রতিটি অংশ ঠিকমতো কাজ করছে কিনা। সবকিছু আপনার ফোনেই হয়: কোনো অ্যাকাউন্ট নেই, বিজ্ঞাপন নেই, ট্র্যাকিং নেই। শুধু আইপি অনুসন্ধানে ট্যাপ করলে অ্যাপটি অনলাইনে যায়।
 
 লাইভ ড্যাশবোর্ড
-• ব্যাটারির স্বাস্থ্য, তাপমাত্রা, স্টোরেজ আর মেমোরি থেকে একটি স্বাস্থ্য স্কোর, কীভাবে হিসাব হয় তার ব্যাখ্যাসহ
+• ব্যাটারির স্বাস্থ্য, তাপমাত্রা, খালি স্টোরেজ আর সর্বশেষ চেকআপ থেকে একটি স্বাস্থ্য স্কোর, কীভাবে হিসাব হয় তার ব্যাখ্যাসহ
 • প্রতিটি কোরের লাইভ CPU ক্লক, মেমোরি, ব্যাটারির কারেন্ট ও ওয়াট, নেটওয়ার্ক স্পিড আর তাপের হেডরুম
 • লাইভ চার্ট, সাথে ২৪ ঘণ্টা ও ৭ দিনের ইতিহাস
 • একবারে একটি কাজের টিপস, যেমন কখন স্টোরেজ খালি করবেন বা সিকিউরিটি আপডেট দেখবেন

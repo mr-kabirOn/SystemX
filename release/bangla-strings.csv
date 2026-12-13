@@ -561,7 +561,6 @@ History charts (Monitor),History charts (Monitor),range24h,24 h,২৪ ঘণ্
 History charts (Monitor),History charts (Monitor),range7d,7 days,৭ দিন
 Home tab,Home tab,daysAgo,"{n, plural, =1{yesterday} other{{n} days ago}}","{n, plural, =1{গতকাল} other{{n} দিন আগে}}"
 Home tab,Home tab,factorCheckup,Last checkup,সর্বশেষ পরীক্ষা
-Home tab,Home tab,factorMemory,Free memory,খালি মেমরি
 Home tab,Home tab,factorStorage,Free storage,খালি স্টোরেজ
 Home tab,Home tab,factorTemperature,Temperature,তাপমাত্রা
 Home tab,"Home tab, Device › category pages",freeAmount,{amount} free,{amount} খালি
@@ -934,7 +933,6 @@ Tests › Sensor tests,Tests › Sensor tests,sensorNotResponding,The sensor doe
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",iGps,Stand near a window or go outside. Finding satellites can take a minute.,জানালার কাছে দাঁড়ান অথবা বাইরে যান। স্যাটেলাইট খুঁজে পেতে এক মিনিট পর্যন্ত লাগতে পারে।
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",itDoesntWork,It doesn't recognize me,শনাক্ত করতে পারছে না
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",measuring,Measuring…,পরিমাপ করা হচ্ছে…
-"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nBluetoothOff,Bluetooth is off,ব্লুটুথ বন্ধ
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nBluetoothOn,Bluetooth is on and responding,ব্লুটুথ চালু আছে এবং সাড়া দিচ্ছে
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nChargingDetected,Detected ({source}),পাওয়া গেছে ({source})
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nChargingPeak,"Detected ({source}), peak {peak} mA","পাওয়া গেছে ({source}), সর্বোচ্চ {peak} mA"
@@ -944,7 +942,6 @@ Tests › Sensor tests,Tests › Sensor tests,sensorNotResponding,The sensor doe
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nGpsNoFix,"{seen} satellites seen, no fix yet. Try outdoors.","{seen}টি স্যাটেলাইট শনাক্ত হয়েছে, তবে এখনো অবস্থান নির্ণয় হয়নি। খোলা জায়গায় চেষ্টা করুন।"
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nGpsNone,No satellites found,কোনো স্যাটেলাইট পাওয়া যায়নি
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nLocationOff,Skipped because Location is off,লোকেশন বন্ধ থাকায় বাদ দেওয়া হয়েছে
-"Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNfcOff,NFC is off,NFC বন্ধ
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNoBiometrics,No fingerprint or face hardware,ফিঙ্গারপ্রিন্ট বা ফেস আনলক হার্ডওয়্যার নেই
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNoBluetooth,No Bluetooth on this phone,এই ফোনে ব্লুটুথ নেই
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNoCharger,No charger at hand,হাতের কাছে চার্জার নেই
@@ -966,6 +963,9 @@ Tests › Sensor tests,Tests › Sensor tests,sensorNotResponding,The sensor doe
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…), Device › category pages",signalBars,{level} of 4 bars,৪টির মধ্যে {level}টি বার
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",tryAgain,Try again,আবার চেষ্টা করুন
 "Tests › System tests (buttons, vibration, Wi-Fi, GPS…)","Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",waitingForCharger,Waiting for a charger,চার্জারের জন্য অপেক্ষা করা হচ্ছে
+Tests › running a test,Tests › running a test,btNeedsOn,"Turn on Bluetooth, then come back. The test starts again on its own.",ব্লুটুথ চালু করে ফিরে আসুন। পরীক্ষাটি স্বয়ংক্রিয়ভাবে আবার শুরু হবে।
+Tests › running a test,Tests › running a test,btOffTitle,Bluetooth is turned off,ব্লুটুথ বন্ধ আছে
+Tests › running a test,Tests › running a test,btTurnOn,Turn on Bluetooth,ব্লুটুথ চালু করুন
 Tests › running a test,"Tests › running a test, Tests › test screen frame, Tests › System tests (buttons, vibration, Wi-Fi, GPS…), Tests › Sensor tests, Tests › Camera tests, Tests › Display tests, Tests › Audio tests",done,Done,সম্পন্ন
 Tests › running a test,Tests › running a test,fixAudio,"Clean the grille with a soft dry brush, remove any case or screen protector covering it, and test again.","নরম ও শুকনো ব্রাশ দিয়ে গ্রিল পরিষ্কার করুন, একে ঢেকে রাখা কভার বা স্ক্রিন প্রটেক্টর সরিয়ে আবার পরীক্ষা করুন।"
 Tests › running a test,Tests › running a test,fixBiometrics,"Clean the sensor and your finger, re-enroll in Settings › Security, and test again.","সেন্সর ও আঙুল পরিষ্কার করুন, সেটিংস › নিরাপত্তা থেকে পুনরায় নিবন্ধন করে আবার পরীক্ষা করুন।"
@@ -977,7 +977,13 @@ Tests › running a test,Tests › running a test,fixDisplay,Restart the phone a
 Tests › running a test,Tests › running a test,fixHaptics,"Restart the phone and test again. If it still fails, the part may need service.",ফোন রিস্টার্ট করে আবার পরীক্ষা করুন। তবুও ব্যর্থ হলে যন্ত্রাংশটি মেরামতের প্রয়োজন হতে পারে।
 Tests › running a test,Tests › running a test,fixSensor,"Remove the case, restart the phone and test again.","কভার খুলে ফোন রিস্টার্ট করুন, তারপর আবার পরীক্ষা করুন।"
 Tests › running a test,Tests › running a test,fixStorage,Free up some space and test again.,কিছু জায়গা খালি করে আবার পরীক্ষা করুন।
+Tests › running a test,"Tests › running a test, Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nBluetoothOff,Bluetooth is off,ব্লুটুথ বন্ধ
+Tests › running a test,Tests › running a test,nfcNeedsOn,"Turn on NFC, then come back. The test starts again on its own.",NFC চালু করে ফিরে আসুন। পরীক্ষাটি স্বয়ংক্রিয়ভাবে আবার শুরু হবে।
+Tests › running a test,Tests › running a test,nfcOffTitle,NFC is turned off,NFC বন্ধ আছে
+Tests › running a test,Tests › running a test,nfcTurnOn,Turn on NFC,NFC চালু করুন
+Tests › running a test,"Tests › running a test, Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nNfcOff,NFC is off,NFC বন্ধ
 Tests › running a test,"Tests › running a test, Tests › System tests (buttons, vibration, Wi-Fi, GPS…)",nPermissionDenied,Permission not allowed,অনুমতি দেওয়া হয়নি
+Tests › running a test,"Tests › running a test, Tests › test screen frame, Tests › System tests (buttons, vibration, Wi-Fi, GPS…), Tests › Display tests, Data usage",skip,Skip,এড়িয়ে যান
 Tests › running a test,"Tests › running a test, Tests › PDF report, Tools › Used phone check",statusFailed,Failed,ব্যর্থ
 Tests › running a test,"Tests › running a test, Tests › PDF report",statusNotRun,Not run,চালানো হয়নি
 Tests › running a test,"Tests › running a test, Tests › PDF report",statusPassed,Passed,উত্তীর্ণ
@@ -985,7 +991,6 @@ Tests › running a test,"Tests › running a test, Tests › PDF report",status
 Tests › running a test,Tests › running a test,testAgain,Test again,আবার পরীক্ষা করুন
 Tests › running a test,Tests › running a test,testingAutomatically,Testing…,পরীক্ষা চলছে…
 Tests › test screen frame,"Tests › test screen frame, Device › Sensors (live sheet), Device › category pages",no,No,না
-Tests › test screen frame,"Tests › test screen frame, Tests › System tests (buttons, vibration, Wi-Fi, GPS…), Tests › Display tests, Data usage",skip,Skip,এড়িয়ে যান
 Tests › test screen frame,"Tests › test screen frame, Tests › Display tests",skippedByYou,Skipped,বাদ দেওয়া হয়েছে
 Tests › test screen frame,"Tests › test screen frame, Device › Sensors (live sheet), Device › category pages",yes,Yes,হ্যাঁ
 Tools tab,"Tools tab, Device › Apps",appsTitle,Apps,অ্যাপ

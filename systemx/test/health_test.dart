@@ -43,14 +43,27 @@ void main() {
       expect(s.parts.map((p) => p.factor), isNot(contains(HealthFactor.checkup)));
     });
 
-    test('heat, full storage and low memory pull it down', () {
+    test('real heat and full storage pull it down', () {
       final full = StorageInfo(total: 128000000000, free: 3000000000, volumes: []);
-      final s = healthScore(
-        battery: battery,
-        storage: full,
-        live: with_(temp: 46, avail: 300 * 1024 * 1024),
-      )!;
+      final s = healthScore(battery: battery, storage: full, live: with_(temp: 47))!;
       expect(s.score, lessThan(60));
+    });
+
+    test('free memory does not move the score', () {
+      final roomy = healthScore(battery: battery, storage: storage, live: with_(avail: live.memTotal ~/ 2))!;
+      final tight = healthScore(battery: battery, storage: storage, live: with_(avail: live.memTotal ~/ 20))!;
+      expect(tight.score, roomy.score);
+      expect(tight.parts.map((p) => p.factor),
+          [HealthFactor.battery, HealthFactor.temperature, HealthFactor.storage]);
+    });
+
+    test('everyday warmth up to 40 °C costs nothing; real heat does', () {
+      int at(double t) => healthScore(battery: battery, storage: storage, live: with_(temp: t))!.score;
+      expect(at(30), 100);
+      expect(at(38), 100);
+      expect(at(40), 100);
+      expect(at(44), lessThan(100));
+      expect(at(48), lessThan(at(44)));
     });
 
     test('missing data is left out rather than guessed', () {

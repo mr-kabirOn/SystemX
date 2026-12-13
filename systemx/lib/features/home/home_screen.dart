@@ -57,12 +57,16 @@ class HomeScreen extends ConsumerWidget {
     final s = live.latest;
     final lastCheckup = ref.watch(testHistoryProvider).value?.lastCheckup;
 
-    final score = healthScore(
-      battery: snap?.battery,
-      storage: snap?.storage,
-      live: s,
-      checkupScore: lastCheckup != null && lastCheckup.hasScore ? lastCheckup.score : null,
-    );
+    // Wait for both the snapshot and the first live reading, so the score
+    // doesn't show a number from half the data and then change.
+    final score = snap == null || s == null
+        ? null
+        : healthScore(
+            battery: snap.battery,
+            storage: snap.storage,
+            live: s,
+            checkupScore: lastCheckup != null && lastCheckup.hasScore ? lastCheckup.score : null,
+          );
     final tip = pickTips(
       live: s,
       storage: snap?.storage,
@@ -266,7 +270,6 @@ class HomeScreen extends ConsumerWidget {
               HealthFactor.battery => l.factorBattery,
               HealthFactor.temperature => l.factorTemperature,
               HealthFactor.storage => l.factorStorage,
-              HealthFactor.memory => l.factorMemory,
               HealthFactor.checkup => l.factorCheckup,
             };
         return SafeArea(

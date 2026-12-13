@@ -5,7 +5,7 @@ import '../../platform/platform.dart';
 import '../device/spec_sheets.dart';
 
 /// One input to the health score.
-enum HealthFactor { battery, temperature, storage, memory, checkup }
+enum HealthFactor { battery, temperature, storage, checkup }
 
 @immutable
 class HealthPart {
@@ -34,6 +34,9 @@ double _lerp(double x, double x0, double x1, double y0, double y1) {
 
 /// Health score from what the phone reports right now. Factors without data
 /// are left out and the rest re-weighted, so the score never guesses.
+/// Free memory is not a factor: Android keeps memory full of cached apps on
+/// purpose, so it says nothing about the phone's health and only made the
+/// score jump around.
 HealthScore? healthScore({
   BatteryInfo? battery,
   StorageInfo? storage,
@@ -54,9 +57,11 @@ HealthScore? healthScore({
     parts.add(HealthPart(HealthFactor.battery, v, 25));
   }
 
+  // Everyday use, charging or a checkup warms a phone to the high 30s; only
+  // heat beyond that counts, so the score doesn't drift with normal use.
   final temp = live?.batteryTempC ?? battery?.tempC;
   if (temp != null && temp > 0) {
-    var v = _lerp(temp, 35, 45, 1, 0.2);
+    var v = _lerp(temp, 40, 48, 1, 0.2);
     final status = live?.thermalStatus ?? -1;
     if (status >= 3) v = v < 0.3 ? v : 0.3;
     parts.add(HealthPart(HealthFactor.temperature, v, 20));
@@ -66,12 +71,6 @@ HealthScore? healthScore({
     final free = storage.free / storage.total;
     parts.add(HealthPart(
         HealthFactor.storage, _lerp(free, 0.05, 0.20, 0.2, 1), 20));
-  }
-
-  if (live != null && live.memTotal > 0) {
-    final avail = live.memAvailable / live.memTotal;
-    parts.add(HealthPart(
-        HealthFactor.memory, _lerp(avail, 0.10, 0.25, 0.3, 1), 15));
   }
 
   if (checkupScore != null) {

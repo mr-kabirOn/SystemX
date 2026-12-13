@@ -65,9 +65,12 @@ void main() {
 
   testWidgets('screen shows summary, habits, chart and grouped sessions', (tester) async {
     final today = DateTime.now();
+    // Halfway between midnight and now, so it is today even just after midnight.
+    final midnight = DateTime(today.year, today.month, today.day);
+    final earlierToday = midnight.add(today.difference(midnight) ~/ 2);
     final bg = FakeBackgroundApi()
       ..chargeSessions = [
-        _s(today.subtract(const Duration(hours: 3)), const Duration(hours: 1), 25, 85, cap: 4600),
+        _s(earlierToday, const Duration(hours: 1), 25, 85, cap: 4600),
         _s(today.subtract(const Duration(days: 1, hours: 2)), const Duration(hours: 2), 10, 100, temp: 46),
         _s(today.subtract(const Duration(days: 1, hours: 5)), const Duration(minutes: 2), 59, 58),
       ];

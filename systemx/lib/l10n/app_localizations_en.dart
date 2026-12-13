@@ -1556,9 +1556,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get factorStorage => 'Free storage';
 
   @override
-  String get factorMemory => 'Free memory';
-
-  @override
   String get factorCheckup => 'Last checkup';
 
   @override
