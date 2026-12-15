@@ -45,7 +45,22 @@ all of it in one update, after version 3 is approved.
   opens its setup instead of asking for the permission during the guide.
 - Keep the guide the same length (no extra page).
 
-## 6. More tester feedback
+## 6. "First set up" date earlier than the manufactured date (tester report)
+- Seen on a Galaxy S21 Ultra (SM-G998U, One UI 7): Manufactured Oct 28, 2021
+  but First set up Dec 31, 2019, which is impossible.
+- Cause: "First set up" comes from the install time of the phone's built-in
+  apps. Some firmware stamps them with a placeholder date (here around
+  1 Jan 2020) instead of the real first boot. We already ignore the old 2009
+  placeholder, but not this one, and three apps share it so it passes the
+  "three apps agree" rule (SystemProbe.setupTimeMs, SysParsers.setupTime).
+- Fix:
+  - Ignore install times before the manufactured date when the phone
+    reports one (Samsung does).
+  - Never show a set-up date earlier than the manufactured date; hide the
+    row instead of showing a wrong date. Same rule in Used phone check.
+  - Add a test with this phone's numbers.
+
+## 7. More tester feedback
 - Add anything testers report before we start.
 
 ## When we build it
