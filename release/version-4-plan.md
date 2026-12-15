@@ -1,0 +1,54 @@
+# Version 4 plan (1.0.0+4)
+
+Collected from our own testing and tester feedback during the closed test.
+Nothing here is built yet. We wait for more tester feedback first, then do
+all of it in one update, after version 3 is approved.
+
+## 1. Health score waits for a checkup
+- Before the first full checkup, show the grey ring with "–" instead of a
+  number. Never show 0 (looks like a broken phone) or 100 (looks guessed).
+- Message under it: "Run a full checkup to get your health score.", with
+  the Run checkup button. Tapping the ring also opens the checkup.
+- After the first checkup the real score appears and updates as now.
+- Update the score explanation sheet ("The score combines what your phone
+  reports right now…") to say it includes the latest checkup. English and
+  Bangla.
+
+## 2. Tools page: icons in one line
+- Cause: each tile centres its icon and name vertically, so a two-line name
+  pushes its icon up. Worse in Bangla.
+- Fix: pin the icon at the top of every tile, name below it
+  (lib/features/tools/tools_screen.dart, ToolTile).
+
+## 3. Faster first screen after the app was closed by Android
+- Seen: after a few hours, opening the app shows "–" on every tile for
+  1–3 s. Worse on phones that close apps aggressively (POCO / MIUI).
+- Cause: Android restarts the app from zero (normal), and the four first
+  readings (identity, battery, storage, security) and the live readings
+  share one queue, so CPU, memory and temperature wait behind them.
+- Fix: measure each step first. Then load live readings first, on their
+  own queue, and show a soft loading shimmer instead of "–".
+
+## 4. Internet speed meter easy to find in Tools (tester feedback)
+- Today it is a switch inside Tools → Alerts & Live status, so people
+  don't find it.
+- Add its own tile at the top of the Monitor section: Internet speed meter,
+  Floating monitor (FPS), Monitor, Alerts & Live status, Widgets.
+- The tile opens a small page with an on/off switch and a preview; it uses
+  the same setting as the switch in Live status, so both stay in step.
+
+## 5. Show the speed meter and FPS monitor in the first-run guide (tester feedback)
+- Change the "Stay ahead of your battery" page into one about live tools:
+  internet speed in the status bar, floating FPS monitor, battery alerts.
+- Quick switch for the speed meter right on that page. The floating monitor
+  needs the "Display over other apps" permission, so offer a button that
+  opens its setup instead of asking for the permission during the guide.
+- Keep the guide the same length (no extra page).
+
+## 6. More tester feedback
+- Add anything testers report before we start.
+
+## When we build it
+- pubspec version 1.0.0+4; run flutter analyze and flutter test.
+- Upload to Closed testing → alpha, release name "4 (1.0.0)".
+- Release notes list the changes above in one or two short lines.
