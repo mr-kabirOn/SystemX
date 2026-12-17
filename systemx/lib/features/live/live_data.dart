@@ -128,7 +128,9 @@ class LiveMonitor extends Notifier<LiveState> {
       _lifecycle = null;
     });
     _schedule(rate);
-    Future.microtask(tick);
+    // Ask straight away, ahead of the other first-screen probes, so the
+    // live tiles fill first after a cold start.
+    tick();
     return stateOrNull ?? const LiveState();
   }
 

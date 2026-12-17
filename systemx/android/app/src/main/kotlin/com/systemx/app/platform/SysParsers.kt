@@ -150,9 +150,26 @@ internal object SysParsers {
     /** 2015-01-01: install times before this are placeholders, not real dates. */
     const val PLAUSIBLE_SINCE_MS = 1_420_070_400_000L
 
-    /** The first of three sorted install times that fall within one day. */
-    fun setupTime(sortedTimes: List<Long>): Long? =
-        sortedTimes.windowed(3).firstOrNull { it.last() - it.first() < 86_400_000L }?.first()
+    /**
+     * The first of three sorted install times that fall within one day,
+     * ignoring placeholders: anything before 2015 or before [notBeforeMs]
+     * (the phone's factory date, when known).
+     */
+    fun setupTime(sortedTimes: List<Long>, notBeforeMs: Long? = null): Long? {
+        val floor = maxOf(PLAUSIBLE_SINCE_MS, notBeforeMs ?: 0L)
+        return sortedTimes.filter { it >= floor }
+            .windowed(3).firstOrNull { it.last() - it.first() < 86_400_000L }?.first()
+    }
+
+    /** Start of a "yyyy-MM-dd" day in UTC, or null. */
+    fun dayStartMs(date: String?): Long? = try {
+        date?.let {
+            java.time.LocalDate.parse(it)
+                .atStartOfDay(java.time.ZoneOffset.UTC).toInstant().toEpochMilli()
+        }
+    } catch (e: java.time.format.DateTimeParseException) {
+        null
+    }
 
     /** A thermal zone reading in °C (files hold millidegrees or degrees), or null if implausible. */
     fun thermalC(raw: Long): Double? {

@@ -313,6 +313,33 @@ void main() {
     expect(searchSpecs(sheets, '   '), isEmpty);
   });
 
+  test('set-up date before the phone was made is hidden', () {
+    final now = DateTime(2026, 12, 15);
+    DeviceIdentity id({String? made, DateTime? setup}) => DeviceIdentity(
+          manufacturer: 'Samsung',
+          brand: 'Samsung',
+          model: 'SM-G998U',
+          marketName: 'Galaxy S21 Ultra',
+          codename: 'p3q',
+          product: 'p3qsqw',
+          board: 'lahaina',
+          hardware: 'qcom',
+          isTablet: false,
+          manufacturedDate: made,
+          setupTimeMs: setup?.millisecondsSinceEpoch,
+        );
+    // Galaxy S21 Ultra seen by a tester: made Oct 2021, "set up" Dec 2019.
+    expect(setupDate(id(made: '2021-10-28', setup: DateTime(2019, 12, 31)), now), isNull);
+    expect(setupDate(id(made: '2021-10-28', setup: DateTime(2021, 10, 28, 18)), now),
+        DateTime(2021, 10, 28, 18));
+    expect(setupDate(id(made: '2021-10-28', setup: DateTime(2022, 2, 1)), now), DateTime(2022, 2, 1));
+    expect(setupDate(id(setup: DateTime(2022, 2, 1)), now), DateTime(2022, 2, 1));
+    expect(setupDate(id(setup: DateTime(2012, 1, 1)), now), isNull);
+    expect(setupDate(id(setup: DateTime(2027, 6, 1)), now), isNull);
+    expect(madeDate(id(made: '2027-06-01'), now), isNull);
+    expect(madeDate(id(made: '2021-10-28'), now), DateTime(2021, 10, 28));
+  });
+
   test('sensor readings show axes and units', () {
     expect(sensorUnit(1), 'm/s²');
     expect(sensorUnit(5), 'lx');

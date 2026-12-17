@@ -28,6 +28,7 @@ Future<void> ticks(WidgetTester tester, ProviderContainer c, [int n = 3]) async 
 void main() {
   testWidgets('dashboard shows live values, score and a tip', (tester) async {
     final c = await pumpApp(tester);
+    await tester.runAsync(() => passCheckup(c));
     await ticks(tester, c);
 
     expect(find.text('Pixel 8'), findsOneWidget);

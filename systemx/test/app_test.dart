@@ -82,7 +82,9 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('Next'));
     await tester.pumpAndSettle();
-    expect(find.text('Stay ahead of your battery'), findsOneWidget);
+    expect(find.text('Live tools and battery alerts'), findsOneWidget);
+    expect(find.text('Internet speed meter'), findsOneWidget);
+    expect(find.text('Floating monitor'), findsOneWidget);
     expect(find.text('Charge alarm at 80%'), findsOneWidget);
 
     await tester.tap(find.text('Skip'));

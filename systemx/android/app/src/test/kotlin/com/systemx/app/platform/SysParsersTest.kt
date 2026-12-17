@@ -123,6 +123,22 @@ class SysParsersTest {
     }
 
     @Test
+    fun setupTimeIgnoresPlaceholdersBeforeTheFactoryDate() {
+        // Galaxy S21 Ultra (SM-G998U): built-in apps stamped ~1 Jan 2020,
+        // phone made 28 Oct 2021, real set-up later.
+        val placeholder = 1_577_836_800_000L // 2020-01-01T00:00Z
+        val made = SysParsers.dayStartMs("2021-10-28")!!
+        val setup = 1_640_000_000_000L // Dec 2021
+        val times = listOf(placeholder, placeholder, placeholder, setup, setup + 1000, setup + 2000)
+        assertEquals(placeholder, SysParsers.setupTime(times))
+        assertEquals(setup, SysParsers.setupTime(times, made))
+        assertNull(SysParsers.setupTime(listOf(placeholder, placeholder, placeholder), made))
+        assertNull(SysParsers.setupTime(listOf(1_200_000_000_000L, 1_200_000_000_000L, 1_200_000_000_000L)))
+        assertNull(SysParsers.dayStartMs("not a date"))
+        assertNull(SysParsers.dayStartMs(null))
+    }
+
+    @Test
     fun skinThermalZonesFindBodySensorsOnly() {
         val zones = SysParsers.skinThermalZones(
             mapOf(

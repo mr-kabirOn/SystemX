@@ -234,11 +234,17 @@ final categorySnapshotProvider = FutureProvider.autoDispose
   return loadSnapshot(ref.watch(deviceApiProvider), category.probes);
 });
 
-/// What the Home screen needs. Leaves out slow probes (codecs, cameras,
-/// sensors) so the dashboard is ready quickly at launch.
+/// Battery and storage for the Home screen's tiles and score. Asked for
+/// first and on their own, so they don't wait behind the slower identity
+/// probe (it scans installed apps for the set-up date).
+final homeVitalsProvider = FutureProvider.autoDispose<DeviceSnapshot>((ref) {
+  return loadSnapshot(ref.watch(deviceApiProvider), const {Probe.battery, Probe.storage});
+});
+
+/// The rest of what the Home screen needs: the phone's name and security
+/// for tips. Leaves out slow probes (codecs, cameras, sensors).
 final homeSnapshotProvider = FutureProvider.autoDispose<DeviceSnapshot>((ref) {
-  return loadSnapshot(ref.watch(deviceApiProvider),
-      const {Probe.identity, Probe.battery, Probe.storage, Probe.security});
+  return loadSnapshot(ref.watch(deviceApiProvider), const {Probe.identity, Probe.security});
 });
 
 /// Every probe at once, for the Device tab summaries, search and sharing.

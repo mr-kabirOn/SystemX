@@ -54,6 +54,7 @@ class _AppShellState extends ConsumerState<AppShell> {
     if (now.difference(_refreshed) < _refreshEvery) return;
     _refreshed = now;
     ref
+      ..invalidate(homeVitalsProvider)
       ..invalidate(homeSnapshotProvider)
       ..invalidate(fullSnapshotProvider)
       ..invalidate(historyProvider)

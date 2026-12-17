@@ -1,8 +1,8 @@
 # Version 4 plan (1.0.0+4)
 
 Collected from our own testing and tester feedback during the closed test.
-Nothing here is built yet. We wait for more tester feedback first, then do
-all of it in one update, after version 3 is approved.
+Status: built in version 1.0.0+4 (items 1–6 plus Send feedback details and
+the privacy policy without a date). Item 7 stays open for the next update.
 
 ## 1. Health score waits for a checkup
 - Before the first full checkup, show the grey ring with "–" instead of a
@@ -62,6 +62,19 @@ all of it in one update, after version 3 is approved.
 
 ## 7. More tester feedback
 - Add anything testers report before we start.
+
+## Also in version 4
+- Send feedback (Settings) now fills in the phone model, Android version and
+  app version; the user sees and edits the email before sending.
+- Privacy policy (website and in-app): no effective date; mentions what
+  Send feedback includes.
+- Speed meter tile opens the live Network page, whose switch sits under the
+  live chart. The first-run guide's floating monitor row opens its setup.
+
+## Release notes (Play Console)
+<en-US>
+The health score now appears after your first full checkup. The internet speed meter and floating FPS monitor are easier to find in Tools and in the first-run guide. Faster start, aligned Tools icons, a fix for impossible set-up dates on some phones, and Send feedback now includes your phone details.
+</en-US>
 
 ## When we build it
 - pubspec version 1.0.0+4; run flutter analyze and flutter test.

@@ -43,6 +43,7 @@ abstract final class SxIcons {
   static const IconData fingerprint = PhosphorIconsFill.fingerprint;
   static const IconData charging = PhosphorIconsFill.lightning;
   static const IconData speed = PhosphorIconsFill.speedometer;
+  static const IconData netSpeed = PhosphorIconsFill.gauge;
   static const IconData notifications = PhosphorIconsFill.bell;
 
   // Test status: never color alone, each has its own shape.

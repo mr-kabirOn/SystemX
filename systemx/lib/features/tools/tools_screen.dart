@@ -8,6 +8,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/sx_icons.dart';
 import '../../ui/widgets/cards.dart';
 import '../../ui/widgets/page_scaffold.dart';
+import '../live/live_screens.dart' show LiveMetric;
 
 /// One tool on the Tools tab.
 class ToolEntry {
@@ -23,8 +24,11 @@ class ToolEntry {
 /// follow the language and colors the theme.
 List<(String, List<ToolEntry>)> toolSections(AppLocalizations l, SxColors sx) => [
       (l.tsMonitor, [
-        ToolEntry(SxIcons.tabMonitorOn, sx.accent, l.monitorTitle, Routes.monitor),
+        // The two most asked-for tools first, so they're easy to find. The
+        // speed meter's page has its on/off switch under the live chart.
+        ToolEntry(SxIcons.netSpeed, sx.network, l.liSpeedMeter, Routes.live(LiveMetric.network)),
         ToolEntry(SxIcons.floating, sx.accent, l.fmTitle, Routes.floating),
+        ToolEntry(SxIcons.tabMonitorOn, sx.accent, l.monitorTitle, Routes.monitor),
         ToolEntry(SxIcons.notifications, sx.accent, l.tsLiveStatus, Routes.alerts),
         ToolEntry(SxIcons.widgets, sx.network, l.tsWidgets, Routes.widgets),
       ]),
@@ -99,7 +103,9 @@ class ToolTile extends StatelessWidget {
           onTap: () => context.push(tool.route),
           radius: SxRadius.tile,
           padding: const EdgeInsets.fromLTRB(4, 12, 4, 10),
-          child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+          // Icons sit at the top so a row of tiles lines them up, however
+          // many lines each name takes.
+          child: Column(children: [
             IconBadge(tool.icon, color: tool.color, size: 40),
             const SizedBox(height: 8),
             Text(

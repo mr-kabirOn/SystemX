@@ -12,6 +12,7 @@ import '../../ui/sx_icons.dart';
 import '../../ui/widgets/logo_mark.dart';
 import '../../ui/widgets/cards.dart';
 import '../../ui/widgets/gauges.dart';
+import '../background/alerts_screen.dart' show setSpeedMeter, speedMeterOn;
 import '../background/background.dart';
 
 class OnboardingScreen extends ConsumerStatefulWidget {
@@ -180,8 +181,10 @@ class _Preferences extends ConsumerWidget {
   }
 }
 
-/// Alerts page controls. Both start off; turning one on asks for the
-/// notification permission first, as in Settings.
+/// Live tools page controls, all off to start. The speed meter and the
+/// charge alarm ask for the notification permission only when turned on;
+/// the floating monitor needs "Display over other apps", so it opens its
+/// own setup instead of asking mid-guide.
 class _AlertChoices extends ConsumerWidget {
   const _AlertChoices();
 
@@ -201,16 +204,24 @@ class _AlertChoices extends ConsumerWidget {
       padding: const EdgeInsets.symmetric(vertical: 4),
       child: Column(children: [
         SwitchListTile(
+          secondary: Icon(SxIcons.netSpeed, color: sx.network),
+          title: Text(l.liSpeedMeter),
+          value: speedMeterOn(c),
+          onChanged: (v) => setSpeedMeter(context, ref, v),
+        ),
+        ListTile(
+          leading: Icon(SxIcons.floating, color: sx.accent),
+          title: Text(l.fmTitle),
+          trailing: TextButton(
+            onPressed: () => context.push(Routes.floating),
+            child: Text(l.onbSetUp),
+          ),
+        ),
+        SwitchListTile(
           secondary: Icon(SxIcons.charging, color: sx.battery),
           title: Text(l.onbChargeAlarm),
           value: c.chargeAlarm,
           onChanged: (v) => set(v, (c) => copyConfig(c, chargeAlarm: v, chargeLimit: 80)),
-        ),
-        SwitchListTile(
-          secondary: Icon(SxIcons.notifications, color: sx.accent),
-          title: Text(l.onbLiveStatus),
-          value: c.liveStatus,
-          onChanged: (v) => set(v, (c) => copyConfig(c, liveStatus: v)),
         ),
       ]),
     );
@@ -282,7 +293,7 @@ class _UsedPhoneArt extends StatelessWidget {
   }
 }
 
-/// Alerts page: two notification cards.
+/// Live tools page: the speed meter, the floating monitor and an alert.
 class _AlertsArt extends StatelessWidget {
   const _AlertsArt();
 
@@ -301,9 +312,11 @@ class _AlertsArt extends StatelessWidget {
     return SizedBox(
       width: 280,
       child: Column(mainAxisSize: MainAxisSize.min, children: [
-        note(SxIcons.charging, sx.battery, l.onbArtCharged),
+        note(SxIcons.netSpeed, sx.network, l.onbArtSpeed),
         const SizedBox(height: 10),
-        note(SxIcons.thermal, sx.thermal, l.onbArtWarm),
+        note(SxIcons.floating, sx.accent, l.onbArtFps),
+        const SizedBox(height: 10),
+        note(SxIcons.charging, sx.battery, l.onbArtCharged),
       ]),
     );
   }

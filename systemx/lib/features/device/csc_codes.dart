@@ -1,3 +1,5 @@
+import '../../platform/platform.dart';
+
 /// Carrier or market behind common Samsung sales codes (CSC). Codes for
 /// unlocked, open-market builds map to null carrier and [CscInfo.open].
 class CscInfo {
@@ -93,6 +95,31 @@ String? flagEmoji(String? iso) {
 /// A month is counted when the same day of a later month is reached; days
 /// past the end of a short month land on its last day (Jan 31 + 1 month is
 /// the end of February).
+/// The phone's factory date, or null when missing or in the future.
+DateTime? madeDate(DeviceIdentity? id, DateTime now) {
+  final made = DateTime.tryParse(id?.manufacturedDate ?? '');
+  if (made == null || made.isAfter(now.add(const Duration(days: 1)))) return null;
+  return made;
+}
+
+/// When the phone was set up, or null when the reading can't be right:
+/// before 2015, in the future, or before the phone was made (some firmware
+/// stamps built-in apps with a placeholder date).
+DateTime? setupDate(DeviceIdentity? id, DateTime now) {
+  final ms = id?.setupTimeMs;
+  if (ms == null) return null;
+  final setup = DateTime.fromMillisecondsSinceEpoch(ms);
+  if (setup.isBefore(DateTime(2015)) || setup.isAfter(now.add(const Duration(days: 1)))) {
+    return null;
+  }
+  final made = madeDate(id, now);
+  if (made != null &&
+      DateTime(setup.year, setup.month, setup.day).isBefore(DateTime(made.year, made.month, made.day))) {
+    return null;
+  }
+  return setup;
+}
+
 (int, int, int) calendarAge(DateTime from, DateTime to) {
   final start = DateTime.utc(from.year, from.month, from.day);
   final end = DateTime.utc(to.year, to.month, to.day);

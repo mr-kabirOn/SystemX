@@ -13,6 +13,7 @@ import 'package:systemx/features/live/live_data.dart';
 import 'package:systemx/features/play/play.dart';
 import 'package:systemx/features/tests/impl/system_tests.dart';
 import 'package:systemx/features/tests/report_pdf.dart';
+import 'package:systemx/features/tests/test_catalog.dart';
 import 'package:systemx/features/tests/test_results.dart';
 import 'dart:io';
 import 'dart:typed_data';
@@ -92,4 +93,13 @@ Future<ProviderContainer> pumpApp(
 Future<void> unmount(WidgetTester tester) async {
   await tester.pumpWidget(const SizedBox());
   await tester.pump();
+}
+
+/// Saves a full checkup where every test passed, so the Home score shows.
+Future<void> passCheckup(ProviderContainer c) async {
+  final at = DateTime.now();
+  await c.read(testHistoryProvider.notifier).saveCheckup(Checkup(at, [
+    TestResult(HwTest.speaker, TestStatus.passed, at: at),
+    TestResult(HwTest.deadPixels, TestStatus.passed, at: at),
+  ]));
 }

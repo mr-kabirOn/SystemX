@@ -1,5 +1,4 @@
 # SystemX privacy policy
-Effective 11 December 2026
 SystemX shows information about your Android phone and tests its hardware. It is built so that your data stays on your phone.
 ## The short version
 - SystemX has no account, no ads, no analytics and no tracking.
@@ -27,11 +26,12 @@ When you tap Look up in Tools › IP lookup, SystemX asks a lookup service where
 This data is kept in the app's private storage, protected by Android. You can delete your history and test results any time in Settings, Clear all history. Uninstalling removes all of the app's data from the phone. If Android backup is on, your SystemX settings (not history or test results) may stay in your Google account backup, as for other apps, and can come back if you reinstall.
 ## Sharing
 SystemX shares nothing on its own. If you tap Share on a spec sheet or a report, Android's share menu opens and you choose where it goes. What happens next is up to the app you pick.
+If you tap Send feedback in Settings, your email app opens with a message to the developer that includes your phone model, Android version and SystemX version. You can read and edit it, and nothing is sent unless you send it yourself.
 ## Google Play
 If you installed SystemX from Google Play, the Play Store app may show a rating request or offer an update. These are handled entirely by Google Play under Google's privacy policy. Google Play may also collect app stability and performance information (Android vitals) for all apps, separately from SystemX and under Google's own privacy practices.
 ## Children
 SystemX is not directed at children under 13. It needs no account and asks no one for personal information. If someone uses IP lookup, their public IP address is sent to a lookup service as described above.
 ## Changes
-If this policy changes, the new version will be shown here with a new date.
+If this policy changes, the new version will be shown here.
 ## Contact
 Questions about this policy can be sent to the developer email shown on the SystemX page in Google Play.

@@ -86,6 +86,7 @@ void main() {
 
   testWidgets('dashboard tiles and gauges have spoken labels', (tester) async {
     final c = await pumpApp(tester);
+    await tester.runAsync(() => passCheckup(c));
     for (var i = 0; i < 3; i++) {
       await tester.runAsync(() => c.read(liveProvider.notifier).tick());
     }

@@ -16,6 +16,31 @@ import '../../ui/widgets/page_scaffold.dart';
 import '../background/background.dart';
 import '../tests/test_results.dart';
 
+/// The Send feedback email: an empty space to write in, then the phone's
+/// model, Android version and app version, so a report says which phone it
+/// came from. The user sees and can edit all of it before sending.
+String feedbackMailto({DeviceIdentity? id, SystemInfo? system, String? appVersion}) {
+  final phone = id == null
+      ? null
+      : id.marketName == id.model
+          ? '${id.manufacturer} ${id.model}'
+          : '${id.marketName} (${id.model})';
+  final android = system == null
+      ? null
+      : [system.release, if (id?.oemSkin != null) '(${id!.oemSkin})'].join(' ');
+  final body = [
+    '',
+    '',
+    '---',
+    if (phone != null) 'Phone: $phone',
+    if (android != null) 'Android: $android',
+    if (appVersion != null) 'SystemX: $appVersion',
+  ].join('\n');
+  return 'mailto:${AppLinks.feedbackEmail}'
+      '?subject=${Uri.encodeComponent('SystemX feedback')}'
+      '&body=${Uri.encodeComponent(body)}';
+}
+
 final _packageInfoProvider =
     FutureProvider<PackageInfo>((ref) => PackageInfo.fromPlatform());
 
@@ -190,8 +215,21 @@ class SettingsScreen extends ConsumerWidget {
                 ListTile(
                   title: Text(l.sendFeedback),
                   trailing: const Icon(Icons.mail_outline_rounded),
-                  onTap: () => ref.read(deviceApiProvider).openLink(
-                      'mailto:${AppLinks.feedbackEmail}?subject=SystemX%20feedback'),
+                  onTap: () async {
+                    final api = ref.read(deviceApiProvider);
+                    Future<T?> get<T>(Future<T> Function() f) async {
+                      try {
+                        return await f();
+                      } catch (_) {
+                        return null;
+                      }
+                    }
+                    await api.openLink(feedbackMailto(
+                      id: await get(api.identity),
+                      system: await get(api.system),
+                      appVersion: version == null ? null : '${version.version} (${version.buildNumber})',
+                    ));
+                  },
                 ),
               ListTile(
                 title: Text(l.licenses),

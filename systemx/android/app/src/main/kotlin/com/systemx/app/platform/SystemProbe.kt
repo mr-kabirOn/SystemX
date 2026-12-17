@@ -18,6 +18,7 @@ import java.util.TimeZone
 internal class SystemProbe(private val ctx: Context) {
 
     fun identity(): DeviceIdentity {
+        val made = SysParsers.factoryDate(Sys.firstProp("ril.rfcal_date", "ro.vendor.rfcal_date"))
         // Samsung first: some of its builds fill these properties with codes.
         val market = samsungName() ?: Sys.firstProp(
             "ro.product.marketname",
@@ -61,8 +62,8 @@ internal class SystemProbe(private val ctx: Context) {
             hardwareRevision = Sys.firstProp("ro.revision", "ro.boot.revision", "ro.boot.hw_rev", "ro.boot.hardware.revision"),
             oemSkin = oemSkin(),
             warrantyVoid = Sys.prop("ro.boot.warranty_bit")?.let { if (it == "0") false else if (it == "1") true else null },
-            manufacturedDate = SysParsers.factoryDate(Sys.firstProp("ril.rfcal_date", "ro.vendor.rfcal_date")),
-            setupTimeMs = setupTimeMs(),
+            manufacturedDate = made,
+            setupTimeMs = setupTimeMs(made),
             productCode = Sys.firstProp("ril.product_code", "ro.product.product_code")
                 ?.takeUnless { it.equals("unknown", ignoreCase = true) },
             phoneType = Sys.safe {
@@ -113,15 +114,17 @@ internal class SystemProbe(private val ctx: Context) {
      * records each app's first install time, and the built-in apps get theirs
      * on the first boot after a reset. Some phones stamp built-in apps with a
      * placeholder date (2009) instead, so those are ignored, and three apps
-     * must agree within a day so one odd timestamp can't decide it.
+     * must agree within a day so one odd timestamp can't decide it. Other
+     * firmware uses a later placeholder (around 1 Jan 2020), so nothing
+     * before the phone's factory date ([made], when known) counts either.
      */
-    private fun setupTimeMs(): Long? = Sys.safe {
+    private fun setupTimeMs(made: String?): Long? = Sys.safe {
         val now = System.currentTimeMillis()
         val times = ctx.packageManager.getInstalledPackages(0)
             .map { it.firstInstallTime }
-            .filter { it in SysParsers.PLAUSIBLE_SINCE_MS..now }
+            .filter { it <= now }
             .sorted()
-        SysParsers.setupTime(times)
+        SysParsers.setupTime(times, SysParsers.dayStartMs(made))
     }
 
     fun system(): SystemInfo {

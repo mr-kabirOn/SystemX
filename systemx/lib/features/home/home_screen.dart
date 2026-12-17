@@ -53,28 +53,34 @@ class HomeScreen extends ConsumerWidget {
     final sx = context.sx;
     final unit = ref.watch(settingsProvider.select((s) => s.tempUnit));
     final live = ref.watch(liveProvider);
+    // Asked in this order: live readings, battery and storage, then the rest.
+    final vitals = ref.watch(homeVitalsProvider).value;
     final snap = ref.watch(homeSnapshotProvider).value;
     final s = live.latest;
-    final lastCheckup = ref.watch(testHistoryProvider).value?.lastCheckup;
-
-    // Wait for both the snapshot and the first live reading, so the score
-    // doesn't show a number from half the data and then change.
-    final score = snap == null || s == null
+    final history = ref.watch(testHistoryProvider);
+    final lastCheckup = history.value?.lastCheckup;
+    final checkupScore =
+        lastCheckup != null && lastCheckup.hasScore ? lastCheckup.score : null;
+    // No number until a checkup has run, so the score never rests on half
+    // the picture. Then wait for both the snapshot and the first live
+    // reading, so it doesn't show a number from half the data and change.
+    final needsCheckup = history.hasValue && checkupScore == null;
+    final score = vitals == null || s == null || checkupScore == null
         ? null
         : healthScore(
-            battery: snap.battery,
-            storage: snap.storage,
+            battery: vitals.battery,
+            storage: vitals.storage,
             live: s,
-            checkupScore: lastCheckup != null && lastCheckup.hasScore ? lastCheckup.score : null,
+            checkupScore: checkupScore,
           );
     final tip = pickTips(
       live: s,
-      storage: snap?.storage,
+      storage: vitals?.storage,
       security: snap?.security,
     ).first;
 
     final memUsed = s == null ? 0 : s.memTotal - s.memAvailable;
-    final storage = snap?.storage;
+    final storage = vitals?.storage;
     final storageUsed = storage == null ? 0 : storage.total - storage.free;
     final load = live.cpuLoad.isEmpty ? null : live.cpuLoad.last;
     final ma = s?.currentNowMa;
@@ -112,11 +118,15 @@ class HomeScreen extends ConsumerWidget {
             // Health score
             SxCard(
               padding: const EdgeInsets.all(18),
-              onTap: score == null ? null : () => _showScore(context, score),
+              onTap: score != null
+                  ? () => _showScore(context, score)
+                  : needsCheckup
+                      ? () => context.push(Routes.checkup)
+                      : null,
               child: Row(children: [
                 GaugeRing(
                   semanticLabel: score == null
-                      ? null
+                      ? (needsCheckup ? l.scoreNeedsCheckup : null)
                       : l.healthScoreSpoken(score.score, scoreWord(l, score.score)),
                   value: (score?.score ?? 0) / 100,
                   color: _scoreColor(sx, score?.score),
@@ -137,8 +147,10 @@ class HomeScreen extends ConsumerWidget {
                           style: context.text.titleLarge),
                       const SizedBox(height: 4),
                       Text(
-                        lastCheckup == null
-                            ? l.noCheckupYet
+                        needsCheckup
+                            ? l.scoreNeedsCheckup
+                            : lastCheckup == null
+                            ? ''
                             : l.lastCheckupLine(
                                 timeAgo(l, lastCheckup.at),
                                 lastCheckup.count(TestStatus.passed),

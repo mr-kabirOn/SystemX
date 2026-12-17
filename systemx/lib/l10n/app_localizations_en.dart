@@ -1536,15 +1536,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get scorePoor => 'Needs attention';
 
   @override
-  String get noCheckupYet =>
-      'No checkup yet. Run one to include it in the score.';
+  String get scoreNeedsCheckup =>
+      'Run a full checkup to get your health score.';
 
   @override
   String get scoreHow => 'How the score works';
 
   @override
   String get scoreExplain =>
-      'The score combines what your phone reports right now. Anything Android doesn\'t share is left out instead of guessed.';
+      'The score combines your latest checkup with what your phone reports right now: battery health, temperature and free storage. Anything Android doesn\'t share is left out instead of guessed.';
 
   @override
   String get factorBattery => 'Battery health';
@@ -3508,24 +3508,28 @@ class AppLocalizationsEn extends AppLocalizations {
       'Check any second-hand phone before you pay: hardware, battery health and signs of modification, with a report you can share. Know exactly what you\'re buying.';
 
   @override
-  String get onbAlertsTitle => 'Stay ahead of your battery';
+  String get onbAlertsTitle => 'Live tools and battery alerts';
 
   @override
   String get onbAlertsBody =>
-      'Get alerts for charge limits, heat and low battery, and keep live stats in your notification bar. Both are optional.';
+      'See your internet speed in the status bar, watch FPS over any app and get a charge alarm. All optional.';
 
   @override
   String get onbChargeAlarm => 'Charge alarm at 80%';
 
   @override
-  String get onbLiveStatus => 'Live status in the notification bar';
+  String get onbSetUp => 'Set up';
 
   @override
   String get onbArtCharged => 'Charged to 80%. Unplug to protect your battery.';
 
   @override
-  String get onbArtWarm =>
-      'Phone is warm (42 °C). Close heavy apps for a while.';
+  String get onbArtSpeed =>
+      'Internet speed in your status bar: ↓ 12.4 MB/s ↑ 820 KB/s';
+
+  @override
+  String get onbArtFps =>
+      'Floating monitor over any app: FPS, battery and heat';
 
   @override
   String get bhEstimatedCapacity => 'Estimated capacity';

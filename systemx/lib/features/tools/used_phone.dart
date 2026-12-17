@@ -1,7 +1,7 @@
 import '../../core/format.dart';
 import '../../l10n/app_localizations.dart';
 import '../../platform/platform.dart';
-import '../device/csc_codes.dart' show calendarAge;
+import '../device/csc_codes.dart' show calendarAge, madeDate, setupDate;
 import '../device/device_data.dart';
 import '../tests/test_results.dart';
 
@@ -123,13 +123,11 @@ UsedPhoneReport evaluateUsedPhone({
     return [if (y > 0) l.ageYears(y), if (y > 0 || m > 0) l.ageMonths(m), if (y == 0) l.ageDays(d)].join(', ');
   }
 
-  if (id?.manufacturedDate case final made?) {
-    if (DateTime.tryParse(made) case final date?) {
-      add(CheckGroup.usage, l.specManufactured, l.upMadeDetail(formatDate(date, l.localeName), ago(date)),
-          CheckLevel.info);
-    }
+  if (madeDate(id, now) case final date?) {
+    add(CheckGroup.usage, l.specManufactured, l.upMadeDetail(formatDate(date, l.localeName), ago(date)),
+        CheckLevel.info);
   }
-  final setup = id?.setupTimeMs == null ? null : DateTime.fromMillisecondsSinceEpoch(id!.setupTimeMs!);
+  final setup = setupDate(id, now);
   if (setup != null) {
     add(CheckGroup.usage, l.specSetupDate, l.upSetupDetail(formatDate(setup, l.localeName), ago(setup)),
         CheckLevel.info);

@@ -138,7 +138,7 @@ class SpecBuilder {
     _add(l.specManufacturer, d.manufacturer);
     _add(l.specBrand, d.brand);
     _add(l.specModel, d.model);
-    final made = d.manufacturedDate == null ? null : DateTime.tryParse(d.manufacturedDate!);
+    final made = madeDate(d, now);
     if (made != null) {
       _add(l.specManufactured, formatDate(made, l.localeName), hint: l.manufacturedHint);
       final (y, m, days) = calendarAge(made, now);
@@ -148,8 +148,8 @@ class SpecBuilder {
         l.ageDays(days),
       ].join(', '));
     }
-    if (d.setupTimeMs case final ms?) {
-      _add(l.specSetupDate, formatDate(DateTime.fromMillisecondsSinceEpoch(ms), l.localeName),
+    if (setupDate(d, now) case final setup?) {
+      _add(l.specSetupDate, formatDate(setup, l.localeName),
           hint: l.setupHint);
     }
     _opt(l.specProductCode, d.productCode);
