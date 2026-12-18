@@ -5795,8 +5795,20 @@ abstract class AppLocalizations {
   /// No description provided for @csEmptyBody.
   ///
   /// In en, this message translates to:
-  /// **'Charges are recorded while SystemX\'s background features are on. Plug in your phone, and each charge will appear here with its speed and temperature.'**
+  /// **'Charges are recorded automatically, with no setting to turn on. Charge for at least 10 minutes and it will appear here with its speed and temperature.'**
   String get csEmptyBody;
+
+  /// No description provided for @csEmptyHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Still nothing after a charge? Your phone may be stopping SystemX in the background. Open app settings, tap Battery and choose Unrestricted.'**
+  String get csEmptyHelp;
+
+  /// No description provided for @csOpenAppSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Open app settings'**
+  String get csOpenAppSettings;
 
   /// No description provided for @csToFull.
   ///

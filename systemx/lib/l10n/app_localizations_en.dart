@@ -3465,7 +3465,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get csEmptyBody =>
-      'Charges are recorded while SystemX\'s background features are on. Plug in your phone, and each charge will appear here with its speed and temperature.';
+      'Charges are recorded automatically, with no setting to turn on. Charge for at least 10 minutes and it will appear here with its speed and temperature.';
+
+  @override
+  String get csEmptyHelp =>
+      'Still nothing after a charge? Your phone may be stopping SystemX in the background. Open app settings, tap Battery and choose Unrestricted.';
+
+  @override
+  String get csOpenAppSettings => 'Open app settings';
 
   @override
   String get csToFull => 'Full charges';

@@ -88,8 +88,14 @@ void main() {
   });
 
   testWidgets('empty state explains how charges get recorded', (tester) async {
-    await pumpApp(tester, background: FakeBackgroundApi()..chargeSessions = []);
+    final api = FakeDeviceApi();
+    await pumpApp(tester, api: api, background: FakeBackgroundApi()..chargeSessions = []);
     await go(tester, Routes.sessions);
     expect(find.text('No charges recorded yet'), findsOneWidget);
+    // No switch needed, so the text must not send people to the alerts page.
+    expect(find.textContaining('with no setting to turn on'), findsOneWidget);
+    await tester.tap(find.text('Open app settings'));
+    await tester.pump();
+    expect(api.opened, ['app_details']);
   });
 }

@@ -66,6 +66,9 @@ the privacy policy without a date). Item 7 stays open for the next update.
 ## Also in version 4
 - Send feedback (Settings) now fills in the phone model, Android version and
   app version; the user sees and edits the email before sending.
+- Charging sessions empty screen: says charges are recorded automatically
+  (no switch needed) and offers Open app settings, with a hint to set
+  Battery to Unrestricted for phones that stop background work.
 - Privacy policy (website and in-app): no effective date; mentions what
   Send feedback includes.
 - Speed meter tile opens the live Network page, whose switch sits under the

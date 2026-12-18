@@ -3455,7 +3455,14 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get csEmptyBody =>
-      'SystemX-এর ব্যাকগ্রাউন্ড সুবিধা চালু থাকলে চার্জ রেকর্ড করা হয়। ফোন চার্জে দিলে প্রতিটি চার্জ তার গতি ও তাপমাত্রাসহ এখানে দেখা যাবে।';
+      'চার্জ নিজে থেকেই রেকর্ড হয়, কোনো সেটিং চালু করতে হয় না। অন্তত ১০ মিনিট চার্জ দিন, তারপর সেটি গতি ও তাপমাত্রাসহ এখানে দেখা যাবে।';
+
+  @override
+  String get csEmptyHelp =>
+      'চার্জের পরও কিছু দেখা যাচ্ছে না? আপনার ফোন হয়তো ব্যাকগ্রাউন্ডে SystemX বন্ধ করে দিচ্ছে। অ্যাপ সেটিংস খুলে ব্যাটারিতে চাপ দিন এবং সীমাহীন (Unrestricted) বেছে নিন।';
+
+  @override
+  String get csOpenAppSettings => 'অ্যাপ সেটিংস খুলুন';
 
   @override
   String get csToFull => 'পূর্ণ চার্জ';

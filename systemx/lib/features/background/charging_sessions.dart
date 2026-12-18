@@ -90,11 +90,11 @@ class SessionsScreen extends ConsumerWidget {
 
 String chargeTime(AppLocalizations l, Duration d) => formatChargeTime(d, h: l.csHourShort, min: l.csMinShort);
 
-class _Empty extends StatelessWidget {
+class _Empty extends ConsumerWidget {
   const _Empty();
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final l = AppLocalizations.of(context);
     final sx = context.sx;
     return SxCard(
@@ -105,6 +105,17 @@ class _Empty extends StatelessWidget {
         Text(l.csEmptyTitle, style: context.text.titleMedium, textAlign: TextAlign.center),
         const SizedBox(height: 6),
         Text(l.csEmptyBody, style: context.text.bodySmall, textAlign: TextAlign.center),
+        const SizedBox(height: 12),
+        // Recording needs no switch, but some phones (MIUI, ColorOS, Samsung
+        // sleeping apps) stop background work. Android has no public link
+        // to an app's battery page, so this opens App info, one tap away.
+        Text(l.csEmptyHelp, style: context.text.bodySmall?.copyWith(color: sx.muted), textAlign: TextAlign.center),
+        const SizedBox(height: 12),
+        OutlinedButton.icon(
+          onPressed: () => ref.read(deviceApiProvider).openSettings('app_details'),
+          icon: const Icon(SxIcons.battery, size: 18),
+          label: Text(l.csOpenAppSettings),
+        ),
         const SizedBox(height: 8),
       ]),
     );
