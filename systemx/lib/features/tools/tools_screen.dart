@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../core/router.dart';
-import '../../core/theme/app_theme.dart';
 import '../../core/theme/sx_colors.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/sx_icons.dart';
@@ -71,24 +70,39 @@ class ToolsScreen extends StatelessWidget {
       slivers: [
         for (final (title, tools) in toolSections(l, sx)) ...[
           SliverToBoxAdapter(child: SectionLabel(title)),
-          SliverGrid.builder(
-            itemCount: tools.length,
-            gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
-              maxCrossAxisExtent: 100,
-              // Grows with the font size so three-line labels (long Bangla
-              // names) still fit.
-              mainAxisExtent: 66 + MediaQuery.textScalerOf(context).scale(52),
-              mainAxisSpacing: 8,
-              crossAxisSpacing: 8,
-            ),
-            itemBuilder: (context, i) => ToolTile(tool: tools[i]),
-          ),
+          // Rows instead of a fixed-height grid: each row is as tall as its
+          // longest name, so one-line rows stay compact and long Bangla
+          // names or a large font still fit.
+          SliverLayoutBuilder(builder: (context, c) {
+            const gap = 8.0;
+            final cols = (c.crossAxisExtent / (100 + gap)).ceil().clamp(3, 6);
+            final rows = [
+              for (var i = 0; i < tools.length; i += cols)
+                tools.sublist(i, (i + cols).clamp(0, tools.length)),
+            ];
+            return SliverList.separated(
+              itemCount: rows.length,
+              separatorBuilder: (_, _) => const SizedBox(height: 4),
+              itemBuilder: (context, r) => IntrinsicHeight(
+                child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                  for (var i = 0; i < cols; i++) ...[
+                    if (i > 0) const SizedBox(width: gap),
+                    Expanded(
+                      child: i < rows[r].length ? ToolTile(tool: rows[r][i]) : const SizedBox.shrink(),
+                    ),
+                  ],
+                ]),
+              ),
+            );
+          }),
         ],
       ],
     );
   }
 }
 
+/// A tool as its colored icon and name, like a launcher: no card, so short
+/// names leave no empty box. Icons sit at the top so a row lines them up.
 class ToolTile extends StatelessWidget {
   const ToolTile({super.key, required this.tool});
 
@@ -99,23 +113,23 @@ class ToolTile extends StatelessWidget {
         label: tool.label,
         button: true,
         excludeSemantics: true,
-        child: SxCard(
+        child: InkWell(
           onTap: () => context.push(tool.route),
-          radius: SxRadius.tile,
-          padding: const EdgeInsets.fromLTRB(4, 12, 4, 10),
-          // Icons sit at the top so a row of tiles lines them up, however
-          // many lines each name takes.
-          child: Column(children: [
-            IconBadge(tool.icon, color: tool.color, size: 40),
-            const SizedBox(height: 8),
-            Text(
-              tool.label,
-              textAlign: TextAlign.center,
-              maxLines: 3,
-              overflow: TextOverflow.ellipsis,
-              style: context.text.labelSmall,
-            ),
-          ]),
+          borderRadius: BorderRadius.circular(16),
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(2, 8, 2, 8),
+            child: Column(children: [
+              IconBadge(tool.icon, color: tool.color, size: 52),
+              const SizedBox(height: 8),
+              Text(
+                tool.label,
+                textAlign: TextAlign.center,
+                maxLines: 3,
+                overflow: TextOverflow.ellipsis,
+                style: context.text.labelSmall,
+              ),
+            ]),
+          ),
         ),
       );
 }

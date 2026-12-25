@@ -83,3 +83,12 @@ The health score now appears after your first full checkup. The internet speed m
 - pubspec version 1.0.0+4; run flutter analyze and flutter test.
 - Upload to Closed testing → alpha, release name "4 (1.0.0)".
 - Release notes list the changes above in one or two short lines.
+
+## Version 5 (1.0.0+5)
+- Tools page: icons and names only, no cards; each row is as tall as its
+  longest name, so the page is shorter and has no empty boxes.
+
+Release notes (Play Console):
+<en-US>
+A cleaner, more compact Tools page.
+</en-US>
