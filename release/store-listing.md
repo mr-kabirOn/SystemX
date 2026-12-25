@@ -9,7 +9,7 @@ Bangla goes in a translation (Add translation › Bengali – bn-BD).
 SystemX: Device Info & Test
 
 **Short description** (80 max)
-Device specifications, battery health, 32 hardware tests and used phone checks.
+Know your phone: full specs, battery health and quick hardware tests.
 
 **Full description** (4000 max)
 
@@ -77,7 +77,7 @@ Accurate and Private
 SystemX: ডিভাইস তথ্য ও টেস্ট
 
 **Short description**
-ফোনের স্পেক, ব্যাটারি হেলথ, ৩২টি হার্ডওয়্যার টেস্ট আর পুরোনো ফোন যাচাই।
+আপনার ফোনকে জানুন: পূর্ণ স্পেক, ব্যাটারি হেলথ আর দ্রুত হার্ডওয়্যার টেস্ট।
 
 **Full description**
 
